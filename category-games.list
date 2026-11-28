@@ -1,9 +1,9 @@
 # NAME: category-games
-# UPDATED: 2026-11-28 08:37:02 +08:00
+# UPDATED: 2026-11-29 06:58:02 +08:00
 # DOMAIN: 97
-# DOMAIN-SUFFIX: 1082
+# DOMAIN-SUFFIX: 1083
 # DOMAIN-WILDCARD: 1
-# TOTAL: 1180
+# TOTAL: 1181
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
@@ -374,6 +374,7 @@ DOMAIN-SUFFIX,fabricmc.net
 DOMAIN-SUFFIX,faceit-cdn.net
 DOMAIN-SUFFIX,faceit.com
 DOMAIN-SUFFIX,fanatical.com
+DOMAIN-SUFFIX,fce.gg
 DOMAIN-SUFFIX,feihuo.com
 DOMAIN-SUFFIX,ffbuddy.com
 DOMAIN-SUFFIX,ficgs.com

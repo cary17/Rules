@@ -1,8 +1,8 @@
 # NAME: category-games-!cn
-# UPDATED: 2026-11-28 08:37:02 +08:00
+# UPDATED: 2026-11-29 06:58:02 +08:00
 # DOMAIN: 91
-# DOMAIN-SUFFIX: 754
-# TOTAL: 845
+# DOMAIN-SUFFIX: 755
+# TOTAL: 846
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,assets.ppy.sh
@@ -274,6 +274,7 @@ DOMAIN-SUFFIX,fabricmc.net
 DOMAIN-SUFFIX,faceit-cdn.net
 DOMAIN-SUFFIX,faceit.com
 DOMAIN-SUFFIX,fanatical.com
+DOMAIN-SUFFIX,fce.gg
 DOMAIN-SUFFIX,ficgs.com
 DOMAIN-SUFFIX,fifastreet.com
 DOMAIN-SUFFIX,fifastreet3.com
