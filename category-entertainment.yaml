@@ -1,9 +1,9 @@
 # NAME: category-entertainment
-# UPDATED: 2026-11-28 08:37:02 +08:00
+# UPDATED: 2026-11-29 06:58:02 +08:00
 # DOMAIN: 276
-# DOMAIN-SUFFIX: 1874
+# DOMAIN-SUFFIX: 1875
 # DOMAIN-REGEX: 10
-# TOTAL: 2160
+# TOTAL: 2161
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -782,6 +782,7 @@ domain_suffix_set:
   - "fanfictionero.com"
   - "fast.com"
   - "fc-buddyfight.com"
+  - "fce.gg"
   - "fic.fan"
   - "ficador.com"
   - "ficbook.net"

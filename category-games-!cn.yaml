@@ -1,9 +1,9 @@
 # NAME: category-games-!cn
-# UPDATED: 2026-11-28 08:37:02 +08:00
+# UPDATED: 2026-11-29 06:58:02 +08:00
 # DOMAIN: 91
-# DOMAIN-SUFFIX: 754
+# DOMAIN-SUFFIX: 755
 # DOMAIN-REGEX: 1
-# TOTAL: 846
+# TOTAL: 847
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -277,6 +277,7 @@ domain_suffix_set:
   - "faceit-cdn.net"
   - "faceit.com"
   - "fanatical.com"
+  - "fce.gg"
   - "ficgs.com"
   - "fifastreet.com"
   - "fifastreet3.com"
