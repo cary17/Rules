@@ -1,7 +1,7 @@
 # NAME: category-ip-geo-detect@cn
-# UPDATED: 2026-11-30 07:17:23 +08:00
-# DOMAIN: 9
-# DOMAIN-SUFFIX: 45
+# UPDATED: 2026-12-01 15:53:13 +08:00
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 44
 # TOTAL: 54
 DOMAIN,ip.3322.net
 DOMAIN,ip.gymcalc.cn
@@ -12,6 +12,7 @@ DOMAIN,ip.webmasterhome.cn
 DOMAIN,ipv6test.wcode.net
 DOMAIN,mip.chinaz.com
 DOMAIN,v6test.ipgg.cn
+DOMAIN,whois.pconline.com.cn
 DOMAIN-SUFFIX,chaip.me
 DOMAIN-SUFFIX,check-host.cn
 DOMAIN-SUFFIX,cip.cc
@@ -56,4 +57,3 @@ DOMAIN-SUFFIX,testipv6.cn
 DOMAIN-SUFFIX,todetect.cn
 DOMAIN-SUFFIX,whatip.cn
 DOMAIN-SUFFIX,whatismyip.com.cn
-DOMAIN-SUFFIX,whois.pconline.com.cn

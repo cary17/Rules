@@ -1,8 +1,8 @@
 # NAME: category-games-!cn
-# UPDATED: 2026-11-30 07:17:23 +08:00
+# UPDATED: 2026-12-01 15:53:13 +08:00
 # DOMAIN: 91
-# DOMAIN-SUFFIX: 755
-# TOTAL: 846
+# DOMAIN-SUFFIX: 756
+# TOTAL: 847
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,assets.ppy.sh
@@ -669,6 +669,7 @@ DOMAIN-SUFFIX,skylanders.com
 DOMAIN-SUFFIX,sledgehammergames.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,solidstate.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
