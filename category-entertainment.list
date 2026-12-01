@@ -1,8 +1,8 @@
 # NAME: category-entertainment
-# UPDATED: 2026-11-30 07:17:23 +08:00
+# UPDATED: 2026-12-01 15:53:13 +08:00
 # DOMAIN: 276
-# DOMAIN-SUFFIX: 1875
-# TOTAL: 2151
+# DOMAIN-SUFFIX: 1876
+# TOTAL: 2152
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,abematv.akamaized.net
@@ -1625,6 +1625,7 @@ DOMAIN-SUFFIX,smotreshka.tv
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,snmc.io
 DOMAIN-SUFFIX,snowmiku.com

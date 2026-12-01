@@ -1,9 +1,9 @@
 # NAME: category-games
-# UPDATED: 2026-11-30 07:17:23 +08:00
+# UPDATED: 2026-12-01 15:53:13 +08:00
 # DOMAIN: 97
-# DOMAIN-SUFFIX: 1083
+# DOMAIN-SUFFIX: 1084
 # DOMAIN-WILDCARD: 1
-# TOTAL: 1181
+# TOTAL: 1182
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
@@ -911,6 +911,7 @@ DOMAIN-SUFFIX,sl916.com
 DOMAIN-SUFFIX,sledgehammergames.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,solidstate.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
