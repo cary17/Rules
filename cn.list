@@ -590,6 +590,7 @@ DOMAIN,weather-data.apple.com.akadns.net
 DOMAIN,weather-map.apple.com
 DOMAIN,weather-map2.apple.com
 DOMAIN,weatherkit.apple.com
+DOMAIN,whois.pconline.com.cn
 DOMAIN,windbg.download.prss.microsoft.com
 DOMAIN,wlog.kuaishou.com
 DOMAIN,www-google-analytics.l.google.com
@@ -8640,7 +8641,6 @@ DOMAIN-SUFFIX,whccb.com
 DOMAIN-SUFFIX,whee.com
 DOMAIN-SUFFIX,whhhealth.com
 DOMAIN-SUFFIX,whlovehome.com
-DOMAIN-SUFFIX,whois.pconline.com.cn
 DOMAIN-SUFFIX,wicresoft.com
 DOMAIN-SUFFIX,wildfirechat.net
 DOMAIN-SUFFIX,win007.com
@@ -9554,11 +9554,11 @@ DOMAIN-SUFFIX,zzdtec.com
 DOMAIN-SUFFIX,zztfly.com
 DOMAIN-SUFFIX,zzzcaculator.top
 DOMAIN-SUFFIX,zzzmap.com
-DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
 DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
-DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
-DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
 DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
-DOMAIN-REGEX,^nis.+\.10010\.com$
 DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
+DOMAIN-REGEX,^nis.+\.10010\.com$
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
 DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
