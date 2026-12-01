@@ -1,9 +1,9 @@
 # NAME: category-games
-# UPDATED: 2026-11-30 07:17:23 +08:00
+# UPDATED: 2026-12-01 15:53:13 +08:00
 # DOMAIN: 97
-# DOMAIN-SUFFIX: 1083
+# DOMAIN-SUFFIX: 1084
 # DOMAIN-REGEX: 4
-# TOTAL: 1184
+# TOTAL: 1185
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -913,6 +913,7 @@ domain_suffix_set:
   - "sledgehammergames.com"
   - "snk-corp.co.jp"
   - "snk-corp.info"
+  - "snkesports.com"
   - "snkplaymore.info"
   - "solidstate.com"
   - "sonyentertainmentnetwork.com"

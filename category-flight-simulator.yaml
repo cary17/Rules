@@ -1,8 +1,8 @@
 # NAME: category-flight-simulator
-# UPDATED: 2026-11-30 07:17:23 +08:00
+# UPDATED: 2026-12-01 15:53:13 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 77
-# TOTAL: 79
+# DOMAIN-SUFFIX: 79
+# TOTAL: 81
 domain_set:
   - "flightsimulator.azureedge.net"
   - "fsdt.virtuali.s3.amazonaws.com"
@@ -18,6 +18,7 @@ domain_suffix_set:
   - "digitalcombatsimulator.com"
   - "fenixsim.com"
   - "flight1.com"
+  - "flightfactor.aero"
   - "flightsim.to"
   - "flightsimlabs.com"
   - "flightsimulator.com"
@@ -82,5 +83,6 @@ domain_suffix_set:
   - "virtualisoftware.com"
   - "x-plane.com"
   - "x-plane.org"
+  - "x-updater.com"
   - "xenviro.net"
   - "xpilot-project.org"

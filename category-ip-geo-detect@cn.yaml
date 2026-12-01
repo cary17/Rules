@@ -1,7 +1,7 @@
 # NAME: category-ip-geo-detect@cn
-# UPDATED: 2026-11-30 07:17:23 +08:00
-# DOMAIN: 9
-# DOMAIN-SUFFIX: 45
+# UPDATED: 2026-12-01 15:53:13 +08:00
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 44
 # TOTAL: 54
 domain_set:
   - "ip.3322.net"
@@ -13,6 +13,7 @@ domain_set:
   - "ipv6test.wcode.net"
   - "mip.chinaz.com"
   - "v6test.ipgg.cn"
+  - "whois.pconline.com.cn"
 domain_suffix_set:
   - "chaip.me"
   - "check-host.cn"
@@ -58,4 +59,3 @@ domain_suffix_set:
   - "todetect.cn"
   - "whatip.cn"
   - "whatismyip.com.cn"
-  - "whois.pconline.com.cn"
