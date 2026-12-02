@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
-# UPDATED: 2026-12-01 15:53:13 +08:00
+# UPDATED: 2026-12-02 22:38:25 +08:00
 # DOMAIN: 250
-# DOMAIN-SUFFIX: 23611
-# TOTAL: 23861
+# DOMAIN-SUFFIX: 23612
+# TOTAL: 23862
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -1601,6 +1601,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.ae
 DOMAIN-SUFFIX,alienware.at

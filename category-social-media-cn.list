@@ -1,7 +1,7 @@
 # NAME: category-social-media-cn
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN-SUFFIX: 114
-# TOTAL: 114
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN-SUFFIX: 117
+# TOTAL: 117
 DOMAIN-SUFFIX,.sina
 DOMAIN-SUFFIX,.weibo
 DOMAIN-SUFFIX,.xn--9krt00a
@@ -43,6 +43,7 @@ DOMAIN-SUFFIX,izuiyou.com
 DOMAIN-SUFFIX,jiayuan.com
 DOMAIN-SUFFIX,jike.city
 DOMAIN-SUFFIX,jikecdn.com
+DOMAIN-SUFFIX,jyimg.com
 DOMAIN-SUFFIX,krcom.cn
 DOMAIN-SUFFIX,laiyagushi.com
 DOMAIN-SUFFIX,log.mix.sina.com.cn
@@ -68,6 +69,7 @@ DOMAIN-SUFFIX,sa.sina.cn
 DOMAIN-SUFFIX,sbeacon.sina.com.cn
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
 DOMAIN-SUFFIX,shihuo.cn
+DOMAIN-SUFFIX,shihuocdn.cn
 DOMAIN-SUFFIX,sina.cn
 DOMAIN-SUFFIX,sina.com
 DOMAIN-SUFFIX,sina.com.cn
@@ -91,6 +93,7 @@ DOMAIN-SUFFIX,uboxs.com
 DOMAIN-SUFFIX,uneed.com
 DOMAIN-SUFFIX,uneedx.com
 DOMAIN-SUFFIX,videoself.cn
+DOMAIN-SUFFIX,vipbaihe.com
 DOMAIN-SUFFIX,vzuu.com
 DOMAIN-SUFFIX,wapwbclick.mobile.sina.cn
 DOMAIN-SUFFIX,wbclick.mobile.sina.cn
