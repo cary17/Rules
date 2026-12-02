@@ -1,8 +1,8 @@
 # NAME: chinamobile
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN-SUFFIX: 34
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 1
-# TOTAL: 35
+# TOTAL: 37
 domain_suffix_set:
   - "10086.cn"
   - "139.com"
@@ -11,6 +11,7 @@ domain_suffix_set:
   - "andfx.net"
   - "cmcc-cs.cn"
   - "cmdcxls.com"
+  - "cmecloud.cn"
   - "cmft.com.cn"
   - "cmicapm.com"
   - "cmicrwx.cn"
@@ -21,6 +22,7 @@ domain_suffix_set:
   - "cmvideo.cn"
   - "cxzx10086.cn"
   - "cytxl.com.cn"
+  - "ecpan.cn"
   - "fetion-portal.com"
   - "fetionpic.com"
   - "fxltsbl.com"

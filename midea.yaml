@@ -1,11 +1,14 @@
 # NAME: midea
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN-SUFFIX: 5
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN-SUFFIX: 8
 # DOMAIN-KEYWORD: 1
-# TOTAL: 6
+# TOTAL: 9
 domain_suffix_set:
+  - "hualingdq.com.cn"
   - "irsnp.com"
+  - "littleswan.com"
   - "mdcdn.cn"
+  - "meizgd.com"
   - "msmartlife.cn"
   - "msmartlife.com"
   - "xiaomaigui.com"

@@ -1,13 +1,14 @@
 # NAME: category-games-cn
-# UPDATED: 2026-12-01 15:53:13 +08:00
+# UPDATED: 2026-12-02 22:38:25 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 297
+# DOMAIN-SUFFIX: 310
 # DOMAIN-REGEX: 1
-# TOTAL: 300
+# TOTAL: 313
 domain_set:
   - "end-api.shallow.ink"
   - "end.shallow.ink"
 domain_suffix_set:
+  - "123u.com"
   - "17173.com"
   - "17173cdn.com"
   - "17roco.com"
@@ -55,6 +56,7 @@ domain_suffix_set:
   - "71acg.com"
   - "71acg.net"
   - "7k7k.com"
+  - "7road.com"
   - "9game.cn"
   - "9xgame.com"
   - "abdf002.com"
@@ -129,6 +131,7 @@ domain_suffix_set:
   - "herogame.com"
   - "hgto.cc"
   - "hkgcloudcs.com"
+  - "huanle.com"
   - "hycdn.cn"
   - "hycdn.com"
   - "hypergryph.cn"
@@ -143,6 +146,8 @@ domain_suffix_set:
   - "jiaoyimao.cn"
   - "jiaoyimao.com"
   - "juequling.com"
+  - "juwan.com"
+  - "ku25.com"
   - "kurobbs.com"
   - "kurogame.com"
   - "kurogame.xyz"
@@ -153,9 +158,11 @@ domain_suffix_set:
   - "laohu.com"
   - "ledu.com"
   - "leyuansu.com"
+  - "lezi.com"
   - "lingxigames.com"
   - "log-upload.mihoyo.com"
   - "longtugame.com"
+  - "lovengame.com"
   - "ludosuperstar.cn"
   - "ludoworld.net"
   - "mahjongai.net"
@@ -209,6 +216,8 @@ domain_suffix_set:
   - "roblox.qq.com"
   - "robloxdev.cn"
   - "roco.qq.com"
+  - "ruyi.cn"
+  - "sanguosha.cn"
   - "sanguosha.com"
   - "sccreator.cn"
   - "sccreators.cn"
@@ -259,6 +268,7 @@ domain_suffix_set:
   - "vrzwk.net"
   - "vrzwk.top"
   - "wahlap.net"
+  - "wan.com"
   - "wanmei.com"
   - "wanwan4399.com"
   - "wcbygame.com"
@@ -289,6 +299,7 @@ domain_suffix_set:
   - "ygduoyi.com"
   - "yingxiong.com"
   - "yjwujian.cn"
+  - "yokagames.com"
   - "yokaverse.com"
   - "youba.com"
   - "yuanshen.com"
@@ -304,6 +315,8 @@ domain_suffix_set:
   - "zhuoyou.com"
   - "zhuoyuegame.com"
   - "zjshulong.com"
+  - "zt-g.com"
+  - "ztgame.com"
   - "zx.com"
 domain_regex_set:
   - "^.+-mihayo\\.akamaized\\.net$"

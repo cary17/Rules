@@ -1,8 +1,8 @@
 # NAME: apple
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN: 249
-# DOMAIN-SUFFIX: 1411
-# TOTAL: 1660
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN: 245
+# DOMAIN-SUFFIX: 1420
+# TOTAL: 1665
 domain_set:
   - "a1.mzstatic.com"
   - "a2.mzstatic.com"
@@ -27,7 +27,6 @@ domain_set:
   - "app-site-association.cdn-apple.com"
   - "appldnld.apple.com"
   - "appldnld.g.aaplimg.com"
-  - "apple.com.akadns.net"
   - "appleid.cdn-apple.com"
   - "appleworldwidedeveloper.hb-api.omtrdc.net"
   - "appleworldwidedeveloper.sc.omtrdc.net"
@@ -72,7 +71,6 @@ domain_set:
   - "cma.itunes.apple.com"
   - "cn-smp-paymentservices.apple.com"
   - "communities.apple.com"
-  - "configuration-lb.ls-apple.com.akadns.net"
   - "configuration.apple.com"
   - "configuration.apple.com.akadns.net"
   - "configuration.ls.apple.com"
@@ -185,7 +183,6 @@ domain_set:
   - "probe.siri.apple.com"
   - "prod-support.apple-support.akadns.net"
   - "publicassets.cdn-apple.com"
-  - "push-apple.com.akadns.net"
   - "radio.itunes.apple.com"
   - "s.mzstatic.com"
   - "s1.mzstatic.com"
@@ -248,7 +245,6 @@ domain_set:
   - "weather-map.apple.com"
   - "weather-map2.apple.com"
   - "weatherkit.apple.com"
-  - "www-cdn.icloud.com.akadns.net"
   - "www.apple.com"
   - "www.apple.com.edgekey.net.globalredir.akadns.net"
   - "www.support.apple.com"
@@ -347,6 +343,7 @@ domain_suffix_set:
   - "apple-store.net"
   - "apple-store.wang"
   - "apple-studies.com"
+  - "apple-support.akadns.net"
   - "apple-usa.net"
   - "apple-watch.com.ru"
   - "apple.ae"
@@ -370,6 +367,7 @@ domain_suffix_set:
   - "apple.co.uk"
   - "apple.com"
   - "apple.com.af"
+  - "apple.com.akadns.net"
   - "apple.com.au"
   - "apple.com.bo"
   - "apple.com.br"
@@ -377,6 +375,7 @@ domain_suffix_set:
   - "apple.com.co"
   - "apple.com.de"
   - "apple.com.do"
+  - "apple.com.edgekey.net"
   - "apple.com.gr"
   - "apple.com.gy"
   - "apple.com.jm"
@@ -978,6 +977,7 @@ domain_suffix_set:
   - "casquesbeatsaudio.com"
   - "catalina.hk"
   - "cdn-apple.com"
+  - "cdn-apple.com.akadns.net"
   - "cheap-beats-by-dre.net"
   - "cheap-beatsbydre.com"
   - "cheapbagshoes.com"
@@ -1193,7 +1193,9 @@ domain_suffix_set:
   - "icloud-sandbox.com"
   - "icloud.ch"
   - "icloud.com"
+  - "icloud.com.akadns.net"
   - "icloud.com.cn"
+  - "icloud.com.edgekey.net"
   - "icloud.de"
   - "icloud.ee"
   - "icloud.fi"
@@ -1420,6 +1422,7 @@ domain_suffix_set:
   - "lojaiphone.com.br"
   - "lovebeatsdr.com"
   - "lovemarca.com"
+  - "ls-apple.com.akadns.net"
   - "mac-mini.com"
   - "mac.com"
   - "mac.com.au"
@@ -1566,6 +1569,7 @@ domain_suffix_set:
   - "onlinemonsterbeatsonsale.com"
   - "onlyiphone5case.com"
   - "onsalekey.com"
+  - "origin-apple.com.akadns.net"
   - "outletbeatsshop.com"
   - "overapple.com"
   - "pascherbeatsmonster.com"
@@ -1577,6 +1581,7 @@ domain_suffix_set:
   - "promonsterbeatsbydre.com"
   - "prostudiobeatscybersale.com"
   - "pullstring.net"
+  - "push-apple.com.akadns.net"
   - "quatrowireless.com"
   - "quicktime.cc"
   - "quicktime.com"

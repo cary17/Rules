@@ -1,8 +1,8 @@
 # NAME: category-ai-cn
-# UPDATED: 2026-12-01 15:53:13 +08:00
+# UPDATED: 2026-12-02 22:38:25 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 127
-# TOTAL: 129
+# DOMAIN-SUFFIX: 131
+# TOTAL: 133
 domain_set:
   - "ai.zhaomi.cn"
   - "cueme-api.quark.cn"
@@ -20,6 +20,9 @@ domain_suffix_set:
   - "butterfly-static.cn"
   - "butterflyai.cn"
   - "chatglm.cn"
+  - "chatterfly.cn"
+  - "chatterfly.tencent.com"
+  - "chatterflycdn.com"
   - "clawhub-mirror.com"
   - "codebuddy.cn"
   - "coze-dns-01.com"
@@ -119,6 +122,7 @@ domain_suffix_set:
   - "trae.com.cn"
   - "trae.guru"
   - "workbuddy.cn"
+  - "workbuddy.host"
   - "xiaoaiassist.com"
   - "xiaohuanxiong.com"
   - "xiaomimimo.com"

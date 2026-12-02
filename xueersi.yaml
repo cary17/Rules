@@ -1,16 +1,19 @@
 # NAME: xueersi
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
 domain_suffix_set:
   - "100tal.com"
   - "aoshu.com"
   - "eduu.com"
   - "eduuu.com"
   - "gaokao.com"
+  - "kmf.com"
+  - "muchong.com"
   - "speiyou.com"
   - "tal.com"
   - "xesimg.com"
+  - "xmcimg.com"
   - "xueersi.com"
   - "youjiao.com"
   - "zhongkao.com"

@@ -1,8 +1,8 @@
 # NAME: category-media-cn
-# UPDATED: 2026-12-01 15:53:13 +08:00
+# UPDATED: 2026-12-02 22:38:25 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 460
-# TOTAL: 461
+# DOMAIN-SUFFIX: 463
+# TOTAL: 464
 domain_set:
   - "ctdsb.clouddiffuse.xyz"
 domain_suffix_set:
@@ -66,6 +66,7 @@ domain_suffix_set:
   - "cctime.com"
   - "cctv.cn"
   - "cctv.com"
+  - "cctv.com.cn"
   - "cctv4g.com"
   - "cctvlib.cn"
   - "cctvlib.com.cn"
@@ -105,6 +106,7 @@ domain_suffix_set:
   - "citv.net.cn"
   - "ckxx.net"
   - "cls.cn"
+  - "cmgadx.com"
   - "cneo.com.cn"
   - "cnfol.com"
   - "cnfolimg.com"
@@ -448,6 +450,7 @@ domain_suffix_set:
   - "ynet.com"
   - "ynet.com.cn"
   - "youth.cn"
+  - "yspapp.cn"
   - "yundzh.com"
   - "yunnan.cn"
   - "yzwb.net"

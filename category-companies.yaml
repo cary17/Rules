@@ -1,9 +1,9 @@
 # NAME: category-companies
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN: 617
-# DOMAIN-SUFFIX: 7575
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN: 613
+# DOMAIN-SUFFIX: 7585
 # DOMAIN-REGEX: 6
-# TOTAL: 8198
+# TOTAL: 8204
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -85,7 +85,6 @@ domain_set:
   - "app-site-association.cdn-apple.com"
   - "appldnld.apple.com"
   - "appldnld.g.aaplimg.com"
-  - "apple.com.akadns.net"
   - "appleid.cdn-apple.com"
   - "apps.mzstatic.com"
   - "apps5.oingo.com"
@@ -167,7 +166,6 @@ domain_set:
   - "collaborate.download.prss.microsoft.com"
   - "collaborateppe.download.prss.microsoft.com"
   - "communities.apple.com"
-  - "configuration-lb.ls-apple.com.akadns.net"
   - "configuration.apple.com"
   - "configuration.apple.com.akadns.net"
   - "configuration.ls.apple.com"
@@ -446,7 +444,6 @@ domain_set:
   - "prod-support.apple-support.akadns.net"
   - "prod.databe.floonet.goog"
   - "publicassets.cdn-apple.com"
-  - "push-apple.com.akadns.net"
   - "qiao-cn.com"
   - "qpx.googleflights.net"
   - "r0.mail.ru"
@@ -609,7 +606,6 @@ domain_set:
   - "weatherkit.apple.com"
   - "whiteline.mail.ru"
   - "windbg.download.prss.microsoft.com"
-  - "www-cdn.icloud.com.akadns.net"
   - "www-google-analytics.l.google.com"
   - "www-googletagmanager.l.google.com"
   - "www.apple.com"
@@ -955,6 +951,7 @@ domain_suffix_set:
   - "alibabacloud.com.my"
   - "alibabacloud.com.sg"
   - "alibabacloud.com.tw"
+  - "alibabacloudsso.com"
   - "alicloud.com"
   - "alienware.ae"
   - "alienware.at"
@@ -1211,6 +1208,7 @@ domain_suffix_set:
   - "apple-store.net"
   - "apple-store.wang"
   - "apple-studies.com"
+  - "apple-support.akadns.net"
   - "apple-usa.net"
   - "apple-watch.com.ru"
   - "apple.ae"
@@ -1234,6 +1232,7 @@ domain_suffix_set:
   - "apple.co.uk"
   - "apple.com"
   - "apple.com.af"
+  - "apple.com.akadns.net"
   - "apple.com.au"
   - "apple.com.bo"
   - "apple.com.br"
@@ -1241,6 +1240,7 @@ domain_suffix_set:
   - "apple.com.co"
   - "apple.com.de"
   - "apple.com.do"
+  - "apple.com.edgekey.net"
   - "apple.com.gr"
   - "apple.com.gy"
   - "apple.com.jm"
@@ -2530,6 +2530,7 @@ domain_suffix_set:
   - "cdkworkshop.com"
   - "cdmatech.com"
   - "cdn-apple.com"
+  - "cdn-apple.com.akadns.net"
   - "cdn-vk.net"
   - "cdn-vk.ru"
   - "cdninstagram.com"
@@ -4599,7 +4600,9 @@ domain_suffix_set:
   - "icloud-sandbox.com"
   - "icloud.ch"
   - "icloud.com"
+  - "icloud.com.akadns.net"
   - "icloud.com.cn"
+  - "icloud.com.edgekey.net"
   - "icloud.de"
   - "icloud.ee"
   - "icloud.fi"
@@ -5410,6 +5413,7 @@ domain_suffix_set:
   - "lovemarca.com"
   - "lovina.app"
   - "lrfdsoftware.com"
+  - "ls-apple.com.akadns.net"
   - "luckysrv.de"
   - "lunchwithpype.com"
   - "lvcampaign.com"
@@ -6301,6 +6305,7 @@ domain_suffix_set:
   - "oracleimg.com"
   - "oracleinfinity.io"
   - "orbitera.com"
+  - "origin-apple.com.akadns.net"
   - "orithegame.com"
   - "orthopaedic-cadcam.com"
   - "orthotics-cadcam.com"
@@ -6474,6 +6479,7 @@ domain_suffix_set:
   - "publicsuffix.org"
   - "publishproxy.com"
   - "pullstring.net"
+  - "push-apple.com.akadns.net"
   - "pushgrow.io"
   - "pv-cdn.net"
   - "pwabuilder.com"

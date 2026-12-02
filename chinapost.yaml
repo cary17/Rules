@@ -1,8 +1,8 @@
 # NAME: chinapost
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN-SUFFIX: 13
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN-SUFFIX: 14
 # DOMAIN-KEYWORD: 1
-# TOTAL: 14
+# TOTAL: 15
 domain_suffix_set:
   - "11183.com.cn"
   - "11185.cn"
@@ -17,5 +17,6 @@ domain_suffix_set:
   - "psbc.com"
   - "ule.com"
   - "ulecdn.com"
+  - "youcash.com"
 domain_keyword_set:
   - "chinapost"
