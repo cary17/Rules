@@ -1,7 +1,7 @@
 # NAME: alibaba@!cn
-# UPDATED: 2026-12-01 15:53:13 +08:00
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# UPDATED: 2026-12-02 22:38:25 +08:00
+# DOMAIN-SUFFIX: 39
+# TOTAL: 39
 DOMAIN-SUFFIX,ae-rus.net
 DOMAIN-SUFFIX,aedns.ru
 DOMAIN-SUFFIX,aeplatform.ru
@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,aliexpress.ru
 DOMAIN-SUFFIX,alihealth.hk

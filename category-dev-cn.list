@@ -1,8 +1,8 @@
 # NAME: category-dev-cn
-# UPDATED: 2026-12-01 15:53:13 +08:00
+# UPDATED: 2026-12-02 22:38:25 +08:00
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 138
-# TOTAL: 147
+# DOMAIN-SUFFIX: 139
+# TOTAL: 148
 DOMAIN,p1-juejin.byteimg.com
 DOMAIN,p2-juejin.byteimg.com
 DOMAIN,p3-juejin.byteimg.com
@@ -64,6 +64,7 @@ DOMAIN-SUFFIX,gitcode.com
 DOMAIN-SUFFIX,gitcode.net
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,gneec.com
 DOMAIN-SUFFIX,gneec.com.cn
 DOMAIN-SUFFIX,gneec3.com
