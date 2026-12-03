@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
-# UPDATED: 2026-12-02 22:38:25 +08:00
+# UPDATED: 2026-12-04 02:55:31 +08:00
 # DOMAIN: 250
-# DOMAIN-SUFFIX: 23612
-# TOTAL: 23862
+# DOMAIN-SUFFIX: 23614
+# TOTAL: 23864
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -21359,6 +21359,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,video-jav.net
 DOMAIN-SUFFIX,video-one.com
 DOMAIN-SUFFIX,video.fc2.com
@@ -23354,6 +23355,7 @@ DOMAIN-SUFFIX,yazhouse8.com
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,ydn.com.tw

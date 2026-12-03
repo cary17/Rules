@@ -1,8 +1,8 @@
 # NAME: category-companies
-# UPDATED: 2026-12-02 22:38:25 +08:00
+# UPDATED: 2026-12-04 02:55:31 +08:00
 # DOMAIN: 613
-# DOMAIN-SUFFIX: 7585
-# TOTAL: 8198
+# DOMAIN-SUFFIX: 7587
+# TOTAL: 8200
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,a1.mzstatic.com
@@ -7372,6 +7372,7 @@ DOMAIN-SUFFIX,vezet.ru
 DOMAIN-SUFFIX,vfabric.net
 DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,vfsforgit.org
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,videobreakdown.com
 DOMAIN-SUFFIX,videochampion.com
 DOMAIN-SUFFIX,videoindexer.ai
@@ -7984,6 +7985,7 @@ DOMAIN-SUFFIX,yastatic.net
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,yho.com
 DOMAIN-SUFFIX,yimg.com

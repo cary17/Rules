@@ -1,9 +1,9 @@
 # NAME: mailru
-# UPDATED: 2026-12-02 22:38:25 +08:00
+# UPDATED: 2026-12-04 02:55:31 +08:00
 # DOMAIN: 34
-# DOMAIN-SUFFIX: 225
+# DOMAIN-SUFFIX: 226
 # DOMAIN-KEYWORD: 5
-# TOTAL: 264
+# TOTAL: 265
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad4.mail.ru
@@ -261,6 +261,7 @@ DOMAIN-SUFFIX,xn--80asgb.xn--p1ai
 DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
 DOMAIN-SUFFIX,yaklass.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,youla.io
 DOMAIN-SUFFIX,youla.ru
 DOMAIN-KEYWORD,odnoklassniki
