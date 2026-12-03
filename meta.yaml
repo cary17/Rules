@@ -1,8 +1,8 @@
 # NAME: meta
-# UPDATED: 2026-12-02 22:38:25 +08:00
-# DOMAIN-SUFFIX: 261
+# UPDATED: 2026-12-04 02:55:31 +08:00
+# DOMAIN-SUFFIX: 262
 # DOMAIN-KEYWORD: 10
-# TOTAL: 271
+# TOTAL: 272
 domain_suffix_set:
   - "accountkit.com"
   - "acebooik.com"
@@ -257,6 +257,7 @@ domain_suffix_set:
   - "threads.com"
   - "threads.net"
   - "toplayerserver.com"
+  - "vibes.ai"
   - "wa.me"
   - "workplace.com"
   - "workplaceusecases.com"

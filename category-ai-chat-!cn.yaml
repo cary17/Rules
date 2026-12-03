@@ -1,9 +1,9 @@
 # NAME: category-ai-chat-!cn
-# UPDATED: 2026-12-02 22:38:25 +08:00
+# UPDATED: 2026-12-04 02:55:31 +08:00
 # DOMAIN: 37
-# DOMAIN-SUFFIX: 182
+# DOMAIN-SUFFIX: 186
 # DOMAIN-REGEX: 1
-# TOTAL: 220
+# TOTAL: 224
 domain_set:
   - "ai.google.dev"
   - "alkalicore-pa.clients6.google.com"
@@ -44,9 +44,11 @@ domain_set:
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
 domain_suffix_set:
   - "agentclientprotocol.com"
+  - "ai.meta.com"
   - "ai.studio"
   - "aicode.googleapis.com"
   - "aida.googleapis.com"
+  - "aidemos.meta.com"
   - "aisandbox-pa.googleapis.com"
   - "aistudio.google.com"
   - "ant.dev"
@@ -159,6 +161,7 @@ domain_suffix_set:
   - "labstailwind.pa.googleapis.com"
   - "langchain.com"
   - "liveperson.net"
+  - "llama.com"
   - "lmstudio.ai"
   - "lovart.ai"
   - "lpsnmedia.net"
@@ -219,6 +222,7 @@ domain_suffix_set:
   - "tripo3d.ai"
   - "turn.livekit.cloud"
   - "typesafe.ai"
+  - "vibes.ai"
   - "windsurf.build"
   - "windsurf.com"
   - "x.ai"

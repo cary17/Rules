@@ -1,9 +1,9 @@
 # NAME: category-companies
-# UPDATED: 2026-12-02 22:38:25 +08:00
+# UPDATED: 2026-12-04 02:55:31 +08:00
 # DOMAIN: 613
-# DOMAIN-SUFFIX: 7585
+# DOMAIN-SUFFIX: 7587
 # DOMAIN-REGEX: 6
-# TOTAL: 8204
+# TOTAL: 8206
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -7375,6 +7375,7 @@ domain_suffix_set:
   - "vfabric.net"
   - "vfsforgit.com"
   - "vfsforgit.org"
+  - "vibes.ai"
   - "videobreakdown.com"
   - "videochampion.com"
   - "videoindexer.ai"
@@ -7987,6 +7988,7 @@ domain_suffix_set:
   - "yb-payment.ru"
   - "yccdn.ru"
   - "yclients.com"
+  - "yclients.ru"
   - "ydb.tech"
   - "yho.com"
   - "yimg.com"

@@ -1,9 +1,9 @@
 # NAME: cn
-# UPDATED: 2026-12-02 22:38:25 +08:00
+# UPDATED: 2026-12-04 02:55:31 +08:00
 # DOMAIN: 610
-# DOMAIN-SUFFIX: 9031
+# DOMAIN-SUFFIX: 9042
 # DOMAIN-REGEX: 8
-# TOTAL: 9649
+# TOTAL: 9660
 domain_set:
   - "2mdn-cn.net"
   - "2mdn.net"
@@ -1987,6 +1987,7 @@ domain_suffix_set:
   - "bjd.com.cn"
   - "bjinfobank.com"
   - "bjnews.com.cn"
+  - "bjsubway.com"
   - "bjyouth.net"
   - "bkapigw.com"
   - "bkapps.com"
@@ -3074,6 +3075,7 @@ domain_suffix_set:
   - "ctripteam.com"
   - "ctsbw.com"
   - "ctsec.com"
+  - "cttic.cn"
   - "ctvpost.com"
   - "ctwcdn.cn"
   - "ctxcdn.cn"
@@ -4064,6 +4066,7 @@ domain_suffix_set:
   - "gdctyiptv.cn"
   - "gdjdxy.com"
   - "gdliontech.com"
+  - "gdpass.com"
   - "gdrc.com"
   - "gdt.qq.com"
   - "gdtimg.com"
@@ -4290,6 +4293,10 @@ domain_suffix_set:
   - "gzctyiptv.cn"
   - "gzjkoa.com"
   - "gzlzfm.com"
+  - "gzmtr.cc"
+  - "gzmtr.cn"
+  - "gzmtr.com"
+  - "gzmtrticket.com"
   - "gztv.com"
   - "gzurl.cn"
   - "gzwanju.com"
@@ -5789,6 +5796,7 @@ domain_suffix_set:
   - "lingkou.xyz"
   - "linglong.space"
   - "linglonglife.com"
+  - "lingnanpass.com"
   - "lingshoujia.com"
   - "lingxigames.com"
   - "lingxing.com"
@@ -7354,6 +7362,7 @@ domain_suffix_set:
   - "shenjing.com"
   - "shenmayouxi.com"
   - "shenzhenair.com"
+  - "shenzhenmc.com"
   - "shenzhentong.com"
   - "sheui.com"
   - "shfft.com"
@@ -7686,6 +7695,7 @@ domain_suffix_set:
   - "szhk.com"
   - "szjlc.cn"
   - "szlcsc.com"
+  - "szmc.net"
   - "sznews.com"
   - "szpgm.com"
   - "szse.cn"
@@ -9264,6 +9274,7 @@ domain_suffix_set:
   - "youzu.com"
   - "yowhale.com"
   - "yoyojie.com"
+  - "yoyoticket.com"
   - "yoyou.com"
   - "ypppt.com"
   - "yqb.com"
@@ -9648,11 +9659,11 @@ domain_suffix_set:
   - "zzzcaculator.top"
   - "zzzmap.com"
 domain_regex_set:
-  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
-  - "^nis.+\\.10010\\.com$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
-  - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
-  - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
   - "^.+-mihayo\\.akamaized\\.net$"
+  - "^nis.+\\.10010\\.com$"
+  - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
+  - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
