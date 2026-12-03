@@ -252,6 +252,7 @@ payload:
     - "DOMAIN-SUFFIX,threads.com"
     - "DOMAIN-SUFFIX,threads.net"
     - "DOMAIN-SUFFIX,toplayerserver.com"
+    - "DOMAIN-SUFFIX,vibes.ai"
     - "DOMAIN-SUFFIX,wa.me"
     - "DOMAIN-SUFFIX,workplace.com"
     - "DOMAIN-SUFFIX,workplaceusecases.com"
