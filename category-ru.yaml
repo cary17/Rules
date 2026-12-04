@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-04 02:55:31 +08:00
+# UPDATED: 2026-12-05 07:55:46 +08:00
 # DOMAIN: 224
-# DOMAIN-SUFFIX: 943
-# TOTAL: 1167
+# DOMAIN-SUFFIX: 944
+# TOTAL: 1168
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -747,6 +747,7 @@ domain_suffix_set:
   - "ozonru.me"
   - "ozonusercontent.com"
   - "paywb.com"
+  - "payzonaecom.com"
   - "perekrestok.com"
   - "pixonic.com"
   - "pobeda.page"

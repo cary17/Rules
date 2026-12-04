@@ -1,7 +1,7 @@
 # NAME: tld-!cn
-# UPDATED: 2026-12-04 02:55:31 +08:00
-# DOMAIN-SUFFIX: 829
-# TOTAL: 829
+# UPDATED: 2026-12-05 07:55:46 +08:00
+# DOMAIN-SUFFIX: 817
+# TOTAL: 817
 domain_suffix_set:
   - ".aaa"
   - ".aarp"
@@ -85,7 +85,6 @@ domain_suffix_set:
   - ".bd"
   - ".be"
   - ".beats"
-  - ".bentley"
   - ".berlin"
   - ".bestbuy"
   - ".bf"
@@ -169,7 +168,6 @@ domain_suffix_set:
   - ".cy"
   - ".cymru"
   - ".cz"
-  - ".dabur"
   - ".dad"
   - ".dating"
   - ".datsun"
@@ -192,7 +190,6 @@ domain_suffix_set:
   - ".domains"
   - ".dtv"
   - ".dubai"
-  - ".dunlop"
   - ".dupont"
   - ".durban"
   - ".dvag"
@@ -290,7 +287,6 @@ domain_suffix_set:
   - ".hbo"
   - ".hdfc"
   - ".hdfcbank"
-  - ".helsinki"
   - ".hermes"
   - ".hisamitsu"
   - ".hitachi"
@@ -352,7 +348,6 @@ domain_suffix_set:
   - ".joburg"
   - ".jp"
   - ".jprs"
-  - ".juniper"
   - ".kddi"
   - ".ke"
   - ".kerryhotels"
@@ -382,7 +377,6 @@ domain_suffix_set:
   - ".lacaixa"
   - ".lamborghini"
   - ".lamer"
-  - ".lancaster"
   - ".landrover"
   - ".lanxess"
   - ".lasalle"
@@ -399,7 +393,6 @@ domain_suffix_set:
   - ".lidl"
   - ".lilly"
   - ".lincoln"
-  - ".lipsy"
   - ".lk"
   - ".locker"
   - ".locus"
@@ -465,7 +458,6 @@ domain_suffix_set:
   - ".na"
   - ".nab"
   - ".nagoya"
-  - ".natura"
   - ".nba"
   - ".nc"
   - ".ne"
@@ -538,7 +530,6 @@ domain_suffix_set:
   - ".pohl"
   - ".porn"
   - ".pr"
-  - ".pramerica"
   - ".praxi"
   - ".prof"
   - ".progressive"
@@ -551,7 +542,6 @@ domain_suffix_set:
   - ".qa"
   - ".quebec"
   - ".re"
-  - ".redstone"
   - ".redumbrella"
   - ".reliance"
   - ".rexroth"
@@ -601,7 +591,6 @@ domain_suffix_set:
   - ".sh"
   - ".shangrila"
   - ".sharp"
-  - ".shaw"
   - ".shell"
   - ".shia"
   - ".si"
@@ -723,7 +712,6 @@ domain_suffix_set:
   - ".windows"
   - ".wine"
   - ".wme"
-  - ".wolterskluwer"
   - ".woodside"
   - ".ws"
   - ".wtc"

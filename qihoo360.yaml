@@ -1,12 +1,11 @@
 # NAME: qihoo360
-# UPDATED: 2026-12-04 02:55:31 +08:00
-# DOMAIN-SUFFIX: 104
+# UPDATED: 2026-12-05 07:55:46 +08:00
+# DOMAIN-SUFFIX: 103
 # DOMAIN-KEYWORD: 2
-# TOTAL: 106
+# TOTAL: 105
 domain_suffix_set:
   - ".anquan"
   - ".shouji"
-  - ".xihuan"
   - ".yun"
   - "360-api.cn"
   - "360-g.cn"
