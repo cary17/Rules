@@ -1,8 +1,8 @@
 # NAME: category-finance
-# UPDATED: 2026-12-04 02:55:31 +08:00
+# UPDATED: 2026-12-05 07:55:46 +08:00
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 658
-# TOTAL: 661
+# DOMAIN-SUFFIX: 659
+# TOTAL: 662
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,visor.sberbank.ru
@@ -415,6 +415,7 @@ DOMAIN-SUFFIX,otpbank.ru
 DOMAIN-SUFFIX,parsian-bank.com
 DOMAIN-SUFFIX,payment.ru
 DOMAIN-SUFFIX,paypay-bank.co.jp
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pervbank.ru
 DOMAIN-SUFFIX,phoenix-ca.ru
 DOMAIN-SUFFIX,pikhtabank.ru

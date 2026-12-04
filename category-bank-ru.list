@@ -1,8 +1,8 @@
 # NAME: category-bank-ru
-# UPDATED: 2026-12-04 02:55:31 +08:00
+# UPDATED: 2026-12-05 07:55:46 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 355
-# TOTAL: 356
+# DOMAIN-SUFFIX: 356
+# TOTAL: 357
 DOMAIN,visor.sberbank.ru
 DOMAIN-SUFFIX,2w.ru
 DOMAIN-SUFFIX,4c.ru
@@ -187,6 +187,7 @@ DOMAIN-SUFFIX,okbank.ru
 DOMAIN-SUFFIX,orbank.ru
 DOMAIN-SUFFIX,otpbank.ru
 DOMAIN-SUFFIX,payment.ru
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pervbank.ru
 DOMAIN-SUFFIX,phoenix-ca.ru
 DOMAIN-SUFFIX,pikhtabank.ru

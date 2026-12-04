@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-04 02:55:31 +08:00
+# UPDATED: 2026-12-05 07:55:46 +08:00
 # DOMAIN: 224
-# DOMAIN-SUFFIX: 943
-# TOTAL: 1167
+# DOMAIN-SUFFIX: 944
+# TOTAL: 1168
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,activate.activation-v2.kaspersky.com
@@ -745,6 +745,7 @@ DOMAIN-SUFFIX,ozonru.eu
 DOMAIN-SUFFIX,ozonru.me
 DOMAIN-SUFFIX,ozonusercontent.com
 DOMAIN-SUFFIX,paywb.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,perekrestok.com
 DOMAIN-SUFFIX,pixonic.com
 DOMAIN-SUFFIX,pobeda.page
