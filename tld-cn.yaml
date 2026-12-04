@@ -13,7 +13,6 @@ payload:
     - "DOMAIN-WILDCARD,*.tmall"
     - "DOMAIN-WILDCARD,*.unicom"
     - "DOMAIN-WILDCARD,*.weibo"
-    - "DOMAIN-WILDCARD,*.xihuan"
     - "DOMAIN-WILDCARD,*.xn--1qqw23a"
     - "DOMAIN-WILDCARD,*.xn--3bst00m"
     - "DOMAIN-WILDCARD,*.xn--3ds443g"

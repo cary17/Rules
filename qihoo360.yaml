@@ -1,7 +1,6 @@
 payload:
     - "DOMAIN-WILDCARD,*.anquan"
     - "DOMAIN-WILDCARD,*.shouji"
-    - "DOMAIN-WILDCARD,*.xihuan"
     - "DOMAIN-WILDCARD,*.yun"
     - "DOMAIN-SUFFIX,360-api.cn"
     - "DOMAIN-SUFFIX,360-g.cn"
