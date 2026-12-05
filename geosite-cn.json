@@ -1488,7 +1488,6 @@
         "amzndns-cn.net",
         "analog.com",
         "analytics.163.com",
-        "analytics.tiktok.com",
         "anav.com",
         "ancientbooks.cn",
         "andfx.cn",
@@ -3478,7 +3477,6 @@
         "drp321.com",
         "druid.vip",
         "drvceo.com",
-        "dt.dbankcloud.ru",
         "dtsbc.com.cn",
         "dtstatic.com",
         "du8.ltd",
@@ -4548,7 +4546,6 @@
         "hteacher.net",
         "htjsq.com",
         "htjsq.mobi",
-        "htrace.wetvinfo.com",
         "htsc.com.cn",
         "htsec.com",
         "httpdns-api.aliyuncs.com",
@@ -9682,13 +9679,13 @@
         "zzzmap.com"
       ],
       "domain_regex": [
+        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
         "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
         ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
-        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-        "^nis.+\\.10010\\.com$",
         ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
-        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
         "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+        "^nis.+\\.10010\\.com$",
+        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
         "^.+-mihayo\\.akamaized\\.net$"
       ]
     }
