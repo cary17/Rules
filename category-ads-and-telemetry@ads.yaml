@@ -1,9 +1,9 @@
 # NAME: category-ads-and-telemetry@ads
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN: 158
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN: 160
 # DOMAIN-SUFFIX: 578
 # DOMAIN-REGEX: 1
-# TOTAL: 737
+# TOTAL: 739
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -104,6 +104,8 @@ domain_set:
   - "metrics.21-school.ru"
   - "metrika.kontur.ru"
   - "new-adv.ozon.ru"
+  - "o207216.ingest.sentry.io"
+  - "o207216.ingest.us.sentry.io"
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"
   - "o4504926511693824.ingest.sentry.io"

@@ -1,8 +1,8 @@
 # NAME: geolocation-cn@telemetry
-# UPDATED: 2026-12-05 07:55:46 +08:00
+# UPDATED: 2026-12-06 07:12:18 +08:00
 # DOMAIN: 11
-# DOMAIN-SUFFIX: 112
-# TOTAL: 123
+# DOMAIN-SUFFIX: 111
+# TOTAL: 122
 domain_set:
   - "apilog-web.acfun.cn"
   - "log-sdk.gifshow.com"
@@ -70,7 +70,6 @@ domain_suffix_set:
   - "h-adashx.ut.taobao.com"
   - "h-adashx.ut.youku.com"
   - "h-adashx4yt.ut.taobao.com"
-  - "htrace.wetvinfo.com"
   - "ifacelog.iqiyi.com"
   - "log-upload.mihoyo.com"
   - "log.hunantv.com"

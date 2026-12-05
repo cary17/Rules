@@ -1,9 +1,9 @@
 # NAME: category-ai-chat-!cn
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN: 37
-# DOMAIN-SUFFIX: 186
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN: 39
+# DOMAIN-SUFFIX: 188
 # DOMAIN-REGEX: 1
-# TOTAL: 224
+# TOTAL: 228
 domain_set:
   - "ai.google.dev"
   - "alkalicore-pa.clients6.google.com"
@@ -28,6 +28,8 @@ domain_set:
   - "notebooklm-pa.googleapis.com"
   - "notebooklm.googleapis.com"
   - "o1158394.ingest.us.sentry.io"
+  - "o207216.ingest.sentry.io"
+  - "o207216.ingest.us.sentry.io"
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"
   - "openai.qualtrics.com"
@@ -195,6 +197,7 @@ domain_suffix_set:
   - "openai.com"
   - "openai.com.cdn.cloudflare.net"
   - "openai.org"
+  - "openaimerge.com"
   - "openart.ai"
   - "openclaw.ai"
   - "opencode.ai"
@@ -210,6 +213,7 @@ domain_suffix_set:
   - "proactivebackend-pa.googleapis.com"
   - "qoder.com"
   - "robinfrontend-pa.googleapis.com"
+  - "searchgpt.com"
   - "sider.ai"
   - "sora.com"
   - "spicywriter.com"

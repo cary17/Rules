@@ -1,7 +1,7 @@
 # NAME: huawei@!cn
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN-SUFFIX: 45
-# TOTAL: 45
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN-SUFFIX: 46
+# TOTAL: 46
 domain_suffix_set:
   - "ae-ad-1.myhuaweicloud.com"
   - "af-east-201.myhuaweicloud.com"
@@ -23,6 +23,7 @@ domain_suffix_set:
   - "as-south-207.myhuaweicloud.com"
   - "ca-east-201.myhuaweicloud.com"
   - "dbankcloud.ru"
+  - "dt.dbankcloud.ru"
   - "eu-central-201.myhuaweicloud.com"
   - "eu-central-202.myhuaweicloud.com"
   - "eu-north-201.myhuaweicloud.com"

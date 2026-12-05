@@ -1,8 +1,8 @@
 # NAME: category-cryptocurrency
-# UPDATED: 2026-12-05 07:55:46 +08:00
+# UPDATED: 2026-12-06 07:12:18 +08:00
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 233
-# TOTAL: 241
+# DOMAIN-SUFFIX: 239
+# TOTAL: 247
 domain_set:
   - "bybit-exchange.github.io"
   - "bybit.ada.support"
@@ -88,6 +88,9 @@ domain_suffix_set:
   - "bybit.biz"
   - "bybit.cloud"
   - "bybit.com"
+  - "bybit.eu"
+  - "bybit.kz"
+  - "bybit.org"
   - "bybitglobal.com"
   - "bycbe.com"
   - "bycsi.com"
@@ -129,6 +132,8 @@ domain_suffix_set:
   - "etherscan.io"
   - "fantom.foundation"
   - "fantom.network"
+  - "ffbbbdc6d3c353211fe2ba39c9f744cd.com"
+  - "ffe390afd658c19dcbf707e0597b846d.de"
   - "fiat24.com"
   - "flare.network"
   - "fundingrates.xyz"
@@ -236,6 +241,7 @@ domain_suffix_set:
   - "wiseid.com"
   - "wisekey.com"
   - "wisekey.com.hk"
+  - "wsot2022.com"
   - "wynd.network"
   - "wyndlabs.ai"
   - "xhpjc6-cdn-settings.appsflyersdk.com"

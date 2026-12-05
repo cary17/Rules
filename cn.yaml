@@ -1,9 +1,9 @@
 # NAME: cn
-# UPDATED: 2026-12-05 07:55:46 +08:00
+# UPDATED: 2026-12-06 07:12:18 +08:00
 # DOMAIN: 610
-# DOMAIN-SUFFIX: 9065
+# DOMAIN-SUFFIX: 9062
 # DOMAIN-REGEX: 8
-# TOTAL: 9683
+# TOTAL: 9680
 domain_set:
   - "2mdn-cn.net"
   - "2mdn.net"
@@ -1489,7 +1489,6 @@ domain_suffix_set:
   - "amzndns-cn.net"
   - "analog.com"
   - "analytics.163.com"
-  - "analytics.tiktok.com"
   - "anav.com"
   - "ancientbooks.cn"
   - "andfx.cn"
@@ -3479,7 +3478,6 @@ domain_suffix_set:
   - "drp321.com"
   - "druid.vip"
   - "drvceo.com"
-  - "dt.dbankcloud.ru"
   - "dtsbc.com.cn"
   - "dtstatic.com"
   - "du8.ltd"
@@ -4549,7 +4547,6 @@ domain_suffix_set:
   - "hteacher.net"
   - "htjsq.com"
   - "htjsq.mobi"
-  - "htrace.wetvinfo.com"
   - "htsc.com.cn"
   - "htsec.com"
   - "httpdns-api.aliyuncs.com"
@@ -9682,11 +9679,11 @@ domain_suffix_set:
   - "zzzcaculator.top"
   - "zzzmap.com"
 domain_regex_set:
+  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
   - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
-  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
-  - "^nis.+\\.10010\\.com$"
   - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
-  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+  - "^nis.+\\.10010\\.com$"
+  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
   - "^.+-mihayo\\.akamaized\\.net$"

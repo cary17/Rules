@@ -1,8 +1,8 @@
 # NAME: category-cn-expat
-# UPDATED: 2026-12-05 07:55:46 +08:00
+# UPDATED: 2026-12-06 07:12:18 +08:00
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 374
-# TOTAL: 383
+# DOMAIN-SUFFIX: 377
+# TOTAL: 386
 domain_set:
   - "bytedance.map.fastly.net"
   - "community.oneplus.com"
@@ -70,6 +70,7 @@ domain_suffix_set:
   - "alihealth.hk"
   - "alipay.hk"
   - "alipaymo.com"
+  - "analytics.tiktok.com"
   - "anker-in.com"
   - "anker.com"
   - "ankersolix.com"
@@ -179,6 +180,7 @@ domain_suffix_set:
   - "didimobility.co.jp"
   - "dola.com"
   - "dreamcast.hk"
+  - "dt.dbankcloud.ru"
   - "easebar.com"
   - "emsec.hk"
   - "esp32.com"
@@ -213,6 +215,7 @@ domain_suffix_set:
   - "hhtravel.com.tw"
   - "hk.file.myqcloud.com"
   - "hk.weibo.com"
+  - "htrace.wetvinfo.com"
   - "huaweicloud-dns.net"
   - "huaweicloud-dns.org"
   - "ibytedtos.com"

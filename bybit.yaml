@@ -1,8 +1,8 @@
 # NAME: bybit
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN-SUFFIX: 9
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN-SUFFIX: 12
 # DOMAIN-KEYWORD: 1
-# TOTAL: 10
+# TOTAL: 13
 domain_suffix_set:
   - "byabcde.com"
   - "byapis.com"
@@ -13,5 +13,8 @@ domain_suffix_set:
   - "byd3c3.com"
   - "bymj.io"
   - "bytick.com"
+  - "ffbbbdc6d3c353211fe2ba39c9f744cd.com"
+  - "ffe390afd658c19dcbf707e0597b846d.de"
+  - "wsot2022.com"
 domain_keyword_set:
   - "bybit"

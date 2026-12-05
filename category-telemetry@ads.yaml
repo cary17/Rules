@@ -1,8 +1,8 @@
 # NAME: category-telemetry@ads
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN: 50
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN: 52
 # DOMAIN-SUFFIX: 146
-# TOTAL: 196
+# TOTAL: 198
 domain_set:
   - "analytics-stage.wildberries.ru"
   - "analytics.mobile.yandex.net"
@@ -23,6 +23,8 @@ domain_set:
   - "mc.yango.com"
   - "metrics.21-school.ru"
   - "metrika.kontur.ru"
+  - "o207216.ingest.sentry.io"
+  - "o207216.ingest.us.sentry.io"
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"
   - "o4504926511693824.ingest.sentry.io"

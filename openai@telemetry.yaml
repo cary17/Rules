@@ -1,8 +1,10 @@
 # NAME: openai@telemetry
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN: 3
-# TOTAL: 3
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN: 5
+# TOTAL: 5
 domain_set:
   - "browser-intake-datadoghq.com"
+  - "o207216.ingest.sentry.io"
+  - "o207216.ingest.us.sentry.io"
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"

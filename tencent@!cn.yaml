@@ -1,8 +1,8 @@
 # NAME: tencent@!cn
-# UPDATED: 2026-12-05 07:55:46 +08:00
+# UPDATED: 2026-12-06 07:12:18 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 71
-# TOTAL: 72
+# DOMAIN-SUFFIX: 72
+# TOTAL: 73
 domain_set:
   - "wetv.qq.com"
 domain_suffix_set:
@@ -49,6 +49,7 @@ domain_suffix_set:
   - "eu-moscow.tencentcos.com.cn"
   - "ger.file.myqcloud.com"
   - "hk.file.myqcloud.com"
+  - "htrace.wetvinfo.com"
   - "intltencentcos.com"
   - "levelinfinite.com"
   - "na-ashburn.myqcloud.com"
