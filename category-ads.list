@@ -1,9 +1,9 @@
 # NAME: category-ads
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN: 159
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN: 161
 # DOMAIN-SUFFIX: 690
 # DOMAIN-WILDCARD: 10
-# TOTAL: 859
+# TOTAL: 861
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -104,6 +104,8 @@ DOMAIN,mc.yango.com
 DOMAIN,metrics.21-school.ru
 DOMAIN,metrika.kontur.ru
 DOMAIN,new-adv.ozon.ru
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io

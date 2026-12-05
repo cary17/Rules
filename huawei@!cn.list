@@ -1,7 +1,7 @@
 # NAME: huawei@!cn
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN-SUFFIX: 45
-# TOTAL: 45
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN-SUFFIX: 46
+# TOTAL: 46
 DOMAIN-SUFFIX,ae-ad-1.myhuaweicloud.com
 DOMAIN-SUFFIX,af-east-201.myhuaweicloud.com
 DOMAIN-SUFFIX,af-north-1.myhuaweicloud.com
@@ -22,6 +22,7 @@ DOMAIN-SUFFIX,as-south-205.myhuaweicloud.com
 DOMAIN-SUFFIX,as-south-207.myhuaweicloud.com
 DOMAIN-SUFFIX,ca-east-201.myhuaweicloud.com
 DOMAIN-SUFFIX,dbankcloud.ru
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,eu-central-201.myhuaweicloud.com
 DOMAIN-SUFFIX,eu-central-202.myhuaweicloud.com
 DOMAIN-SUFFIX,eu-north-201.myhuaweicloud.com
