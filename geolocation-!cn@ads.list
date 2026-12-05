@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn@ads
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN: 131
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN: 133
 # DOMAIN-SUFFIX: 166
-# TOTAL: 297
+# TOTAL: 299
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -87,6 +87,8 @@ DOMAIN,mc.yandex.com
 DOMAIN,mc.yandex.net
 DOMAIN,mc.yango.com
 DOMAIN,new-adv.ozon.ru
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io

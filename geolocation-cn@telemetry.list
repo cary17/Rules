@@ -1,8 +1,8 @@
 # NAME: geolocation-cn@telemetry
-# UPDATED: 2026-12-05 07:55:46 +08:00
+# UPDATED: 2026-12-06 07:12:18 +08:00
 # DOMAIN: 11
-# DOMAIN-SUFFIX: 112
-# TOTAL: 123
+# DOMAIN-SUFFIX: 111
+# TOTAL: 122
 DOMAIN,apilog-web.acfun.cn
 DOMAIN,log-sdk.gifshow.com
 DOMAIN,log3-applog-hl.fqnovel.com
@@ -68,7 +68,6 @@ DOMAIN-SUFFIX,h-adashx.ut.ele.me
 DOMAIN-SUFFIX,h-adashx.ut.taobao.com
 DOMAIN-SUFFIX,h-adashx.ut.youku.com
 DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
-DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,ifacelog.iqiyi.com
 DOMAIN-SUFFIX,log-upload.mihoyo.com
 DOMAIN-SUFFIX,log.hunantv.com

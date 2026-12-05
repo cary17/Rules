@@ -1,8 +1,10 @@
 # NAME: openai@ads
-# UPDATED: 2026-12-05 07:55:46 +08:00
-# DOMAIN: 4
-# TOTAL: 4
+# UPDATED: 2026-12-06 07:12:18 +08:00
+# DOMAIN: 6
+# TOTAL: 6
 DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
