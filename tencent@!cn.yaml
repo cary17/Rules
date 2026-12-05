@@ -43,6 +43,7 @@ payload:
     - "DOMAIN-SUFFIX,eu-moscow.tencentcos.com.cn"
     - "DOMAIN-SUFFIX,ger.file.myqcloud.com"
     - "DOMAIN-SUFFIX,hk.file.myqcloud.com"
+    - "DOMAIN-SUFFIX,htrace.wetvinfo.com"
     - "DOMAIN-SUFFIX,intltencentcos.com"
     - "DOMAIN-SUFFIX,levelinfinite.com"
     - "DOMAIN-SUFFIX,na-ashburn.myqcloud.com"
