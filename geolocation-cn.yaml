@@ -1,5 +1,5 @@
 # NAME: geolocation-cn
-# UPDATED: 2026-12-09 10:38:09 +08:00
+# UPDATED: 2026-12-10 14:55:02 +08:00
 # DOMAIN: 610
 # DOMAIN-SUFFIX: 9061
 # DOMAIN-REGEX: 8
@@ -9678,11 +9678,11 @@ domain_suffix_set:
   - "zzzcaculator.top"
   - "zzzmap.com"
 domain_regex_set:
-  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
-  - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
-  - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
-  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-  - "^nis.+\\.10010\\.com$"
   - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
+  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+  - "^nis.+\\.10010\\.com$"
+  - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
   - "^.+-mihayo\\.akamaized\\.net$"
+  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+  - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
