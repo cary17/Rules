@@ -1,9 +1,9 @@
 # NAME: category-ai-chat-!cn
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 39
-# DOMAIN-SUFFIX: 188
+# DOMAIN-SUFFIX: 190
 # DOMAIN-REGEX: 1
-# TOTAL: 228
+# TOTAL: 230
 domain_set:
   - "ai.google.dev"
   - "alkalicore-pa.clients6.google.com"
@@ -212,6 +212,8 @@ domain_suffix_set:
   - "pplx.ai"
   - "proactivebackend-pa.googleapis.com"
   - "qoder.com"
+  - "qwen.ai"
+  - "qwenlm.ai"
   - "robinfrontend-pa.googleapis.com"
   - "searchgpt.com"
   - "sider.ai"

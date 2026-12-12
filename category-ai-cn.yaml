@@ -1,8 +1,8 @@
 # NAME: category-ai-cn
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 131
-# TOTAL: 133
+# DOMAIN-SUFFIX: 129
+# TOTAL: 131
 domain_set:
   - "ai.zhaomi.cn"
   - "cueme-api.quark.cn"
@@ -99,8 +99,6 @@ domain_suffix_set:
   - "qianwen.aliyun.com"
   - "qianwen.com"
   - "qianwenai.com"
-  - "qwen.ai"
-  - "qwenlm.ai"
   - "rwkv.cn"
   - "rwkv.com"
   - "safeskill.cn"

@@ -1,9 +1,9 @@
 # NAME: category-entertainment-cn
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 23
-# DOMAIN-SUFFIX: 938
+# DOMAIN-SUFFIX: 945
 # DOMAIN-REGEX: 1
-# TOTAL: 962
+# TOTAL: 969
 domain_set:
   - "ads3-normal-hl.zijieapi.com"
   - "ads3-normal.zijieapi.com"
@@ -115,15 +115,21 @@ domain_suffix_set:
   - "acgvideo.com"
   - "activity-wbsj.com"
   - "activity-zhendingtech.com"
+  - "ad-cdn.qingting.fm"
+  - "ad-cdn.qtfm.cn"
   - "ad.api.3g.youku.com"
   - "ad.api.mobile.youku.com"
   - "ad.m.iqiyi.com"
   - "ad.mobile.youku.com"
+  - "ad.qingting.fm"
+  - "ad.qtfm.cn"
   - "ad.tencentmusic.com"
   - "adashx.ut.youku.com"
   - "adbehavior.ximalaya.com"
   - "adbkwai.com"
   - "adkwai.com"
+  - "adlaunch.qingting.fm"
+  - "adlaunch.qtfm.cn"
   - "ads.service.kugou.com"
   - "adse.wsa.ximalaya.com"
   - "adse.ximalaya.com"
@@ -725,6 +731,7 @@ domain_suffix_set:
   - "qimao.com"
   - "qingque.cn"
   - "qingting.fm"
+  - "qingtingfm.com"
   - "qishui.cn"
   - "qishui.com"
   - "qishui.com.cn"

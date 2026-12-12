@@ -1,8 +1,8 @@
 # NAME: category-entertainment-cn@ads
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 66
-# TOTAL: 84
+# DOMAIN-SUFFIX: 72
+# TOTAL: 90
 domain_set:
   - "ads3-normal-hl.zijieapi.com"
   - "ads3-normal.zijieapi.com"
@@ -23,15 +23,21 @@ domain_set:
   - "rtlog5-applog.fqnovel.com"
   - "wlog.kuaishou.com"
 domain_suffix_set:
+  - "ad-cdn.qingting.fm"
+  - "ad-cdn.qtfm.cn"
   - "ad.api.3g.youku.com"
   - "ad.api.mobile.youku.com"
   - "ad.m.iqiyi.com"
   - "ad.mobile.youku.com"
+  - "ad.qingting.fm"
+  - "ad.qtfm.cn"
   - "ad.tencentmusic.com"
   - "adashx.ut.youku.com"
   - "adbehavior.ximalaya.com"
   - "adbkwai.com"
   - "adkwai.com"
+  - "adlaunch.qingting.fm"
+  - "adlaunch.qtfm.cn"
   - "ads.service.kugou.com"
   - "adse.wsa.ximalaya.com"
   - "adse.ximalaya.com"

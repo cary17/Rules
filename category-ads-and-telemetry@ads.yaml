@@ -1,9 +1,9 @@
 # NAME: category-ads-and-telemetry@ads
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 160
-# DOMAIN-SUFFIX: 578
+# DOMAIN-SUFFIX: 584
 # DOMAIN-REGEX: 1
-# TOTAL: 739
+# TOTAL: 745
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -174,6 +174,8 @@ domain_suffix_set:
   - "a.youdao.com"
   - "aaid.umeng.com"
   - "acjs.aliyun.com"
+  - "ad-cdn.qingting.fm"
+  - "ad-cdn.qtfm.cn"
   - "ad.api.3g.youku.com"
   - "ad.api.mobile.youku.com"
   - "ad.api.moji.com"
@@ -185,7 +187,9 @@ domain_suffix_set:
   - "ad.mail.ru"
   - "ad.mi.com"
   - "ad.mobile.youku.com"
+  - "ad.qingting.fm"
   - "ad.qq.com"
+  - "ad.qtfm.cn"
   - "ad.qun.qq.com"
   - "ad.sina.com.cn"
   - "ad.tencentmusic.com"
@@ -217,6 +221,8 @@ domain_suffix_set:
   - "adimg.mobile.sina.cn"
   - "adimg.uve.weibo.com"
   - "adkwai.com"
+  - "adlaunch.qingting.fm"
+  - "adlaunch.qtfm.cn"
   - "admetrica.ru"
   - "admob-cn.com"
   - "admob.com"

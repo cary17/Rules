@@ -1,9 +1,9 @@
 # NAME: category-ads
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 161
-# DOMAIN-SUFFIX: 690
+# DOMAIN-SUFFIX: 696
 # DOMAIN-REGEX: 1
-# TOTAL: 852
+# TOTAL: 858
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -179,6 +179,8 @@ domain_suffix_set:
   - "aaid.umeng.com"
   - "aaxads.com"
   - "acjs.aliyun.com"
+  - "ad-cdn.qingting.fm"
+  - "ad-cdn.qtfm.cn"
   - "ad-srv.net"
   - "ad.12306.cn"
   - "ad.api.3g.youku.com"
@@ -193,7 +195,9 @@ domain_suffix_set:
   - "ad.mail.ru"
   - "ad.mi.com"
   - "ad.mobile.youku.com"
+  - "ad.qingting.fm"
   - "ad.qq.com"
+  - "ad.qtfm.cn"
   - "ad.qun.qq.com"
   - "ad.sina.com.cn"
   - "ad.tencentmusic.com"
@@ -231,6 +235,8 @@ domain_suffix_set:
   - "adivery.com"
   - "adivery.ir"
   - "adkwai.com"
+  - "adlaunch.qingting.fm"
+  - "adlaunch.qtfm.cn"
   - "admetrica.ru"
   - "admob-cn.com"
   - "admob.com"

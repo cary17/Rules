@@ -1,0 +1,11 @@
+# NAME: qingtingfm@ads
+# UPDATED: 2026-12-12 16:54:52 +08:00
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+domain_suffix_set:
+  - "ad-cdn.qingting.fm"
+  - "ad-cdn.qtfm.cn"
+  - "ad.qingting.fm"
+  - "ad.qtfm.cn"
+  - "adlaunch.qingting.fm"
+  - "adlaunch.qtfm.cn"
