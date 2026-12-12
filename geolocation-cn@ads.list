@@ -21,6 +21,8 @@ DOMAIN-SUFFIX,a.market.xiaomi.com
 DOMAIN-SUFFIX,a.youdao.com
 DOMAIN-SUFFIX,aaid.umeng.com
 DOMAIN-SUFFIX,acjs.aliyun.com
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
 DOMAIN-SUFFIX,ad.api.3g.youku.com
 DOMAIN-SUFFIX,ad.api.mobile.youku.com
 DOMAIN-SUFFIX,ad.api.moji.com
@@ -30,7 +32,9 @@ DOMAIN-SUFFIX,ad.intl.xiaomi.com
 DOMAIN-SUFFIX,ad.m.iqiyi.com
 DOMAIN-SUFFIX,ad.mi.com
 DOMAIN-SUFFIX,ad.mobile.youku.com
+DOMAIN-SUFFIX,ad.qingting.fm
 DOMAIN-SUFFIX,ad.qq.com
+DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,ad.qun.qq.com
 DOMAIN-SUFFIX,ad.sina.com.cn
 DOMAIN-SUFFIX,ad.tencentmusic.com
@@ -60,6 +64,8 @@ DOMAIN-SUFFIX,adfilter.imtt.qq.com
 DOMAIN-SUFFIX,adimg.mobile.sina.cn
 DOMAIN-SUFFIX,adimg.uve.weibo.com
 DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
 DOMAIN-SUFFIX,admob.xiaomi.com
 DOMAIN-SUFFIX,admusicpic.music.126.net
 DOMAIN-SUFFIX,adnet.qq.com

@@ -1,3 +1,6 @@
 payload:
-    - "DOMAIN-SUFFIX,qingting.fm"
+    - "DOMAIN-SUFFIX,ad-cdn.qtfm.cn"
+    - "DOMAIN-SUFFIX,ad.qtfm.cn"
+    - "DOMAIN-SUFFIX,adlaunch.qtfm.cn"
     - "DOMAIN-SUFFIX,qtfm.cn"
+    - "DOMAIN-KEYWORD,qingting"
