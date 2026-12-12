@@ -3,8 +3,13 @@
   "rules": [
     {
       "domain_suffix": [
-        "qingting.fm",
+        "ad-cdn.qtfm.cn",
+        "ad.qtfm.cn",
+        "adlaunch.qtfm.cn",
         "qtfm.cn"
+      ],
+      "domain_keyword": [
+        "qingting"
       ]
     }
   ]
