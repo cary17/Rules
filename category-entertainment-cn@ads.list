@@ -1,8 +1,8 @@
 # NAME: category-entertainment-cn@ads
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 66
-# TOTAL: 84
+# DOMAIN-SUFFIX: 72
+# TOTAL: 90
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
 DOMAIN,ads5-normal-hl.zijieapi.com
@@ -21,15 +21,21 @@ DOMAIN,rtlog3-applog.fqnovel.com
 DOMAIN,rtlog5-applog-hl.fqnovel.com
 DOMAIN,rtlog5-applog.fqnovel.com
 DOMAIN,wlog.kuaishou.com
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
 DOMAIN-SUFFIX,ad.api.3g.youku.com
 DOMAIN-SUFFIX,ad.api.mobile.youku.com
 DOMAIN-SUFFIX,ad.m.iqiyi.com
 DOMAIN-SUFFIX,ad.mobile.youku.com
+DOMAIN-SUFFIX,ad.qingting.fm
+DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,ad.tencentmusic.com
 DOMAIN-SUFFIX,adashx.ut.youku.com
 DOMAIN-SUFFIX,adbehavior.ximalaya.com
 DOMAIN-SUFFIX,adbkwai.com
 DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,adse.wsa.ximalaya.com
 DOMAIN-SUFFIX,adse.ximalaya.com

@@ -1,8 +1,8 @@
 # NAME: category-ai-cn
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 131
-# TOTAL: 133
+# DOMAIN-SUFFIX: 129
+# TOTAL: 131
 DOMAIN,ai.zhaomi.cn
 DOMAIN,cueme-api.quark.cn
 DOMAIN-SUFFIX,ai-indeed.com
@@ -97,8 +97,6 @@ DOMAIN-SUFFIX,pixeldance.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,rwkv.cn
 DOMAIN-SUFFIX,rwkv.com
 DOMAIN-SUFFIX,safeskill.cn
