@@ -1,9 +1,9 @@
 # NAME: category-ads-all
-# UPDATED: 2026-12-11 16:36:28 +08:00
+# UPDATED: 2026-12-12 16:54:52 +08:00
 # DOMAIN: 161
-# DOMAIN-SUFFIX: 750
+# DOMAIN-SUFFIX: 756
 # DOMAIN-WILDCARD: 10
-# TOTAL: 921
+# TOTAL: 927
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -179,6 +179,8 @@ DOMAIN-SUFFIX,a.youdao.com
 DOMAIN-SUFFIX,aaid.umeng.com
 DOMAIN-SUFFIX,aaxads.com
 DOMAIN-SUFFIX,acjs.aliyun.com
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
 DOMAIN-SUFFIX,ad-delivery.net
 DOMAIN-SUFFIX,ad-srv.net
 DOMAIN-SUFFIX,ad.12306.cn
@@ -194,7 +196,9 @@ DOMAIN-SUFFIX,ad.m.iqiyi.com
 DOMAIN-SUFFIX,ad.mail.ru
 DOMAIN-SUFFIX,ad.mi.com
 DOMAIN-SUFFIX,ad.mobile.youku.com
+DOMAIN-SUFFIX,ad.qingting.fm
 DOMAIN-SUFFIX,ad.qq.com
+DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,ad.qun.qq.com
 DOMAIN-SUFFIX,ad.sina.com.cn
 DOMAIN-SUFFIX,ad.tencentmusic.com
@@ -241,6 +245,8 @@ DOMAIN-SUFFIX,adjust.io
 DOMAIN-SUFFIX,adjust.net.in
 DOMAIN-SUFFIX,adjust.world
 DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
 DOMAIN-SUFFIX,admetrica.ru
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
