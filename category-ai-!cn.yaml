@@ -1,15 +1,20 @@
 # NAME: category-ai-!cn
-# UPDATED: 2026-12-12 16:54:52 +08:00
-# DOMAIN: 39
-# DOMAIN-SUFFIX: 190
+# UPDATED: 2026-12-13 15:08:35 +08:00
+# DOMAIN: 45
+# DOMAIN-SUFFIX: 192
 # DOMAIN-REGEX: 1
-# TOTAL: 230
+# TOTAL: 238
 domain_set:
   - "ai.google.dev"
+  - "aicode.clients.google.com"
+  - "aicode.clients6.google.com"
+  - "alkalicore-pa.clients.google.com"
   - "alkalicore-pa.clients6.google.com"
+  - "alkalimakersuite-pa.clients.google.com"
   - "alkalimakersuite-pa.clients6.google.com"
   - "antigravity-pa.googleapis.com"
   - "antigravity.googleapis.com"
+  - "antigravity.static.usercontent.goog"
   - "appsgenaiserver-pa.clients.google.com"
   - "appsgenaiserver-pa.clients6.google.com"
   - "appsgenaiserver-pa.googleapis.com"
@@ -43,6 +48,7 @@ domain_set:
   - "production-copilot-host-westus.webpubsub.azure.com"
   - "production-openaicom-storage.azureedge.net"
   - "servd-anthropic-website.b-cdn.net"
+  - "webchannel-alkalimakersuite-pa.clients.google.com"
   - "webchannel-alkalimakersuite-pa.clients6.google.com"
 domain_suffix_set:
   - "agentclientprotocol.com"
@@ -58,6 +64,7 @@ domain_suffix_set:
   - "anthropic.team"
   - "antigravity-unleash.goog"
   - "antigravity.google"
+  - "antigravity.google.com"
   - "antspace.dev"
   - "anythingllm.com"
   - "arena.ai"
@@ -213,6 +220,7 @@ domain_suffix_set:
   - "proactivebackend-pa.googleapis.com"
   - "qoder.com"
   - "qwen.ai"
+  - "qwen.com"
   - "qwenlm.ai"
   - "robinfrontend-pa.googleapis.com"
   - "searchgpt.com"
