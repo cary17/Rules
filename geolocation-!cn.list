@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
-# UPDATED: 2026-12-12 16:54:52 +08:00
+# UPDATED: 2026-12-13 15:08:35 +08:00
 # DOMAIN: 254
-# DOMAIN-SUFFIX: 23623
-# TOTAL: 23877
+# DOMAIN-SUFFIX: 23624
+# TOTAL: 23878
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -17634,6 +17634,7 @@ DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwapi.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz

@@ -1,8 +1,8 @@
 # NAME: category-dev
-# UPDATED: 2026-12-12 16:54:52 +08:00
+# UPDATED: 2026-12-13 15:08:35 +08:00
 # DOMAIN: 92
-# DOMAIN-SUFFIX: 604
-# TOTAL: 696
+# DOMAIN-SUFFIX: 608
+# TOTAL: 700
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
@@ -265,6 +265,7 @@ DOMAIN-SUFFIX,framerusercontent.com
 DOMAIN-SUFFIX,freebsd.org
 DOMAIN-SUFFIX,freebuff.com
 DOMAIN-SUFFIX,frescolib.org
+DOMAIN-SUFFIX,fsdn.com
 DOMAIN-SUFFIX,fury.blog
 DOMAIN-SUFFIX,fury.co
 DOMAIN-SUFFIX,fury.dev
@@ -567,11 +568,14 @@ DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,sf.net
 DOMAIN-SUFFIX,shellcheck.net
 DOMAIN-SUFFIX,shields.io
 DOMAIN-SUFFIX,snap-telemetry.io
 DOMAIN-SUFFIX,snapcraft.io
 DOMAIN-SUFFIX,snapstore.io
+DOMAIN-SUFFIX,sourceforge.com
+DOMAIN-SUFFIX,sourceforge.net
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,sourcehut.org
 DOMAIN-SUFFIX,sqlite.org
