@@ -4,12 +4,12 @@
     {
       "domain_suffix": [
         "ai.studio",
-        "antigravity-unleash.goog",
         "deepmind.com",
         "gemini.gstatic.com",
         "gemma.ai"
       ],
       "domain_keyword": [
+        "antigravity",
         "clients",
         "google"
       ]
