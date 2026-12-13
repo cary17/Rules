@@ -1,12 +1,12 @@
 # NAME: google-deepmind
-# UPDATED: 2026-12-12 16:54:52 +08:00
-# DOMAIN-SUFFIX: 5
-# DOMAIN-KEYWORD: 2
+# UPDATED: 2026-12-13 15:08:35 +08:00
+# DOMAIN-SUFFIX: 4
+# DOMAIN-KEYWORD: 3
 # TOTAL: 7
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,clients
 DOMAIN-KEYWORD,google
