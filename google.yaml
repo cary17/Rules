@@ -1,10 +1,10 @@
 # NAME: google
-# UPDATED: 2026-12-14 15:11:36 +08:00
+# UPDATED: 2026-12-15 21:30:56 +08:00
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 329
+# DOMAIN-SUFFIX: 330
 # DOMAIN-KEYWORD: 10
 # DOMAIN-REGEX: 2
-# TOTAL: 389
+# TOTAL: 390
 domain_set:
   - "apps5.oingo.com"
   - "beacons.gcp.gvt2.com"
@@ -183,6 +183,7 @@ domain_suffix_set:
   - "froogle.com"
   - "fuchsia.dev"
   - "g-tun.com"
+  - "g.ai"
   - "g.cn"
   - "g.co"
   - "g.dev"

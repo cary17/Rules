@@ -1,9 +1,9 @@
 # NAME: alphabet
-# UPDATED: 2026-12-14 15:11:36 +08:00
+# UPDATED: 2026-12-15 21:30:56 +08:00
 # DOMAIN: 99
-# DOMAIN-SUFFIX: 850
+# DOMAIN-SUFFIX: 851
 # DOMAIN-REGEX: 2
-# TOTAL: 951
+# TOTAL: 952
 domain_set:
   - "alt1-mtalk.google.com"
   - "alt2-mtalk.google.com"
@@ -319,6 +319,7 @@ domain_suffix_set:
   - "froogle.com"
   - "fuchsia.dev"
   - "g-tun.com"
+  - "g.ai"
   - "g.cn"
   - "g.co"
   - "g.dev"

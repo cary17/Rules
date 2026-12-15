@@ -1,8 +1,8 @@
 # NAME: tbank-ru
-# UPDATED: 2026-12-14 15:11:36 +08:00
-# DOMAIN-SUFFIX: 94
+# UPDATED: 2026-12-15 21:30:56 +08:00
+# DOMAIN-SUFFIX: 96
 # DOMAIN-KEYWORD: 2
-# TOTAL: 96
+# TOTAL: 98
 domain_suffix_set:
   - "2w.ru"
   - "4c.ru"
@@ -69,6 +69,7 @@ domain_suffix_set:
   - "t-j.ru"
   - "t-ofp.ru"
   - "t-pulse.ru"
+  - "t-static-wv.ru"
   - "t-static.ru"
   - "t-stekovka.ru"
   - "t-tech.dev"
@@ -78,6 +79,7 @@ domain_suffix_set:
   - "t-tolk.ru"
   - "t.finance"
   - "tb-esim.ru"
+  - "tb.ru"
   - "tbank-online.com"
   - "tbank.ru"
   - "tconf.ru"

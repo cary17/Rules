@@ -1,9 +1,9 @@
 # NAME: category-ai-!cn
-# UPDATED: 2026-12-14 15:11:36 +08:00
+# UPDATED: 2026-12-15 21:30:56 +08:00
 # DOMAIN: 45
-# DOMAIN-SUFFIX: 192
+# DOMAIN-SUFFIX: 193
 # DOMAIN-REGEX: 1
-# TOTAL: 238
+# TOTAL: 239
 domain_set:
   - "ai.google.dev"
   - "aicode.clients.google.com"
@@ -138,6 +138,7 @@ domain_suffix_set:
   - "envatousercontent.com"
   - "flow.google"
   - "flow.google.com"
+  - "g.ai"
   - "gateway.ai.cloudflare.com"
   - "geller-pa.googleapis.com"
   - "gemini.google"

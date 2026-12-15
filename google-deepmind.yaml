@@ -1,11 +1,12 @@
 # NAME: google-deepmind
-# UPDATED: 2026-12-14 15:11:36 +08:00
-# DOMAIN-SUFFIX: 4
+# UPDATED: 2026-12-15 21:30:56 +08:00
+# DOMAIN-SUFFIX: 5
 # DOMAIN-KEYWORD: 3
-# TOTAL: 7
+# TOTAL: 8
 domain_suffix_set:
   - "ai.studio"
   - "deepmind.com"
+  - "g.ai"
   - "gemini.gstatic.com"
   - "gemma.ai"
 domain_keyword_set:

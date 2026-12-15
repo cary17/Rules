@@ -1,7 +1,7 @@
 # NAME: category-education-ru
-# UPDATED: 2026-12-14 15:11:36 +08:00
-# DOMAIN-SUFFIX: 20
-# TOTAL: 20
+# UPDATED: 2026-12-15 21:30:56 +08:00
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
 domain_suffix_set:
   - "altaiobr04.ru"
   - "chelyabinsk-sgo-edu-74.ru"
@@ -22,4 +22,5 @@ domain_suffix_set:
   - "sgo41.ru"
   - "sgoedu74.ru"
   - "tak-pravilno.com"
+  - "tomyo.app"
   - "ulyanovsk-sgo-cit73.ru"
