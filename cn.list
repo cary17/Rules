@@ -1,5 +1,5 @@
 # NAME: cn
-# UPDATED: 2026-12-14 15:11:36 +08:00
+# UPDATED: 2026-12-15 21:30:56 +08:00
 # DOMAIN: 610
 # DOMAIN-SUFFIX: 9067
 # DOMAIN-WILDCARD: 2
@@ -9681,5 +9681,5 @@ DOMAIN-SUFFIX,zzdtec.com
 DOMAIN-SUFFIX,zztfly.com
 DOMAIN-SUFFIX,zzzcaculator.top
 DOMAIN-SUFFIX,zzzmap.com
-DOMAIN-WILDCARD,?*-mihayo.akamaized.net
 DOMAIN-WILDCARD,nis?*.10010.com
+DOMAIN-WILDCARD,?*-mihayo.akamaized.net

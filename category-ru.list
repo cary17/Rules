@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-14 15:11:36 +08:00
-# DOMAIN: 224
-# DOMAIN-SUFFIX: 944
-# TOTAL: 1168
+# UPDATED: 2026-12-15 21:30:56 +08:00
+# DOMAIN: 223
+# DOMAIN-SUFFIX: 950
+# TOTAL: 1173
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,activate.activation-v2.kaspersky.com
@@ -138,7 +138,6 @@ DOMAIN,mc.yango.com
 DOMAIN,mdr.ksn.kaspersky-labs.com
 DOMAIN,metrics.21-school.ru
 DOMAIN,metrika.kontur.ru
-DOMAIN,mvideo.edna.io
 DOMAIN,new-adv.ozon.ru
 DOMAIN,p00.upd.kaspersky.com
 DOMAIN,p01.upd.kaspersky.com
@@ -279,6 +278,7 @@ DOMAIN-SUFFIX,adygtelecom.com
 DOMAIN-SUFFIX,ahilesva.info
 DOMAIN-SUFFIX,alefbank.com
 DOMAIN-SUFFIX,alfa.me
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,algoritmika.org
 DOMAIN-SUFFIX,alt-ad.mail.ru
@@ -421,6 +421,8 @@ DOMAIN-SUFFIX,eadaily.info
 DOMAIN-SUFFIX,eadaily.net
 DOMAIN-SUFFIX,eadaily.org
 DOMAIN-SUFFIX,eaptechka.online
+DOMAIN-SUFFIX,edna.id
+DOMAIN-SUFFIX,edna.io
 DOMAIN-SUFFIX,edu22.info
 DOMAIN-SUFFIX,eligens.cl
 DOMAIN-SUFFIX,eligens.com.br
@@ -626,6 +628,7 @@ DOMAIN-SUFFIX,koronapay.com
 DOMAIN-SUFFIX,koshelek.app
 DOMAIN-SUFFIX,ktalk.host
 DOMAIN-SUFFIX,ktech.team
+DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,lenta.com
 DOMAIN-SUFFIX,lenta.tech
 DOMAIN-SUFFIX,lexgarant.com
@@ -948,10 +951,12 @@ DOMAIN-SUFFIX,tinkoff-group.com
 DOMAIN-SUFFIX,tinkoff.ai
 DOMAIN-SUFFIX,tinkoffmobile.com
 DOMAIN-SUFFIX,tips.tips
+DOMAIN-SUFFIX,tiwi.pro
 DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,tochka.com
 DOMAIN-SUFFIX,tok.media
 DOMAIN-SUFFIX,tokenator.top
+DOMAIN-SUFFIX,tomyo.app
 DOMAIN-SUFFIX,top-fwz1.mail.ru
 DOMAIN-SUFFIX,trace-flow.ru
 DOMAIN-SUFFIX,tracker-api.my.com
