@@ -1,6 +1,7 @@
 payload:
     - "DOMAIN-SUFFIX,ai.studio"
     - "DOMAIN-SUFFIX,deepmind.com"
+    - "DOMAIN-SUFFIX,g.ai"
     - "DOMAIN-SUFFIX,gemini.gstatic.com"
     - "DOMAIN-SUFFIX,gemma.ai"
     - "DOMAIN-KEYWORD,antigravity"
