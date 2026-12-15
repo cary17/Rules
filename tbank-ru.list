@@ -1,8 +1,8 @@
 # NAME: tbank-ru
-# UPDATED: 2026-12-14 15:11:36 +08:00
-# DOMAIN-SUFFIX: 94
+# UPDATED: 2026-12-15 21:30:56 +08:00
+# DOMAIN-SUFFIX: 96
 # DOMAIN-KEYWORD: 2
-# TOTAL: 96
+# TOTAL: 98
 DOMAIN-SUFFIX,2w.ru
 DOMAIN-SUFFIX,4c.ru
 DOMAIN-SUFFIX,4epenaxa.com
@@ -68,6 +68,7 @@ DOMAIN-SUFFIX,t-investlab.ru
 DOMAIN-SUFFIX,t-j.ru
 DOMAIN-SUFFIX,t-ofp.ru
 DOMAIN-SUFFIX,t-pulse.ru
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,t-static.ru
 DOMAIN-SUFFIX,t-stekovka.ru
 DOMAIN-SUFFIX,t-tech.dev
@@ -77,6 +78,7 @@ DOMAIN-SUFFIX,t-technologies.ru
 DOMAIN-SUFFIX,t-tolk.ru
 DOMAIN-SUFFIX,t.finance
 DOMAIN-SUFFIX,tb-esim.ru
+DOMAIN-SUFFIX,tb.ru
 DOMAIN-SUFFIX,tbank-online.com
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,tconf.ru

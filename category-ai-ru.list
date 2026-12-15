@@ -1,7 +1,7 @@
 # NAME: category-ai-ru
-# UPDATED: 2026-12-14 15:11:36 +08:00
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-15 21:30:56 +08:00
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
 DOMAIN-SUFFIX,aiesa.ru
 DOMAIN-SUFFIX,alice.yandex.net
 DOMAIN-SUFFIX,alice.yandex.ru
@@ -11,6 +11,7 @@ DOMAIN-SUFFIX,devmachine.ai
 DOMAIN-SUFFIX,gerwin.io
 DOMAIN-SUFFIX,giga.chat
 DOMAIN-SUFFIX,gptunnel.ru
+DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,polza.ai
 DOMAIN-SUFFIX,robotext.io
 DOMAIN-SUFFIX,rugpt.io
