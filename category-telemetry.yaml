@@ -1,8 +1,8 @@
 # NAME: category-telemetry
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 66
-# DOMAIN-SUFFIX: 173
-# TOTAL: 239
+# DOMAIN-SUFFIX: 175
+# TOTAL: 241
 domain_set:
   - "analytics-stage.wildberries.ru"
   - "analytics.mobile.yandex.net"
@@ -71,6 +71,7 @@ domain_set:
   - "web-analytics.wildberries.ru"
   - "wlog.kuaishou.com"
 domain_suffix_set:
+  - "51.la"
   - "adash-c.m.taobao.com"
   - "adash-c.ut.taobao.com"
   - "adash-emas.cn-hangzhou.aliyuncs.com"
@@ -155,6 +156,7 @@ domain_suffix_set:
   - "engagement-static.eu.amplitude.com"
   - "extlog.snssdk.com"
   - "fclog.baidu.com"
+  - "flurry.com"
   - "gs.amplitude.com"
   - "gs.eu.amplitude.com"
   - "h-adashx.ut.ele.me"

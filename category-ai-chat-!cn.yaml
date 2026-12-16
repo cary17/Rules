@@ -1,9 +1,9 @@
 # NAME: category-ai-chat-!cn
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 45
-# DOMAIN-SUFFIX: 193
+# DOMAIN-SUFFIX: 194
 # DOMAIN-REGEX: 1
-# TOTAL: 239
+# TOTAL: 240
 domain_set:
   - "ai.google.dev"
   - "aicode.clients.google.com"
@@ -237,6 +237,7 @@ domain_suffix_set:
   - "tripo3d.ai"
   - "turn.livekit.cloud"
   - "typesafe.ai"
+  - "undetectable.ai"
   - "vibes.ai"
   - "windsurf.build"
   - "windsurf.com"

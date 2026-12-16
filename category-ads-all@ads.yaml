@@ -1,9 +1,9 @@
 # NAME: category-ads-all@ads
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 160
-# DOMAIN-SUFFIX: 628
+# DOMAIN-SUFFIX: 629
 # DOMAIN-REGEX: 1
-# TOTAL: 789
+# TOTAL: 790
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -433,6 +433,7 @@ domain_suffix_set:
   - "doubleclick-cn.net"
   - "doubleclick.cn"
   - "doubleclick.com"
+  - "doubleclick.ne.jp"
   - "doubleclick.net"
   - "drmcmm.baidu.com"
   - "dt.dbankcloud.ru"

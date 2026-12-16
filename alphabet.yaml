@@ -1,9 +1,9 @@
 # NAME: alphabet
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 99
-# DOMAIN-SUFFIX: 851
+# DOMAIN-SUFFIX: 853
 # DOMAIN-REGEX: 2
-# TOTAL: 952
+# TOTAL: 954
 domain_set:
   - "alt1-mtalk.google.com"
   - "alt2-mtalk.google.com"
@@ -299,6 +299,7 @@ domain_suffix_set:
   - "doubleclick-cn.net"
   - "doubleclick.cn"
   - "doubleclick.com"
+  - "doubleclick.ne.jp"
   - "doubleclick.net"
   - "episodic.com"
   - "fastlane.ci"
@@ -790,6 +791,7 @@ domain_suffix_set:
   - "xn--p8j9a0d9c9a.xn--q9jyb4c"
   - "xplr.co"
   - "youtu.be"
+  - "youtube-3rd-party.com"
   - "youtube-nocookie.com"
   - "youtube.ae"
   - "youtube.al"

@@ -1,9 +1,9 @@
 # NAME: category-ads-and-telemetry@ads
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 160
-# DOMAIN-SUFFIX: 584
+# DOMAIN-SUFFIX: 585
 # DOMAIN-REGEX: 1
-# TOTAL: 745
+# TOTAL: 746
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -415,6 +415,7 @@ domain_suffix_set:
   - "doubleclick-cn.net"
   - "doubleclick.cn"
   - "doubleclick.com"
+  - "doubleclick.ne.jp"
   - "doubleclick.net"
   - "drmcmm.baidu.com"
   - "dt.dbankcloud.ru"

@@ -1,10 +1,10 @@
 # NAME: google
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 330
+# DOMAIN-SUFFIX: 331
 # DOMAIN-KEYWORD: 10
 # DOMAIN-REGEX: 2
-# TOTAL: 390
+# TOTAL: 391
 domain_set:
   - "apps5.oingo.com"
   - "beacons.gcp.gvt2.com"
@@ -164,6 +164,7 @@ domain_suffix_set:
   - "doubleclick-cn.net"
   - "doubleclick.cn"
   - "doubleclick.com"
+  - "doubleclick.ne.jp"
   - "doubleclick.net"
   - "episodic.com"
   - "fastlane.ci"

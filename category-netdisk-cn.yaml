@@ -1,7 +1,7 @@
 # NAME: category-netdisk-cn
-# UPDATED: 2026-12-15 21:30:56 +08:00
-# DOMAIN-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2026-12-16 16:11:26 +08:00
+# DOMAIN-SUFFIX: 90
+# TOTAL: 90
 domain_suffix_set:
   - "115.com"
   - "115cdn.com"
@@ -29,7 +29,6 @@ domain_suffix_set:
   - "123pan.cn"
   - "123pan.com"
   - "123panpay.com"
-  - "alicloudccp.com"
   - "alipan.com"
   - "aliyundrive.cloud"
   - "aliyundrive.com"

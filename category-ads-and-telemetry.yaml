@@ -1,9 +1,9 @@
 # NAME: category-ads-and-telemetry
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 175
-# DOMAIN-SUFFIX: 723
+# DOMAIN-SUFFIX: 724
 # DOMAIN-REGEX: 1
-# TOTAL: 899
+# TOTAL: 900
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -469,7 +469,6 @@ domain_suffix_set:
   - "cxhub.ru"
   - "da.hunantv.com"
   - "da.mgtv.com"
-  - "data.flurry.com"
   - "data.microsoft.com"
   - "data.mistat.india.xiaomi.com"
   - "data.mistat.intl.xiaomi.com"
@@ -488,6 +487,7 @@ domain_suffix_set:
   - "doubleclick-cn.net"
   - "doubleclick.cn"
   - "doubleclick.com"
+  - "doubleclick.ne.jp"
   - "doubleclick.net"
   - "drmcmm.baidu.com"
   - "dt.dbankcloud.ru"
@@ -522,6 +522,7 @@ domain_suffix_set:
   - "fcmatch.google.com"
   - "fenxi.360.cn"
   - "fenxi.com"
+  - "flurry.com"
   - "fourier.taobao.com"
   - "fout.jp"
   - "fpb.sohu.com"

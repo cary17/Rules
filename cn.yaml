@@ -1,9 +1,9 @@
 # NAME: cn
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 610
-# DOMAIN-SUFFIX: 9067
+# DOMAIN-SUFFIX: 9066
 # DOMAIN-REGEX: 8
-# TOTAL: 9685
+# TOTAL: 9684
 domain_set:
   - "2mdn-cn.net"
   - "2mdn.net"
@@ -1071,7 +1071,6 @@ domain_suffix_set:
   - "8m2.net"
   - "8n82b.cn"
   - "8uri.cn"
-  - "900.la"
   - "900cha.com"
   - "91.com"
   - "917.com"
@@ -9684,11 +9683,11 @@ domain_suffix_set:
   - "zzzcaculator.top"
   - "zzzmap.com"
 domain_regex_set:
-  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
   - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
-  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
   - "^nis.+\\.10010\\.com$"
   - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
   - "^.+-mihayo\\.akamaized\\.net$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"

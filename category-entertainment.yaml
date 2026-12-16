@@ -1,9 +1,9 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 276
-# DOMAIN-SUFFIX: 1876
+# DOMAIN-SUFFIX: 1877
 # DOMAIN-REGEX: 10
-# TOTAL: 2162
+# TOTAL: 2163
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -1974,6 +1974,7 @@ domain_suffix_set:
   - "yostarplat.com"
   - "yourfantasybeginsnow.com"
   - "youtu.be"
+  - "youtube-3rd-party.com"
   - "youtube-nocookie.com"
   - "youtube-ui.l.google.com"
   - "youtube.ae"

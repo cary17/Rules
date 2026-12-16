@@ -1,8 +1,8 @@
 # NAME: google@ads
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 53
-# TOTAL: 54
+# DOMAIN-SUFFIX: 54
+# TOTAL: 55
 domain_set:
   - "analytics.google.com"
 domain_suffix_set:
@@ -30,6 +30,7 @@ domain_suffix_set:
   - "doubleclick-cn.net"
   - "doubleclick.cn"
   - "doubleclick.com"
+  - "doubleclick.ne.jp"
   - "doubleclick.net"
   - "fcmatch.google.com"
   - "google-analytics-cn.com"

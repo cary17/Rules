@@ -1,9 +1,9 @@
 # NAME: category-ads-all
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 161
-# DOMAIN-SUFFIX: 756
+# DOMAIN-SUFFIX: 755
 # DOMAIN-REGEX: 1
-# TOTAL: 918
+# TOTAL: 917
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -170,7 +170,6 @@ domain_suffix_set:
   - "1rx.io"
   - "2mdn-cn.net"
   - "2mdn.net"
-  - "51.la"
   - "51y5.net"
   - "7box.vip"
   - "a.adtng.com"
@@ -465,7 +464,6 @@ domain_suffix_set:
   - "cxhub.ru"
   - "da.hunantv.com"
   - "da.mgtv.com"
-  - "data.flurry.com"
   - "data.mistat.india.xiaomi.com"
   - "data.mistat.intl.xiaomi.com"
   - "data.mistat.rus.xiaomi.com"
@@ -478,6 +476,7 @@ domain_suffix_set:
   - "doubleclick-cn.net"
   - "doubleclick.cn"
   - "doubleclick.com"
+  - "doubleclick.ne.jp"
   - "doubleclick.net"
   - "drmcmm.baidu.com"
   - "dt.dbankcloud.ru"
