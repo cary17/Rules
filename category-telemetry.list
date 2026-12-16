@@ -1,8 +1,8 @@
 # NAME: category-telemetry
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 66
-# DOMAIN-SUFFIX: 173
-# TOTAL: 239
+# DOMAIN-SUFFIX: 175
+# TOTAL: 241
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN,analytics.wildberries.ru
@@ -69,6 +69,7 @@ DOMAIN,tracing-http.megamarket.tech
 DOMAIN,update.crashlytics.com
 DOMAIN,web-analytics.wildberries.ru
 DOMAIN,wlog.kuaishou.com
+DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,adash-c.m.taobao.com
 DOMAIN-SUFFIX,adash-c.ut.taobao.com
 DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
@@ -153,6 +154,7 @@ DOMAIN-SUFFIX,engagement-static.amplitude.com
 DOMAIN-SUFFIX,engagement-static.eu.amplitude.com
 DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,fclog.baidu.com
+DOMAIN-SUFFIX,flurry.com
 DOMAIN-SUFFIX,gs.amplitude.com
 DOMAIN-SUFFIX,gs.eu.amplitude.com
 DOMAIN-SUFFIX,h-adashx.ut.ele.me
