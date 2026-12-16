@@ -1,8 +1,8 @@
 # NAME: category-ai-chat-!cn
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 45
-# DOMAIN-SUFFIX: 193
-# TOTAL: 238
+# DOMAIN-SUFFIX: 194
+# TOTAL: 239
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -234,6 +234,7 @@ DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com

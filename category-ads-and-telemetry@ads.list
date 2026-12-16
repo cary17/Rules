@@ -1,9 +1,9 @@
 # NAME: category-ads-and-telemetry@ads
-# UPDATED: 2026-12-15 21:30:56 +08:00
+# UPDATED: 2026-12-16 16:11:26 +08:00
 # DOMAIN: 160
-# DOMAIN-SUFFIX: 584
+# DOMAIN-SUFFIX: 585
 # DOMAIN-WILDCARD: 10
-# TOTAL: 754
+# TOTAL: 755
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -413,6 +413,7 @@ DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,drmcmm.baidu.com
 DOMAIN-SUFFIX,dt.dbankcloud.ru
