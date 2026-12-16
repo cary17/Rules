@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-16 16:11:26 +08:00
+# UPDATED: 2026-12-17 07:35:45 +08:00
 # DOMAIN: 223
-# DOMAIN-SUFFIX: 952
-# TOTAL: 1175
+# DOMAIN-SUFFIX: 954
+# TOTAL: 1177
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -240,6 +240,7 @@ domain_suffix_set:
   - ".xn--p1acf"
   - ".xn--p1ai"
   - ".yandex"
+  - "1440.space"
   - "1917live.red"
   - "24h.tv"
   - "2gis.ae"
@@ -554,6 +555,7 @@ domain_suffix_set:
   - "icqtutor.com"
   - "icqvideo.com"
   - "ideco.dev"
+  - "imob.is"
   - "it-territory.com"
   - "ivi.tv"
   - "ivicdn.tv"
