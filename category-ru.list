@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-16 16:11:26 +08:00
+# UPDATED: 2026-12-17 07:35:45 +08:00
 # DOMAIN: 223
-# DOMAIN-SUFFIX: 952
-# TOTAL: 1175
+# DOMAIN-SUFFIX: 954
+# TOTAL: 1177
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,activate.activation-v2.kaspersky.com
@@ -238,6 +238,7 @@ DOMAIN-SUFFIX,.xn--d1acj3b
 DOMAIN-SUFFIX,.xn--p1acf
 DOMAIN-SUFFIX,.xn--p1ai
 DOMAIN-SUFFIX,.yandex
+DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,24h.tv
 DOMAIN-SUFFIX,2gis.ae
@@ -552,6 +553,7 @@ DOMAIN-SUFFIX,icqtoday.com
 DOMAIN-SUFFIX,icqtutor.com
 DOMAIN-SUFFIX,icqvideo.com
 DOMAIN-SUFFIX,ideco.dev
+DOMAIN-SUFFIX,imob.is
 DOMAIN-SUFFIX,it-territory.com
 DOMAIN-SUFFIX,ivi.tv
 DOMAIN-SUFFIX,ivicdn.tv
