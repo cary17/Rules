@@ -233,6 +233,7 @@ DOMAIN-WILDCARD,*.xn--d1acj3b
 DOMAIN-WILDCARD,*.xn--p1acf
 DOMAIN-WILDCARD,*.xn--p1ai
 DOMAIN-WILDCARD,*.yandex
+DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,24h.tv
 DOMAIN-SUFFIX,2gis.ae
@@ -547,6 +548,7 @@ DOMAIN-SUFFIX,icqtoday.com
 DOMAIN-SUFFIX,icqtutor.com
 DOMAIN-SUFFIX,icqvideo.com
 DOMAIN-SUFFIX,ideco.dev
+DOMAIN-SUFFIX,imob.is
 DOMAIN-SUFFIX,it-territory.com
 DOMAIN-SUFFIX,ivi.tv
 DOMAIN-SUFFIX,ivicdn.tv
