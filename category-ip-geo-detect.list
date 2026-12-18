@@ -1,11 +1,12 @@
 # NAME: category-ip-geo-detect
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 121
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 122
 # DOMAIN-SUFFIX: 1583
-# TOTAL: 1704
+# TOTAL: 1705
 DOMAIN,2ip.kamensky-lab.ru
 DOMAIN,2ip.telecom24.link
 DOMAIN,am.i.mullvad.net
+DOMAIN,api.beacondb.net
 DOMAIN,check.torproject.org
 DOMAIN,checkip.amazonaws.com
 DOMAIN,checkip.dns.he.net
