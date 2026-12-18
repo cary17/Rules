@@ -1,9 +1,9 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 276
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 278
 # DOMAIN-SUFFIX: 1877
 # DOMAIN-REGEX: 10
-# TOTAL: 2163
+# TOTAL: 2165
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -14,6 +14,7 @@ domain_set:
   - "alibaba.cdn.steampipe.steamcontent.com"
   - "amp-api-edge-lb-cn.itunes-apple.com.akadns.net"
   - "amp-api-edge-lb.itunes-apple.com.akadns.net"
+  - "amp-api-edge.media.apple.com"
   - "amp-api-edge.music.apple.com"
   - "amp-api.music.apple.com"
   - "amp-api.podcasts.apple.com"
@@ -203,6 +204,7 @@ domain_set:
   - "roovza.inapps.appsflyersdk.com"
   - "roovza.launches.appsflyersdk.com"
   - "roovza.skadsdk.appsflyersdk.com"
+  - "sandbox.itunes.apple.com"
   - "scc-hamivideo.cdn.hinet.net"
   - "scc.ott.hinet.net"
   - "se-edge.itunes.apple.com"

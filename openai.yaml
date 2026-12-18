@@ -1,9 +1,9 @@
 # NAME: openai
-# UPDATED: 2026-12-18 05:17:22 +08:00
+# UPDATED: 2026-12-19 05:13:08 +08:00
 # DOMAIN: 12
-# DOMAIN-SUFFIX: 16
+# DOMAIN-SUFFIX: 17
 # DOMAIN-REGEX: 1
-# TOTAL: 29
+# TOTAL: 30
 domain_set:
   - "browser-intake-datadoghq.com"
   - "o207216.ingest.sentry.io"
@@ -30,6 +30,7 @@ domain_suffix_set:
   - "openai.com"
   - "openai.com.cdn.cloudflare.net"
   - "openai.org"
+  - "openaifoundation.org"
   - "openaimerge.com"
   - "searchgpt.com"
   - "sora.com"

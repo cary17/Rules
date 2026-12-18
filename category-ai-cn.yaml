@@ -1,8 +1,8 @@
 # NAME: category-ai-cn
-# UPDATED: 2026-12-18 05:17:22 +08:00
+# UPDATED: 2026-12-19 05:13:08 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 129
-# TOTAL: 131
+# DOMAIN-SUFFIX: 131
+# TOTAL: 133
 domain_set:
   - "ai.zhaomi.cn"
   - "cueme-api.quark.cn"
@@ -13,6 +13,7 @@ domain_suffix_set:
   - "antaq.com"
   - "aorizon.cn"
   - "api-building.fun"
+  - "appmiaoda.com"
   - "askdiandian.com"
   - "baichuan-ai.com"
   - "bigmodel.cn"
@@ -111,6 +112,7 @@ domain_suffix_set:
   - "shunjing.xin"
   - "skillhub.cn"
   - "sleeplesshorizon.cn"
+  - "tabbit.com"
   - "tapnow.top"
   - "tcwqqdy.guru"
   - "tiangong.cn"

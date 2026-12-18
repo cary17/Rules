@@ -1,9 +1,9 @@
 # NAME: category-companies
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 613
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 615
 # DOMAIN-SUFFIX: 7595
 # DOMAIN-REGEX: 6
-# TOTAL: 8214
+# TOTAL: 8216
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -51,6 +51,7 @@ domain_set:
   - "amp-api-edge-lb-cn.itunes-apple.com.akadns.net"
   - "amp-api-edge-lb.itunes-apple.com.akadns.net"
   - "amp-api-edge.apps.apple.com"
+  - "amp-api-edge.media.apple.com"
   - "amp-api-edge.music.apple.com"
   - "amp-api-search-edge.apps.apple.com"
   - "amp-api-updates.apps.apple.com"
@@ -499,6 +500,7 @@ domain_set:
   - "sa78gs.wpc.edgecastcdn.net"
   - "safebrowsing-cache.google.com"
   - "safebrowsing.googleapis.com"
+  - "sandbox.itunes.apple.com"
   - "sdx.microsoft.com"
   - "se-edge.itunes.apple.com"
   - "se2.itunes.apple.com"

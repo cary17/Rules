@@ -1,9 +1,9 @@
 # NAME: category-companies@cn
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 510
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 512
 # DOMAIN-SUFFIX: 333
 # DOMAIN-REGEX: 4
-# TOTAL: 847
+# TOTAL: 849
 domain_set:
   - "2mdn-cn.net"
   - "2mdn.net"
@@ -23,6 +23,7 @@ domain_set:
   - "amp-api-edge-lb-cn.itunes-apple.com.akadns.net"
   - "amp-api-edge-lb.itunes-apple.com.akadns.net"
   - "amp-api-edge.apps.apple.com"
+  - "amp-api-edge.media.apple.com"
   - "amp-api-edge.music.apple.com"
   - "amp-api-search-edge.apps.apple.com"
   - "amp-api-updates.apps.apple.com"
@@ -423,6 +424,7 @@ domain_set:
   - "s5.mzstatic.com"
   - "safebrowsing-cache.google.com"
   - "safebrowsing.googleapis.com"
+  - "sandbox.itunes.apple.com"
   - "sdx.microsoft.com"
   - "se-edge.itunes.apple.com"
   - "se2.itunes.apple.com"

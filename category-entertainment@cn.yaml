@@ -1,13 +1,14 @@
 # NAME: category-entertainment@cn
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 61
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 63
 # DOMAIN-SUFFIX: 40
 # DOMAIN-REGEX: 2
-# TOTAL: 103
+# TOTAL: 105
 domain_set:
   - "alibaba.cdn.steampipe.steamcontent.com"
   - "amp-api-edge-lb-cn.itunes-apple.com.akadns.net"
   - "amp-api-edge-lb.itunes-apple.com.akadns.net"
+  - "amp-api-edge.media.apple.com"
   - "amp-api-edge.music.apple.com"
   - "amp-api.music.apple.com"
   - "amp-api.podcasts.apple.com"
@@ -53,6 +54,7 @@ domain_set:
   - "podcasts.apple.com"
   - "podcasts.itunes.apple.com"
   - "radio.itunes.apple.com"
+  - "sandbox.itunes.apple.com"
   - "se-edge.itunes.apple.com"
   - "se2.itunes.apple.com"
   - "search.itunes.apple.com"
