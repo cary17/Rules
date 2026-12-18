@@ -1,8 +1,8 @@
 # NAME: category-companies
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 613
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 615
 # DOMAIN-SUFFIX: 7595
-# TOTAL: 8208
+# TOTAL: 8210
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,a1.mzstatic.com
@@ -49,6 +49,7 @@ DOMAIN,amc.yandex.ru
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api-search-edge.apps.apple.com
 DOMAIN,amp-api-updates.apps.apple.com
@@ -497,6 +498,7 @@ DOMAIN,s5.mzstatic.com
 DOMAIN,sa78gs.wpc.edgecastcdn.net
 DOMAIN,safebrowsing-cache.google.com
 DOMAIN,safebrowsing.googleapis.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,sdx.microsoft.com
 DOMAIN,se-edge.itunes.apple.com
 DOMAIN,se2.itunes.apple.com

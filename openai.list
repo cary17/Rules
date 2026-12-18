@@ -1,8 +1,8 @@
 # NAME: openai
-# UPDATED: 2026-12-18 05:17:22 +08:00
+# UPDATED: 2026-12-19 05:13:08 +08:00
 # DOMAIN: 12
-# DOMAIN-SUFFIX: 16
-# TOTAL: 28
+# DOMAIN-SUFFIX: 17
+# TOTAL: 29
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
@@ -27,6 +27,7 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com

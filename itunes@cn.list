@@ -1,8 +1,8 @@
 # NAME: itunes@cn
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 48
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 49
 # DOMAIN-SUFFIX: 5
-# TOTAL: 53
+# TOTAL: 54
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,aod-ssl.itunes.apple.com
@@ -40,6 +40,7 @@ DOMAIN,play-edge.itunes.apple.com
 DOMAIN,play.itunes.apple.com
 DOMAIN,podcasts.itunes.apple.com
 DOMAIN,radio.itunes.apple.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,se-edge.itunes.apple.com
 DOMAIN,se2.itunes.apple.com
 DOMAIN,search.itunes.apple.com

@@ -1,7 +1,8 @@
 # NAME: apple-music@cn
-# UPDATED: 2026-12-18 05:17:22 +08:00
-# DOMAIN: 7
-# TOTAL: 7
+# UPDATED: 2026-12-19 05:13:08 +08:00
+# DOMAIN: 8
+# TOTAL: 8
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,js-cdn.music.apple.com
