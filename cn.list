@@ -1,9 +1,9 @@
 # NAME: cn
-# UPDATED: 2026-12-19 05:13:08 +08:00
+# UPDATED: 2026-12-20 04:23:38 +08:00
 # DOMAIN: 612
-# DOMAIN-SUFFIX: 9069
+# DOMAIN-SUFFIX: 9071
 # DOMAIN-WILDCARD: 2
-# TOTAL: 9683
+# TOTAL: 9685
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
 DOMAIN,a1.mzstatic.com
@@ -3870,6 +3870,8 @@ DOMAIN-SUFFIX,finzfin.com
 DOMAIN-SUFFIX,fixdown.com
 DOMAIN-SUFFIX,fjctyiptv.cn
 DOMAIN-SUFFIX,fjsen.com
+DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flgff.cn
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,flowus.cn
