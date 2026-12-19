@@ -1,9 +1,9 @@
 # NAME: cn
-# UPDATED: 2026-12-19 05:13:08 +08:00
+# UPDATED: 2026-12-20 04:23:38 +08:00
 # DOMAIN: 612
-# DOMAIN-SUFFIX: 9069
+# DOMAIN-SUFFIX: 9071
 # DOMAIN-REGEX: 8
-# TOTAL: 9689
+# TOTAL: 9691
 domain_set:
   - "2mdn-cn.net"
   - "2mdn.net"
@@ -3872,6 +3872,8 @@ domain_suffix_set:
   - "fixdown.com"
   - "fjctyiptv.cn"
   - "fjsen.com"
+  - "flashcat.cloud"
+  - "flashduty.com"
   - "flgff.cn"
   - "fliggy.com"
   - "flowus.cn"
@@ -9688,11 +9690,11 @@ domain_suffix_set:
   - "zzzcaculator.top"
   - "zzzmap.com"
 domain_regex_set:
-  - "^nis.+\\.10010\\.com$"
-  - "^.+-mihayo\\.akamaized\\.net$"
-  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
   - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
   - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+  - "^nis.+\\.10010\\.com$"
   - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
+  - "^.+-mihayo\\.akamaized\\.net$"
   - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
   - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"

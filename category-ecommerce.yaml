@@ -1,8 +1,8 @@
 # NAME: category-ecommerce
-# UPDATED: 2026-12-19 05:13:08 +08:00
+# UPDATED: 2026-12-20 04:23:38 +08:00
 # DOMAIN: 38
-# DOMAIN-SUFFIX: 1291
-# TOTAL: 1329
+# DOMAIN-SUFFIX: 1293
+# TOTAL: 1331
 domain_set:
   - "ad.ozone.ru"
   - "ads-gate.wildberries.ru"
@@ -629,6 +629,8 @@ domain_suffix_set:
   - "gmossp-sp.jp"
   - "goldnikeclub.com"
   - "gonike.com"
+  - "goq.co.jp"
+  - "goqsystem.com"
   - "gscanada.info"
   - "gsccdn.com"
   - "gslink.us"

@@ -1,9 +1,9 @@
 # NAME: category-dev
-# UPDATED: 2026-12-19 05:13:08 +08:00
+# UPDATED: 2026-12-20 04:23:38 +08:00
 # DOMAIN: 92
-# DOMAIN-SUFFIX: 608
+# DOMAIN-SUFFIX: 609
 # DOMAIN-REGEX: 1
-# TOTAL: 701
+# TOTAL: 702
 domain_set:
   - "amp.akamaized.net"
   - "android.googlesource.com"
@@ -572,6 +572,7 @@ domain_suffix_set:
   - "serverfault.com"
   - "servicetalk.io"
   - "sf.net"
+  - "shadcn.com"
   - "shellcheck.net"
   - "shields.io"
   - "snap-telemetry.io"
