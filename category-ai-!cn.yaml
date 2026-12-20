@@ -1,9 +1,9 @@
 # NAME: category-ai-!cn
-# UPDATED: 2026-12-20 04:23:38 +08:00
+# UPDATED: 2026-12-21 04:49:51 +08:00
 # DOMAIN: 45
-# DOMAIN-SUFFIX: 196
+# DOMAIN-SUFFIX: 205
 # DOMAIN-REGEX: 1
-# TOTAL: 242
+# TOTAL: 251
 domain_set:
   - "ai.google.dev"
   - "aicode.clients.google.com"
@@ -70,6 +70,7 @@ domain_suffix_set:
   - "arena.ai"
   - "artificialanalysis.ai"
   - "bard.google.com"
+  - "bolt.new"
   - "cerebras.ai"
   - "chat.com"
   - "chatbotclaude.com"
@@ -166,6 +167,7 @@ domain_suffix_set:
   - "jules.google.com"
   - "kimi.ai"
   - "kiro.dev"
+  - "kling.ai"
   - "labs.google"
   - "labs.google.com"
   - "labstailwind.pa.googleapis.com"
@@ -173,6 +175,9 @@ domain_suffix_set:
   - "liveperson.net"
   - "llama.com"
   - "lmstudio.ai"
+  - "lovable.app"
+  - "lovable.dev"
+  - "lovableproject.com"
   - "lovart.ai"
   - "lpsnmedia.net"
   - "magnific.com"
@@ -230,6 +235,8 @@ domain_suffix_set:
   - "sora.com"
   - "spicywriter.com"
   - "stitch.withgoogle.com"
+  - "suno.ai"
+  - "suno.com"
   - "syntx.ai"
   - "tabbit.ai"
   - "talkai.info"
@@ -240,6 +247,8 @@ domain_suffix_set:
   - "turn.livekit.cloud"
   - "typesafe.ai"
   - "undetectable.ai"
+  - "v0.app"
+  - "v0.dev"
   - "vibes.ai"
   - "windsurf.build"
   - "windsurf.com"

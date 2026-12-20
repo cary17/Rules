@@ -1,9 +1,9 @@
 # NAME: category-companies
-# UPDATED: 2026-12-20 04:23:38 +08:00
+# UPDATED: 2026-12-21 04:49:51 +08:00
 # DOMAIN: 615
-# DOMAIN-SUFFIX: 7595
+# DOMAIN-SUFFIX: 7603
 # DOMAIN-REGEX: 6
-# TOTAL: 8216
+# TOTAL: 8224
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -1910,6 +1910,8 @@ domain_suffix_set:
   - "baterias-hp.com"
   - "bazel.build"
   - "bdn.dev"
+  - "beastgames.com"
+  - "beastphilanthropy.org"
   - "beatbd.com"
   - "beatbydre2013.com"
   - "beatbydreheadphonesonsale.com"
@@ -3679,6 +3681,7 @@ domain_suffix_set:
   - "feacbooke.com"
   - "feacebook.com"
   - "feanonlinear.com"
+  - "feastables.com"
   - "featurecam.com"
   - "fecbbok.com"
   - "fecbooc.com"
@@ -5419,6 +5422,7 @@ domain_suffix_set:
   - "lrfdsoftware.com"
   - "ls-apple.com.akadns.net"
   - "luckysrv.de"
+  - "lunchly.com"
   - "lunchwithpype.com"
   - "lvcampaign.com"
   - "lync.cn"
@@ -5911,6 +5915,9 @@ domain_suffix_set:
   - "mpnevolution.com"
   - "mr-apple.com.tw"
   - "mradx.net"
+  - "mrbeast.store"
+  - "mrbeastburger.com"
+  - "mrbeastjobs.com"
   - "mrgcdn.ru"
   - "ms-studiosmedia.com"
   - "ms.dzen.ru"
@@ -7140,6 +7147,7 @@ domain_suffix_set:
   - "theintelstore.com"
   - "theinventionworks.com"
   - "theinventionworks.net"
+  - "themostdangerousgames.com"
   - "thequestion.ru"
   - "thinkboxsoftware.com"
   - "thinkdifferent.us"
