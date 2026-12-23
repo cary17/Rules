@@ -1,8 +1,8 @@
 # NAME: category-entertainment-ru
-# UPDATED: 2026-12-23 06:08:26 +08:00
+# UPDATED: 2026-12-24 06:08:52 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 33
-# TOTAL: 35
+# DOMAIN-SUFFIX: 34
+# TOTAL: 36
 DOMAIN,kp-config-smart-tv.akamaized.net
 DOMAIN,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,24h.tv
@@ -36,5 +36,6 @@ DOMAIN-SUFFIX,start.ru
 DOMAIN-SUFFIX,trbcdn.net
 DOMAIN-SUFFIX,tvigle.ru
 DOMAIN-SUFFIX,viju.ru
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,wink.am
 DOMAIN-SUFFIX,wink.ru
