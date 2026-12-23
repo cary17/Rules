@@ -1,8 +1,8 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-23 06:08:26 +08:00
+# UPDATED: 2026-12-24 06:08:52 +08:00
 # DOMAIN: 279
-# DOMAIN-SUFFIX: 1898
-# TOTAL: 2177
+# DOMAIN-SUFFIX: 1899
+# TOTAL: 2178
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,abematv.akamaized.net
@@ -1893,6 +1893,7 @@ DOMAIN-SUFFIX,viu.com
 DOMAIN-SUFFIX,viu.tv
 DOMAIN-SUFFIX,vod360.net
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,vrchat.cloud
 DOMAIN-SUFFIX,vrchat.com
 DOMAIN-SUFFIX,vrchat.net

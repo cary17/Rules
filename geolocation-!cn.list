@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
-# UPDATED: 2026-12-23 06:08:26 +08:00
+# UPDATED: 2026-12-24 06:08:52 +08:00
 # DOMAIN: 254
-# DOMAIN-SUFFIX: 23683
-# TOTAL: 23937
+# DOMAIN-SUFFIX: 23684
+# TOTAL: 23938
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -21814,6 +21814,7 @@ DOMAIN-SUFFIX,vodafone.nl
 DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo-truck.nl
 DOMAIN-SUFFIX,volvo.ca
 DOMAIN-SUFFIX,volvo.com

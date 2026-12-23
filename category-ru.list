@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-23 06:08:26 +08:00
+# UPDATED: 2026-12-24 06:08:52 +08:00
 # DOMAIN: 223
-# DOMAIN-SUFFIX: 954
-# TOTAL: 1177
+# DOMAIN-SUFFIX: 955
+# TOTAL: 1178
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,activate.activation-v2.kaspersky.com
@@ -1045,6 +1045,7 @@ DOMAIN-SUFFIX,vkuservideo.net
 DOMAIN-SUFFIX,vkworkspace.kz
 DOMAIN-SUFFIX,vmailru.net
 DOMAIN-SUFFIX,volganet.net
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,vscale.blog
 DOMAIN-SUFFIX,vscale.io
 DOMAIN-SUFFIX,vtb-direct.com
