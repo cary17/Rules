@@ -1,8 +1,8 @@
 # NAME: category-entertainment-ru
-# UPDATED: 2026-12-23 06:08:26 +08:00
+# UPDATED: 2026-12-24 06:08:52 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 33
-# TOTAL: 35
+# DOMAIN-SUFFIX: 34
+# TOTAL: 36
 domain_set:
   - "kp-config-smart-tv.akamaized.net"
   - "kp-configs-smart-tv.s3.eu-central-1.amazonaws.com"
@@ -38,5 +38,6 @@ domain_suffix_set:
   - "trbcdn.net"
   - "tvigle.ru"
   - "viju.ru"
+  - "volna.top"
   - "wink.am"
   - "wink.ru"

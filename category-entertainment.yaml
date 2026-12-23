@@ -1,9 +1,9 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-23 06:08:26 +08:00
+# UPDATED: 2026-12-24 06:08:52 +08:00
 # DOMAIN: 279
-# DOMAIN-SUFFIX: 1898
+# DOMAIN-SUFFIX: 1899
 # DOMAIN-REGEX: 10
-# TOTAL: 2187
+# TOTAL: 2188
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -1896,6 +1896,7 @@ domain_suffix_set:
   - "viu.tv"
   - "vod360.net"
   - "vol.moe"
+  - "volna.top"
   - "vrchat.cloud"
   - "vrchat.com"
   - "vrchat.net"
