@@ -1,8 +1,8 @@
 # NAME: category-public-tracker
-# UPDATED: 2026-12-24 06:08:52 +08:00
-# DOMAIN: 190
+# UPDATED: 2026-12-25 06:09:10 +08:00
+# DOMAIN: 197
 # DOMAIN-SUFFIX: 72
-# TOTAL: 262
+# TOTAL: 269
 domain_set:
   - "0d.kebhana.mx"
   - "1337.abcvg.info"
@@ -26,6 +26,10 @@ domain_set:
   - "chihaya.toss.li"
   - "data-bg.net"
   - "dht.bt251.com"
+  - "dht.ftorrent.com"
+  - "dht.libtorrent.org"
+  - "dht.transmissionbt.com"
+  - "dht.wifi.pps.univ-paris-diderot.fr"
   - "evan.im"
   - "exodus.desync.com"
   - "glotorrents.pw"
@@ -64,6 +68,9 @@ domain_set:
   - "retracker.telecom.by"
   - "retracker.x2k.ru"
   - "retracker01-msk-virt.corbina.net"
+  - "router.bittorrent.com"
+  - "router.bt.ouinet.work"
+  - "router.utorrent.com"
   - "seedpeer.net"
   - "share.hkg-fansub.info"
   - "su-data.com"
