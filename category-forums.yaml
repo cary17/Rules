@@ -1,8 +1,8 @@
 # NAME: category-forums
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 112
-# TOTAL: 114
+# DOMAIN-SUFFIX: 113
+# TOTAL: 115
 domain_set:
   - "bbs.boingboing.net"
   - "www.quora.com.cdn.cloudflare.net"
@@ -99,6 +99,7 @@ domain_suffix_set:
   - "redditspace.com"
   - "redditstatic.com"
   - "redditstatus.com"
+  - "reddituploads.com"
   - "rutracker.cc"
   - "rutracker.cr"
   - "rutracker.me"

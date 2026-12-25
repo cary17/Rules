@@ -1,9 +1,9 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 279
-# DOMAIN-SUFFIX: 1899
+# DOMAIN-SUFFIX: 1900
 # DOMAIN-REGEX: 10
-# TOTAL: 2188
+# TOTAL: 2189
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -575,6 +575,7 @@ domain_suffix_set:
   - "daznservices.com"
   - "deadspacegame.com"
   - "deezer.com"
+  - "delta-dubbing.online"
   - "demonware.net"
   - "denfaminicogamer.jp"
   - "dengekionline.com"

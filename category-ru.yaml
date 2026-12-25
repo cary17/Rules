@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 223
-# DOMAIN-SUFFIX: 955
-# TOTAL: 1178
+# DOMAIN-SUFFIX: 956
+# TOTAL: 1179
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -390,6 +390,7 @@ domain_suffix_set:
   - "de-rt.org"
   - "de-rtnews.com"
   - "de-rtnews.net"
+  - "delta-dubbing.online"
   - "dert.online"
   - "dert.site"
   - "dert.tech"

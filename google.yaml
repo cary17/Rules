@@ -1,10 +1,10 @@
 # NAME: google
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 331
+# DOMAIN-SUFFIX: 332
 # DOMAIN-KEYWORD: 10
 # DOMAIN-REGEX: 2
-# TOTAL: 391
+# TOTAL: 392
 domain_set:
   - "apps5.oingo.com"
   - "beacons.gcp.gvt2.com"
@@ -85,6 +85,7 @@ domain_suffix_set:
   - "adwords-community.com"
   - "adwords.com"
   - "adwordsexpress.com"
+  - "ai.dev"
   - "ai.studio"
   - "android.com"
   - "androidify.com"

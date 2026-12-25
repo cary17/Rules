@@ -1,8 +1,8 @@
 # NAME: category-entertainment-ru
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 34
-# TOTAL: 36
+# DOMAIN-SUFFIX: 35
+# TOTAL: 37
 domain_set:
   - "kp-config-smart-tv.akamaized.net"
   - "kp-configs-smart-tv.s3.eu-central-1.amazonaws.com"
@@ -12,6 +12,7 @@ domain_suffix_set:
   - "beeline.tv"
   - "cdnvideo.ru"
   - "cdnvideohub.com"
+  - "delta-dubbing.online"
   - "ivi.ru"
   - "ivi.tv"
   - "ivicdn.tv"

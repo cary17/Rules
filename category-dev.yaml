@@ -1,9 +1,9 @@
 # NAME: category-dev
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 92
-# DOMAIN-SUFFIX: 641
+# DOMAIN-SUFFIX: 643
 # DOMAIN-REGEX: 1
-# TOTAL: 734
+# TOTAL: 736
 domain_set:
   - "amp.akamaized.net"
   - "android.googlesource.com"
@@ -661,6 +661,7 @@ domain_suffix_set:
   - "vagrantcloud.com"
   - "vagrantup.com"
   - "vaultproject.io"
+  - "vercel-analytics.com"
   - "vercel-dns.com"
   - "vercel-insights.com"
   - "vercel-status.com"
@@ -670,6 +671,7 @@ domain_suffix_set:
   - "vercel.com"
   - "vercel.dev"
   - "vercel.events"
+  - "vercel.link"
   - "vercel.live"
   - "vercel.pub"
   - "vercel.sh"

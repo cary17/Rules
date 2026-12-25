@@ -1,9 +1,9 @@
 # NAME: alphabet
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 99
-# DOMAIN-SUFFIX: 853
+# DOMAIN-SUFFIX: 854
 # DOMAIN-REGEX: 2
-# TOTAL: 954
+# TOTAL: 955
 domain_set:
   - "alt1-mtalk.google.com"
   - "alt2-mtalk.google.com"
@@ -143,6 +143,7 @@ domain_suffix_set:
   - "adwords-community.com"
   - "adwords.com"
   - "adwordsexpress.com"
+  - "ai.dev"
   - "ai.studio"
   - "analytics-alv.google.com"
   - "android.com"
