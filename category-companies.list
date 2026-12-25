@@ -1,8 +1,8 @@
 # NAME: category-companies
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 615
-# DOMAIN-SUFFIX: 7603
-# TOTAL: 8218
+# DOMAIN-SUFFIX: 7604
+# TOTAL: 8219
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,a1.mzstatic.com
@@ -912,6 +912,7 @@ DOMAIN-SUFFIX,aesworkshops.com
 DOMAIN-SUFFIX,affinity.api.serifservices.com
 DOMAIN-SUFFIX,affinity.studio
 DOMAIN-SUFFIX,aggresmart.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,air-watch.com
 DOMAIN-SUFFIX,airgonetworks.com

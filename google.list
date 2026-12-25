@@ -1,9 +1,9 @@
 # NAME: google
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 331
+# DOMAIN-SUFFIX: 332
 # DOMAIN-KEYWORD: 10
-# TOTAL: 389
+# TOTAL: 390
 DOMAIN,apps5.oingo.com
 DOMAIN,beacons.gcp.gvt2.com
 DOMAIN,beacons.gvt2.com
@@ -82,6 +82,7 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
