@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "ai.dev",
         "ai.studio",
         "deepmind.com",
         "g.ai",
