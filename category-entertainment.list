@@ -1,8 +1,8 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-25 06:09:10 +08:00
+# UPDATED: 2026-12-26 06:07:55 +08:00
 # DOMAIN: 279
-# DOMAIN-SUFFIX: 1899
-# TOTAL: 2178
+# DOMAIN-SUFFIX: 1900
+# TOTAL: 2179
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,abematv.akamaized.net
@@ -572,6 +572,7 @@ DOMAIN-SUFFIX,daznplayer.com
 DOMAIN-SUFFIX,daznservices.com
 DOMAIN-SUFFIX,deadspacegame.com
 DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,demonware.net
 DOMAIN-SUFFIX,denfaminicogamer.jp
 DOMAIN-SUFFIX,dengekionline.com
