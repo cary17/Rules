@@ -452,8 +452,6 @@ DOMAIN,publicassets.cdn-apple.com
 DOMAIN,qiao-cn.com
 DOMAIN,qpx.googleflights.net
 DOMAIN,radio.itunes.apple.com
-DOMAIN,recaptcha-cn.net
-DOMAIN,recaptcha.net
 DOMAIN,redirector.bdn.dev
 DOMAIN,redirector.c.chat.google.com
 DOMAIN,redirector.c.mail.google.com
@@ -2503,6 +2501,7 @@ DOMAIN-SUFFIX,chaindd.com
 DOMAIN-SUFFIX,chainedbox.com
 DOMAIN-SUFFIX,chainnode.com
 DOMAIN-SUFFIX,chaip.me
+DOMAIN-SUFFIX,challenges.cloudflare-cn.com
 DOMAIN-SUFFIX,changanfunds.com
 DOMAIN-SUFFIX,changba.com
 DOMAIN-SUFFIX,changdunovel.com
@@ -4084,6 +4083,7 @@ DOMAIN-SUFFIX,geekpark.net
 DOMAIN-SUFFIX,geektool.top
 DOMAIN-SUFFIX,geely.com
 DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,gefund.com.cn
 DOMAIN-SUFFIX,gei6.com
@@ -4232,6 +4232,7 @@ DOMAIN-SUFFIX,grzq.com
 DOMAIN-SUFFIX,gsadds.com
 DOMAIN-SUFFIX,gsctyiptv.cn
 DOMAIN-SUFFIX,gseen.com
+DOMAIN-SUFFIX,gsensebot.com
 DOMAIN-SUFFIX,gsgh.cn
 DOMAIN-SUFFIX,gsjtyiptv.cn
 DOMAIN-SUFFIX,gslbdns.com
@@ -7155,6 +7156,8 @@ DOMAIN-SUFFIX,realme.com
 DOMAIN-SUFFIX,realme.net
 DOMAIN-SUFFIX,realmebbs.com
 DOMAIN-SUFFIX,realmemobile.com
+DOMAIN-SUFFIX,recaptcha-cn.net
+DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,redcross.org.cn
 DOMAIN-SUFFIX,redelight.cn
 DOMAIN-SUFFIX,redenmc.com
@@ -9714,11 +9717,11 @@ DOMAIN-SUFFIX,zzdtec.com
 DOMAIN-SUFFIX,zztfly.com
 DOMAIN-SUFFIX,zzzcaculator.top
 DOMAIN-SUFFIX,zzzmap.com
-DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
-DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
-DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
-DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
-DOMAIN-REGEX,^nis.+\.10010\.com$
-DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
-DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
 DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
+DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
+DOMAIN-REGEX,^nis.+\.10010\.com$
+DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
+DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
