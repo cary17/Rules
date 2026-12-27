@@ -1,9 +1,11 @@
 # NAME: geetest
-# UPDATED: 2026-12-27 04:55:37 +08:00
+# UPDATED: 2026-12-28 05:34:44 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 1
-# TOTAL: 2
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
 domain_set:
   - "geetest.datasink.sensorsdata.cn"
 domain_suffix_set:
   - "geetest.com"
+  - "geevisit.com"
+  - "gsensebot.com"
