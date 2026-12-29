@@ -1,7 +1,7 @@
 # NAME: category-education-ru
-# UPDATED: 2026-12-28 05:34:44 +08:00
-# DOMAIN-SUFFIX: 21
-# TOTAL: 21
+# UPDATED: 2026-12-29 09:12:10 +08:00
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
 domain_suffix_set:
   - "altaiobr04.ru"
   - "chelyabinsk-sgo-edu-74.ru"
@@ -12,6 +12,7 @@ domain_suffix_set:
   - "mel.fm"
   - "melfm.ru"
   - "obr03.ru"
+  - "omgtu.ru"
   - "pishi-pravilno.ru"
   - "pravilno-pishem.ru"
   - "setevoygorodkrasnodar.ru"
