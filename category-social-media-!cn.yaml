@@ -1,8 +1,8 @@
 # NAME: category-social-media-!cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 13
-# DOMAIN-SUFFIX: 610
-# TOTAL: 623
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 14
+# DOMAIN-SUFFIX: 612
+# TOTAL: 626
 domain_set:
   - "adblogger.vk.com"
   - "adblogger.vk.ru"
@@ -15,6 +15,7 @@ domain_set:
   - "fbcdn-a.akamaihd.net"
   - "licdn.cn.cdn20.com"
   - "linkedin.sc.omtrdc.net"
+  - "o30969.ingest.us.sentry.io"
   - "stats.vk-portal.net"
   - "target.vk.com"
 domain_suffix_set:
@@ -30,6 +31,7 @@ domain_suffix_set:
   - "ads-twitter.com"
   - "adv.vk.com"
   - "advancediddetection.com"
+  - "alive.bar"
   - "analytics.facebook.com"
   - "analytics.vk.com"
   - "apiok.ru"
@@ -580,6 +582,7 @@ domain_suffix_set:
   - "twvid.com"
   - "userapi.com"
   - "userapi.ru"
+  - "utopia.cool"
   - "viewpointsfromfacebook.com"
   - "vine.co"
   - "vk-analytics.ru"

@@ -1,8 +1,8 @@
 # NAME: category-ai-cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 138
-# TOTAL: 140
+# DOMAIN-SUFFIX: 143
+# TOTAL: 145
 domain_set:
   - "ai.zhaomi.cn"
   - "cueme-api.quark.cn"
@@ -48,6 +48,7 @@ domain_suffix_set:
   - "diandianlife.top"
   - "doubao-dev.com"
   - "doubao.com"
+  - "doubao.link"
   - "doubaoapps.com"
   - "doubaocdn.com"
   - "doudou.com"
@@ -90,7 +91,9 @@ domain_suffix_set:
   - "miaoyanai.com"
   - "mimo.mi.com"
   - "mimo.xiaomi.com"
+  - "minimax.cn"
   - "minimaxi.com"
+  - "modelscope.cn"
   - "moonshot.cn"
   - "myparallelstory.com"
   - "n.cn"
@@ -104,6 +107,7 @@ domain_suffix_set:
   - "qianwen.aliyun.com"
   - "qianwen.com"
   - "qianwenai.com"
+  - "qianwenaiapi.com"
   - "rwkv.cn"
   - "rwkv.com"
   - "safeskill.cn"
@@ -114,6 +118,7 @@ domain_suffix_set:
   - "sensenova.cn"
   - "sensetime.com"
   - "shunjing.xin"
+  - "siliconflow.cn"
   - "skillhub.cn"
   - "sleeplesshorizon.cn"
   - "stepfun.com"

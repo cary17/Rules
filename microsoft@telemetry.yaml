@@ -1,16 +1,15 @@
 # NAME: microsoft@telemetry
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 6
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 4
 # DOMAIN-SUFFIX: 11
-# TOTAL: 17
+# TOTAL: 15
 domain_set:
   - "copilot-telemetry-service.githubusercontent.com"
   - "copilot-telemetry.githubusercontent.com"
-  - "dc.applicationinsights.azure.com"
   - "dc.services.visualstudio.com"
-  - "live.applicationinsights.azure.com"
   - "rt.services.visualstudio.com"
 domain_suffix_set:
+  - "applicationinsights.azure.com"
   - "applicationinsights.io"
   - "applicationinsights.net"
   - "aria.ms"
@@ -19,6 +18,5 @@ domain_suffix_set:
   - "cafe.github.com"
   - "collector.github.com"
   - "data.microsoft.com"
-  - "in.applicationinsights.azure.com"
   - "nelreports.net"
   - "telemetry.microsoft.com"

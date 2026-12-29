@@ -1,9 +1,9 @@
 # NAME: category-entertainment-cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 23
-# DOMAIN-SUFFIX: 945
+# DOMAIN-SUFFIX: 956
 # DOMAIN-REGEX: 1
-# TOTAL: 969
+# TOTAL: 980
 domain_set:
   - "ads3-normal-hl.zijieapi.com"
   - "ads3-normal.zijieapi.com"
@@ -149,6 +149,12 @@ domain_suffix_set:
   - "aligames.com"
   - "aliwx.com.cn"
   - "aliwx.net"
+  - "allsaints.group"
+  - "allsaints.site"
+  - "allsaints.tv"
+  - "allsaintsapp.cn"
+  - "allsaintsm.com"
+  - "allsaintsmusic.com"
   - "amemv.cn"
   - "amemv.com"
   - "amemv.net"
@@ -164,6 +170,11 @@ domain_suffix_set:
   - "ark.letv.com"
   - "arknights.com"
   - "arknights.com.cn"
+  - "asofme.cn"
+  - "asofme.com"
+  - "asofone.cn"
+  - "asofone.com"
+  - "asofone.xyz"
   - "astral-vector.com"
   - "atianqi.com"
   - "atm.youku.com"

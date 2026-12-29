@@ -1,6 +1,9 @@
 # NAME: twitter@ads
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 1
-# TOTAL: 1
+# TOTAL: 2
+domain_set:
+  - "o30969.ingest.us.sentry.io"
 domain_suffix_set:
   - "ads-twitter.com"

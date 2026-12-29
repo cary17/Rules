@@ -1,7 +1,8 @@
 # NAME: doubao
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN-SUFFIX: 33
-# TOTAL: 33
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN-SUFFIX: 29
+# DOMAIN-KEYWORD: 1
+# TOTAL: 30
 domain_suffix_set:
   - "api-building.fun"
   - "building.fun"
@@ -23,10 +24,6 @@ domain_suffix_set:
   - "cozetest2.cn"
   - "cozetest3.cn"
   - "dbbuilding.fun"
-  - "doubao-dev.com"
-  - "doubao.com"
-  - "doubaoapps.com"
-  - "doubaocdn.com"
   - "hi-butterfly.cn"
   - "instreet.com"
   - "maoxiangai.com"
@@ -36,3 +33,5 @@ domain_suffix_set:
   - "oceancloudapi.com"
   - "picpic-ai.cn"
   - "pixeldance.com"
+domain_keyword_set:
+  - "doubao"

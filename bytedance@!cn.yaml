@@ -1,8 +1,8 @@
 # NAME: bytedance@!cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 48
-# TOTAL: 54
+# DOMAIN-SUFFIX: 50
+# TOTAL: 56
 domain_set:
   - "bytedance.map.fastly.net"
   - "p16-tiktokcdn-com.akamaized.net"
@@ -17,7 +17,9 @@ domain_suffix_set:
   - "byteoversea.com"
   - "byteoversea.net"
   - "capcut.com"
+  - "capcutapi.com"
   - "capcutcdn-us.com"
+  - "capcutstatic.com"
   - "cici.com"
   - "ciciai.com"
   - "ciciaicdn.com"

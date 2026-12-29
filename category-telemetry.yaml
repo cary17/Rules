@@ -1,8 +1,8 @@
 # NAME: category-telemetry
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 66
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 64
 # DOMAIN-SUFFIX: 175
-# TOTAL: 241
+# TOTAL: 239
 domain_set:
   - "analytics-stage.wildberries.ru"
   - "analytics.mobile.yandex.net"
@@ -12,7 +12,6 @@ domain_set:
   - "copilot-telemetry-service.githubusercontent.com"
   - "copilot-telemetry.githubusercontent.com"
   - "crashlyticsreports-pa.googleapis.com"
-  - "dc.applicationinsights.azure.com"
   - "dc.services.visualstudio.com"
   - "disney.my.sentry.io"
   - "error-tracking.megamarket.tech"
@@ -21,7 +20,6 @@ domain_set:
   - "firebaselogging.googleapis.com"
   - "incoming-telemetry.thunderbird.net"
   - "incoming.telemetry.mozilla.org"
-  - "live.applicationinsights.azure.com"
   - "log-sdk.gifshow.com"
   - "log.strm.yandex.ru"
   - "log3-applog-hl.fqnovel.com"
@@ -103,6 +101,7 @@ domain_suffix_set:
   - "api.amplitude.com"
   - "api.eu.amplitude.com"
   - "api2.amplitude.com"
+  - "applicationinsights.azure.com"
   - "applicationinsights.io"
   - "applicationinsights.net"
   - "applogcdn.com"
@@ -165,7 +164,6 @@ domain_suffix_set:
   - "h-adashx4yt.ut.taobao.com"
   - "htrace.wetvinfo.com"
   - "ifacelog.iqiyi.com"
-  - "in.applicationinsights.azure.com"
   - "insights-collector.gog.com"
   - "lab.amplitude.com"
   - "lab.eu.amplitude.com"

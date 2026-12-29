@@ -1,8 +1,8 @@
 # NAME: category-social-media-!cn@ads
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 9
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 10
 # DOMAIN-SUFFIX: 12
-# TOTAL: 21
+# TOTAL: 22
 domain_set:
   - "adblogger.vk.com"
   - "adblogger.vk.ru"
@@ -11,6 +11,7 @@ domain_set:
   - "adv.vk.ru"
   - "advk.vk.ru"
   - "analytics.vk.ru"
+  - "o30969.ingest.us.sentry.io"
   - "stats.vk-portal.net"
   - "target.vk.com"
 domain_suffix_set:

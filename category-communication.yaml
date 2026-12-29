@@ -1,8 +1,8 @@
 # NAME: category-communication
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 158
-# TOTAL: 160
+# DOMAIN-SUFFIX: 159
+# TOTAL: 161
 domain_set:
   - "discord-attachments-uploads-prd.storage.googleapis.com"
   - "hammerandchisel.ssl.zendesk.com"
@@ -125,6 +125,7 @@ domain_suffix_set:
   - "slackcertified.com"
   - "slackdemo.com"
   - "slackhq.com"
+  - "stel.com"
   - "t.me"
   - "tdesktop.com"
   - "teamspeak-services.com"

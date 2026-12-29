@@ -1,8 +1,8 @@
 # NAME: qcloud
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN-SUFFIX: 217
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN-SUFFIX: 219
 # DOMAIN-KEYWORD: 7
-# TOTAL: 224
+# TOTAL: 226
 domain_suffix_set:
   - "acctdns.com"
   - "acctdns.net"
@@ -163,6 +163,7 @@ domain_suffix_set:
   - "tencentcloudapi.com"
   - "tencentcloudclub.com"
   - "tencentcloudcr.com"
+  - "tencentcloudmaas.com"
   - "tencentcloudmarket.com"
   - "tencentcloudns.com"
   - "tencentcloudsec.com"
@@ -178,6 +179,7 @@ domain_suffix_set:
   - "tencentelasticsearch.com"
   - "tencentid.com"
   - "tencentidentity.com"
+  - "tencentmaas.com"
   - "tencentproxy.com"
   - "tencentrio.com"
   - "tencenttid.com"

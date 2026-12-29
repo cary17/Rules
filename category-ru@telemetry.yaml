@@ -1,8 +1,8 @@
 # NAME: category-ru@telemetry
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 33
-# DOMAIN-SUFFIX: 17
-# TOTAL: 50
+# DOMAIN-SUFFIX: 19
+# TOTAL: 52
 domain_set:
   - "analytics-stage.wildberries.ru"
   - "analytics.mobile.yandex.net"
@@ -51,7 +51,9 @@ domain_suffix_set:
   - "metrika.yandex.com"
   - "metrika.yandex.net"
   - "metrika.yandex.ru"
+  - "tns-counter.ru"
   - "webvisor.com"
   - "webvisor.org"
+  - "yadro.ru"
   - "yandex-metrica.ru"
   - "yandexmetrica.com"

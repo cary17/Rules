@@ -1,9 +1,9 @@
 # NAME: category-games-!cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 92
-# DOMAIN-SUFFIX: 777
+# DOMAIN-SUFFIX: 778
 # DOMAIN-REGEX: 1
-# TOTAL: 870
+# TOTAL: 871
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -708,6 +708,7 @@ domain_suffix_set:
   - "starcraft2.com"
   - "starfox.com"
   - "stargazer-games.com"
+  - "starrails.com"
   - "starwarsbattlefront.com"
   - "starwarsbattlefront2.com"
   - "starwarsfallenorder.com"

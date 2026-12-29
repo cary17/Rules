@@ -1,9 +1,10 @@
 # NAME: category-container
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN-SUFFIX: 9
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN-SUFFIX: 10
 # DOMAIN-REGEX: 1
-# TOTAL: 10
+# TOTAL: 11
 domain_suffix_set:
+  - "azurecr.cn"
   - "azurecr.io"
   - "docker.io"
   - "ecr.aws"

@@ -1,9 +1,9 @@
 # NAME: category-companies@cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 512
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 513
 # DOMAIN-SUFFIX: 333
 # DOMAIN-REGEX: 4
-# TOTAL: 849
+# TOTAL: 850
 domain_set:
   - "2mdn-cn.net"
   - "2mdn.net"
@@ -136,6 +136,7 @@ domain_set:
   - "dd-cdn.origin-apple.com.akadns.net"
   - "dejavu.apple.com"
   - "developer.microsoft.com"
+  - "device-config.pcms.apple.com"
   - "devimages-cdn.apple.com"
   - "devstreaming-cdn.apple.com"
   - "dg-meta.video.google.com"

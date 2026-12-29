@@ -1,7 +1,7 @@
 # NAME: hoyoverse
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN-SUFFIX: 9
-# TOTAL: 9
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
 domain_suffix_set:
   - "genshinimpact.com"
   - "honkaiimpact3.com"
@@ -11,4 +11,5 @@ domain_suffix_set:
   - "hoyoverse.com"
   - "log-upload-os.hoyoverse.com"
   - "n0vadesktop.com"
+  - "starrails.com"
   - "zenlesszonezero.com"

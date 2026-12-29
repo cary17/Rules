@@ -1,8 +1,8 @@
 # NAME: category-forums
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 113
-# TOTAL: 115
+# DOMAIN-SUFFIX: 114
+# TOTAL: 116
 domain_set:
   - "bbs.boingboing.net"
   - "www.quora.com.cdn.cloudflare.net"
@@ -115,6 +115,7 @@ domain_suffix_set:
   - "spacebattles.com"
   - "v2ex.co"
   - "v2ex.com"
+  - "v2ex.pro"
   - "xda-cdn.com"
   - "xda-developers.com"
   - "xdaforums.com"

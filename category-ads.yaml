@@ -1,9 +1,9 @@
 # NAME: category-ads
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 161
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 162
 # DOMAIN-SUFFIX: 695
 # DOMAIN-REGEX: 1
-# TOTAL: 857
+# TOTAL: 858
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -107,6 +107,7 @@ domain_set:
   - "new-adv.ozon.ru"
   - "o207216.ingest.sentry.io"
   - "o207216.ingest.us.sentry.io"
+  - "o30969.ingest.us.sentry.io"
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"
   - "o4504926511693824.ingest.sentry.io"

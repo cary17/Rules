@@ -1,10 +1,11 @@
 # NAME: youtube
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 1
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 6
 # DOMAIN-KEYWORD: 1
-# TOTAL: 8
+# TOTAL: 9
 domain_set:
+  - "jnn-pa.googleapis.com"
   - "yt3.googleusercontent.com"
 domain_suffix_set:
   - "ggpht.cn"

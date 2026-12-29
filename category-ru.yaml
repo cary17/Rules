@@ -1,8 +1,8 @@
 # NAME: category-ru
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 223
-# DOMAIN-SUFFIX: 956
-# TOTAL: 1179
+# DOMAIN-SUFFIX: 960
+# TOTAL: 1183
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -646,6 +646,7 @@ domain_suffix_set:
   - "mc.yandex.ru"
   - "mcc250.pub.3gppnetwork.org"
   - "mcs.st"
+  - "mediascope.net"
   - "medrocket.me"
   - "medsi.com"
   - "medsi.pro"
@@ -958,6 +959,7 @@ domain_suffix_set:
   - "tinkoffmobile.com"
   - "tips.tips"
   - "tiwi.pro"
+  - "tns-counter.ru"
   - "tochka-tech.com"
   - "tochka.com"
   - "tok.media"
@@ -1108,6 +1110,8 @@ domain_suffix_set:
   - "xn--h1ao.site"
   - "ya.cc"
   - "yadi.sk"
+  - "yadro.com"
+  - "yadro.ru"
   - "yads.tech"
   - "yandex-ad.cn"
   - "yandex-bank.net"

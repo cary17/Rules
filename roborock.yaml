@@ -1,0 +1,11 @@
+# NAME: roborock
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN-SUFFIX: 3
+# DOMAIN-KEYWORD: 1
+# TOTAL: 4
+domain_suffix_set:
+  - "rockrobo.cn"
+  - "rockrobo.com"
+  - "rockrobo.net"
+domain_keyword_set:
+  - "roborock"

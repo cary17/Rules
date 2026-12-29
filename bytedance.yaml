@@ -1,9 +1,9 @@
 # NAME: bytedance
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 640
-# DOMAIN-KEYWORD: 23
-# TOTAL: 667
+# DOMAIN-SUFFIX: 633
+# DOMAIN-KEYWORD: 25
+# TOTAL: 662
 domain_set:
   - "roovza-launches.appsflyersdk.com"
   - "roovza.inapps.appsflyersdk.com"
@@ -188,9 +188,6 @@ domain_suffix_set:
   - "bytexservice.com"
   - "cache4ever.com"
   - "cache666.com"
-  - "capcut.cn"
-  - "capcut.com"
-  - "capcutcdn-us.com"
   - "cdnbuild.com"
   - "cdnbuild.net"
   - "cdndns1.com"
@@ -237,10 +234,6 @@ domain_suffix_set:
   - "dola.com"
   - "dongchedi.com"
   - "dongchediapp.com"
-  - "doubao-dev.com"
-  - "doubao.com"
-  - "doubaoapps.com"
-  - "doubaocdn.com"
   - "doubo03.com"
   - "doudou.com"
   - "draftstatic.com"
@@ -655,6 +648,8 @@ domain_keyword_set:
   - "byteac"
   - "byted"
   - "byteimg"
+  - "capcut"
+  - "doubao"
   - "douyin"
   - "feishu"
   - "fqnovel"

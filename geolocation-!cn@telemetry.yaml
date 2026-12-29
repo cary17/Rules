@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn@telemetry
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 50
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 49
 # DOMAIN-SUFFIX: 43
-# TOTAL: 93
+# TOTAL: 92
 domain_set:
   - "analytics-stage.wildberries.ru"
   - "analytics.mobile.yandex.net"
@@ -11,7 +11,6 @@ domain_set:
   - "copilot-telemetry-service.githubusercontent.com"
   - "copilot-telemetry.githubusercontent.com"
   - "crashlyticsreports-pa.googleapis.com"
-  - "dc.applicationinsights.azure.com"
   - "dc.services.visualstudio.com"
   - "disney.my.sentry.io"
   - "firebase-settings.crashlytics.com"
@@ -20,7 +19,6 @@ domain_set:
   - "http-intake.logs.us5.datadoghq.com"
   - "incoming-telemetry.thunderbird.net"
   - "incoming.telemetry.mozilla.org"
-  - "live.applicationinsights.azure.com"
   - "log.strm.yandex.ru"
   - "marketplace-sentry.wb.ru"
   - "mc.yandex.com"
@@ -29,6 +27,7 @@ domain_set:
   - "o1158394.ingest.us.sentry.io"
   - "o207216.ingest.sentry.io"
   - "o207216.ingest.us.sentry.io"
+  - "o30969.ingest.us.sentry.io"
   - "o33249.ingest.sentry.io"
   - "o33249.ingest.us.sentry.io"
   - "o4504926511693824.ingest.sentry.io"
@@ -59,6 +58,7 @@ domain_suffix_set:
   - "akstat.io"
   - "analytics.cloud.unity3d.com"
   - "analytics.vpc.duolingo.com"
+  - "applicationinsights.azure.com"
   - "applicationinsights.io"
   - "applicationinsights.net"
   - "appmetrica.yandex.com"
@@ -79,7 +79,6 @@ domain_suffix_set:
   - "data.microsoft.com"
   - "ffbbbdc6d3c353211fe2ba39c9f744cd.com"
   - "ffe390afd658c19dcbf707e0597b846d.de"
-  - "in.applicationinsights.azure.com"
   - "insights-collector.gog.com"
   - "log-upload-os.hoyoverse.com"
   - "log.dzen.ru"

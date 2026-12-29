@@ -1,7 +1,7 @@
 # NAME: category-media-ru
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN-SUFFIX: 148
-# TOTAL: 148
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN-SUFFIX: 149
+# TOTAL: 149
 domain_suffix_set:
   - "1917live.red"
   - "1prime.ru"
@@ -58,6 +58,7 @@ domain_suffix_set:
   - "kanzlerdaddy.ru"
   - "khangar.net"
   - "ktech.team"
+  - "mediametrics.ru"
   - "noticias-rt.com"
   - "notimundo.press"
   - "oknovrossiu.ru"
