@@ -9,6 +9,7 @@ DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN,licdn.cn.cdn20.com
 DOMAIN,linkedin.sc.omtrdc.net
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,stats.vk-portal.net
 DOMAIN,target.vk.com
 DOMAIN-SUFFIX,9ineverse.com
@@ -23,6 +24,7 @@ DOMAIN-SUFFIX,acheterfollowersinstagram.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,adv.vk.com
 DOMAIN-SUFFIX,advancediddetection.com
+DOMAIN-SUFFIX,alive.bar
 DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,analytics.vk.com
 DOMAIN-SUFFIX,apiok.ru
@@ -573,6 +575,7 @@ DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,vk-analytics.ru
