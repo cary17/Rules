@@ -1,8 +1,5 @@
 # NAME: azure@telemetry
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 2
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN-SUFFIX: 1
-# TOTAL: 3
-DOMAIN,dc.applicationinsights.azure.com
-DOMAIN,live.applicationinsights.azure.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
+# TOTAL: 1
+DOMAIN-SUFFIX,applicationinsights.azure.com

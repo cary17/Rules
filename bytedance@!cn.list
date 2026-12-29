@@ -1,8 +1,8 @@
 # NAME: bytedance@!cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 48
-# TOTAL: 54
+# DOMAIN-SUFFIX: 50
+# TOTAL: 56
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,roovza-launches.appsflyersdk.com
@@ -15,7 +15,9 @@ DOMAIN-SUFFIX,byteglb.com
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,byteoversea.net
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,cici.com
 DOMAIN-SUFFIX,ciciai.com
 DOMAIN-SUFFIX,ciciaicdn.com

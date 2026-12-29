@@ -1,8 +1,8 @@
 # NAME: category-dev@cn
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 16
-# DOMAIN-SUFFIX: 9
-# TOTAL: 25
+# DOMAIN-SUFFIX: 10
+# TOTAL: 26
 DOMAIN,cdn-cn.apple-mapkit.com
 DOMAIN,cdn-cn1.apple-mapkit.com
 DOMAIN,cdn-cn2.apple-mapkit.com
@@ -19,6 +19,7 @@ DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,update.crashlytics.com
 DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,cdn.jetbrains.com
 DOMAIN-SUFFIX,jetbrains.com.cn
 DOMAIN-SUFFIX,microsoftreactor.cn

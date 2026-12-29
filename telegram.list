@@ -1,5 +1,5 @@
 # NAME: telegram
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 4
 # DOMAIN-SUFFIX: 18
 # DOMAIN-KEYWORD: 2
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,quiz.directory
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telega.one
@@ -27,7 +28,6 @@ DOMAIN-SUFFIX,toncenter.com
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,mbrx.app
-DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,legra.ph
 DOMAIN-KEYWORD,telegram
 DOMAIN-KEYWORD,nicegram

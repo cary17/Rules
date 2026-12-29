@@ -1,9 +1,10 @@
 # NAME: youtube
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 1
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 6
 # DOMAIN-KEYWORD: 1
-# TOTAL: 8
+# TOTAL: 9
+DOMAIN,jnn-pa.googleapis.com
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
