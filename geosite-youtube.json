@@ -2,7 +2,10 @@
   "version": 1,
   "rules": [
     {
-      "domain": "yt3.googleusercontent.com",
+      "domain": [
+        "jnn-pa.googleapis.com",
+        "yt3.googleusercontent.com"
+      ],
       "domain_suffix": [
         "ggpht.cn",
         "ggpht.com",

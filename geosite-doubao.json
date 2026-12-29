@@ -23,10 +23,6 @@
         "cozetest2.cn",
         "cozetest3.cn",
         "dbbuilding.fun",
-        "doubao-dev.com",
-        "doubao.com",
-        "doubaoapps.com",
-        "doubaocdn.com",
         "hi-butterfly.cn",
         "instreet.com",
         "maoxiangai.com",
@@ -36,6 +32,9 @@
         "oceancloudapi.com",
         "picpic-ai.cn",
         "pixeldance.com"
+      ],
+      "domain_keyword": [
+        "doubao"
       ]
     }
   ]

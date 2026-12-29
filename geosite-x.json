@@ -2,6 +2,7 @@
   "version": 1,
   "rules": [
     {
+      "domain": "o30969.ingest.us.sentry.io",
       "domain_suffix": [
         "cms-twdigitalassets.com",
         "grok.com",
