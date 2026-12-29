@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn@telemetry
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 50
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 49
 # DOMAIN-SUFFIX: 43
-# TOTAL: 93
+# TOTAL: 92
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN,analytics.wildberries.ru
@@ -10,7 +10,6 @@ DOMAIN,browser-intake-datadoghq.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,disney.my.sentry.io
 DOMAIN,firebase-settings.crashlytics.com
@@ -19,7 +18,6 @@ DOMAIN,firebaselogging.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log.strm.yandex.ru
 DOMAIN,marketplace-sentry.wb.ru
 DOMAIN,mc.yandex.com
@@ -28,6 +26,7 @@ DOMAIN,mc.yango.com
 DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
@@ -57,6 +56,7 @@ DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,akstat.io
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,appmetrica.yandex.com
@@ -77,7 +77,6 @@ DOMAIN-SUFFIX,counter.yandex.ru
 DOMAIN-SUFFIX,data.microsoft.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,log.dzen.ru

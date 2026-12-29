@@ -1,8 +1,8 @@
 # NAME: category-forums
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 113
-# TOTAL: 115
+# DOMAIN-SUFFIX: 114
+# TOTAL: 116
 DOMAIN,bbs.boingboing.net
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,18p2p.com
@@ -113,6 +113,7 @@ DOMAIN-SUFFIX,soyjak.st
 DOMAIN-SUFFIX,spacebattles.com
 DOMAIN-SUFFIX,v2ex.co
 DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,xda-cdn.com
 DOMAIN-SUFFIX,xda-developers.com
 DOMAIN-SUFFIX,xdaforums.com

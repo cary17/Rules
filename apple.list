@@ -1,8 +1,8 @@
 # NAME: apple
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN: 247
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 248
 # DOMAIN-SUFFIX: 1420
-# TOTAL: 1667
+# TOTAL: 1668
 DOMAIN,a1.mzstatic.com
 DOMAIN,a2.mzstatic.com
 DOMAIN,a3.mzstatic.com
@@ -80,6 +80,7 @@ DOMAIN,cstat.apple.com
 DOMAIN,cstat.cdn-apple.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,discussionschinese.apple.com

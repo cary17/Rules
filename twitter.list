@@ -1,8 +1,10 @@
 # NAME: twitter
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 14
 # DOMAIN-KEYWORD: 1
-# TOTAL: 15
+# TOTAL: 16
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv

@@ -1,9 +1,11 @@
 # NAME: category-forums-ru
-# UPDATED: 2026-12-29 09:12:10 +08:00
-# DOMAIN-SUFFIX: 11
-# TOTAL: 11
+# UPDATED: 2026-12-30 06:51:01 +08:00
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 DOMAIN-SUFFIX,dtf.ru
 DOMAIN-SUFFIX,joyreactor.cc
+DOMAIN-SUFFIX,li.ru
+DOMAIN-SUFFIX,liveinternet.ru
 DOMAIN-SUFFIX,opennet.dev
 DOMAIN-SUFFIX,opennet.ru
 DOMAIN-SUFFIX,pikabu.ru

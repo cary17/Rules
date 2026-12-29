@@ -1,8 +1,8 @@
 # NAME: category-cn-expat
-# UPDATED: 2026-12-29 09:12:10 +08:00
+# UPDATED: 2026-12-30 06:51:01 +08:00
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 377
-# TOTAL: 386
+# DOMAIN-SUFFIX: 379
+# TOTAL: 388
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,community.oneplus.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
@@ -133,7 +133,9 @@ DOMAIN-SUFFIX,c.mi.com
 DOMAIN-SUFFIX,ca-east-201.myhuaweicloud.com
 DOMAIN-SUFFIX,ca.file.myqcloud.com
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,ccbintl.com.hk
 DOMAIN-SUFFIX,ccbseoul.com
 DOMAIN-SUFFIX,chinatelecomglobal.com
