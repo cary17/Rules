@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn@ads
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 134
-# DOMAIN-SUFFIX: 167
-# TOTAL: 301
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 135
+# DOMAIN-SUFFIX: 169
+# TOTAL: 304
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -14,6 +14,7 @@ domain_set:
   - "adblogger.vk.ru"
   - "adeventtracker.spotify.com"
   - "adfstat.yandex.ru"
+  - "ads-api.twitter.com"
   - "ads-gate.wildberries.ru"
   - "ads-img.mozilla.org"
   - "ads-integration.rustore.ru"
@@ -150,9 +151,12 @@ domain_suffix_set:
   - "admob-cn.com"
   - "admob.com"
   - "ads-api.duolingo.com"
+  - "ads-api.tiktok.com"
   - "ads-pixiv.net"
+  - "ads-sg.tiktok.com"
   - "ads-twitter.com"
   - "ads.sber.ru"
+  - "ads.tiktok.com"
   - "ads.viqeo.tv"
   - "ads.yahoo.com"
   - "ads.yandex"
@@ -181,7 +185,6 @@ domain_suffix_set:
   - "analytics-alv.google.com"
   - "analytics.cloud.unity3d.com"
   - "analytics.facebook.com"
-  - "analytics.tiktok.com"
   - "analytics.vk.com"
   - "analytics.vpc.duolingo.com"
   - "api-adservices.apple.com"

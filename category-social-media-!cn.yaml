@@ -1,11 +1,12 @@
 # NAME: category-social-media-!cn
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 14
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 15
 # DOMAIN-SUFFIX: 612
-# TOTAL: 626
+# TOTAL: 627
 domain_set:
   - "adblogger.vk.com"
   - "adblogger.vk.ru"
+  - "ads-api.twitter.com"
   - "ads.vk.com"
   - "ads.vk.ru"
   - "adv.vk.ru"

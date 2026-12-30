@@ -1,11 +1,12 @@
 # NAME: baidu
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN-SUFFIX: 68
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN-SUFFIX: 71
 # DOMAIN-KEYWORD: 2
-# TOTAL: 70
+# TOTAL: 73
 domain_suffix_set:
   - "91.com"
   - "adx.xiaodutv.com"
+  - "aipage.cn"
   - "aipage.com"
   - "antpcdn.com"
   - "apollo.auto"
@@ -15,6 +16,7 @@ domain_suffix_set:
   - "bce-cdn.com"
   - "bce-cdn.net"
   - "bcebos.com"
+  - "bcehost.com"
   - "bcelive.com"
   - "bdcloudapi.com"
   - "bdimg.com"
@@ -28,6 +30,7 @@ domain_suffix_set:
   - "bdydns.net"
   - "chuanke.com"
   - "combofin.com"
+  - "cysuo.com"
   - "dlnel.com"
   - "dlnel.org"
   - "duapp.com"

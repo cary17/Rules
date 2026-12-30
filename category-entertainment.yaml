@@ -1,9 +1,9 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 285
-# DOMAIN-SUFFIX: 1912
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 286
+# DOMAIN-SUFFIX: 1916
 # DOMAIN-REGEX: 10
-# TOTAL: 2207
+# TOTAL: 2212
 domain_set:
   - "a.ppy.sh"
   - "a4e8s8k3.map2.ssl.hwcdn.net"
@@ -52,6 +52,7 @@ domain_set:
   - "d1g1f25tn8m2e6.cloudfront.net"
   - "d1k2us671qcoau.cloudfront.net"
   - "d1m7jfoe9zdc1j.cloudfront.net"
+  - "d1mgq2hv32qvw2.cloudfront.net"
   - "d1mhjrowxxagfy.cloudfront.net"
   - "d1ndex63qxojbr.cloudfront.net"
   - "d1nu566dreq9vj.cloudfront.net"
@@ -352,7 +353,10 @@ domain_suffix_set:
   - "activision.com"
   - "activisionblizzard.com"
   - "activisionblizzardmedia.com"
+  - "ads-api.tiktok.com"
   - "ads-pixiv.net"
+  - "ads-sg.tiktok.com"
+  - "ads.tiktok.com"
   - "ads.youtube.com"
   - "adventuresbydisney.com"
   - "adx.promo"
@@ -381,6 +385,7 @@ domain_suffix_set:
   - "ameblo.jp"
   - "amediateka.ru"
   - "amiibo.com"
+  - "analytics-sg.tiktok.com"
   - "analytics.tiktok.com"
   - "angelbeats.jp"
   - "anigema.jp"

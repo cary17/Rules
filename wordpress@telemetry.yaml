@@ -1,0 +1,7 @@
+# NAME: wordpress@telemetry
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 2
+# TOTAL: 2
+domain_set:
+  - "stats.wordpress.com"
+  - "stats.wp.com"

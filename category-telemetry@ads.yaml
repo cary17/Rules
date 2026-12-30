@@ -1,8 +1,8 @@
 # NAME: category-telemetry@ads
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
 # DOMAIN: 52
-# DOMAIN-SUFFIX: 146
-# TOTAL: 198
+# DOMAIN-SUFFIX: 150
+# TOTAL: 202
 domain_set:
   - "analytics-stage.wildberries.ru"
   - "analytics.mobile.yandex.net"
@@ -173,6 +173,10 @@ domain_suffix_set:
   - "rmonitor.qq.com"
   - "s-adashx.ut.youku.com"
   - "sbeacon.sina.com.cn"
+  - "segment.com"
+  - "segment.io"
+  - "segmenthub.com"
+  - "segmentify.com"
   - "sentry.d.mi.com"
   - "sentry.d.xiaomi.net"
   - "sentry.music.163.com"

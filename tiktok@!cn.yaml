@@ -1,8 +1,8 @@
 # NAME: tiktok@!cn
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 34
-# TOTAL: 40
+# DOMAIN-SUFFIX: 38
+# TOTAL: 44
 domain_set:
   - "p16-tiktok-dm-sticker-sign-sg.ibyteimg.com"
   - "p16-tiktokcdn-com.akamaized.net"
@@ -11,6 +11,10 @@ domain_set:
   - "roovza.launches.appsflyersdk.com"
   - "roovza.skadsdk.appsflyersdk.com"
 domain_suffix_set:
+  - "ads-api.tiktok.com"
+  - "ads-sg.tiktok.com"
+  - "ads.tiktok.com"
+  - "analytics-sg.tiktok.com"
   - "analytics.tiktok.com"
   - "bytedapm.com"
   - "muscdn.com"

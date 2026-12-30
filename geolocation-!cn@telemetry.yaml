@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn@telemetry
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 49
-# DOMAIN-SUFFIX: 43
-# TOTAL: 92
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 51
+# DOMAIN-SUFFIX: 45
+# TOTAL: 96
 domain_set:
   - "analytics-stage.wildberries.ru"
   - "analytics.mobile.yandex.net"
@@ -51,12 +51,16 @@ domain_set:
   - "stats.rustore.ru"
   - "stats.telega.info"
   - "stats.vk-portal.net"
+  - "stats.wordpress.com"
+  - "stats.wp.com"
   - "update.crashlytics.com"
   - "web-analytics.wildberries.ru"
 domain_suffix_set:
   - "adobestats.io"
   - "akstat.io"
+  - "analytics-sg.tiktok.com"
   - "analytics.cloud.unity3d.com"
+  - "analytics.tiktok.com"
   - "analytics.vpc.duolingo.com"
   - "applicationinsights.azure.com"
   - "applicationinsights.io"

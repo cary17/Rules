@@ -1,8 +1,8 @@
 # NAME: category-dev@telemetry
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 9
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 11
 # DOMAIN-SUFFIX: 5
-# TOTAL: 14
+# TOTAL: 16
 domain_set:
   - "copilot-telemetry-service.githubusercontent.com"
   - "copilot-telemetry.githubusercontent.com"
@@ -12,6 +12,8 @@ domain_set:
   - "firebaselogging-pa.googleapis.com"
   - "firebaselogging.googleapis.com"
   - "rt.services.visualstudio.com"
+  - "stats.wordpress.com"
+  - "stats.wp.com"
   - "update.crashlytics.com"
 domain_suffix_set:
   - "analytics.cloud.unity3d.com"

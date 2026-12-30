@@ -1,8 +1,8 @@
 # NAME: bytedance@ads
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29
-# TOTAL: 44
+# DOMAIN-SUFFIX: 31
+# TOTAL: 46
 domain_set:
   - "ads3-normal-hl.zijieapi.com"
   - "ads3-normal.zijieapi.com"
@@ -21,7 +21,9 @@ domain_set:
   - "rtlog5-applog.fqnovel.com"
 domain_suffix_set:
   - "ad.toutiao.com"
-  - "analytics.tiktok.com"
+  - "ads-api.tiktok.com"
+  - "ads-sg.tiktok.com"
+  - "ads.tiktok.com"
   - "bds.snssdk.com"
   - "byteadverts.com"
   - "csjplatform.com"

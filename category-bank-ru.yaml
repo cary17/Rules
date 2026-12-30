@@ -1,8 +1,8 @@
 # NAME: category-bank-ru
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 359
-# TOTAL: 360
+# DOMAIN-SUFFIX: 360
+# TOTAL: 361
 domain_set:
   - "visor.sberbank.ru"
 domain_suffix_set:
@@ -340,6 +340,7 @@ domain_suffix_set:
   - "vfbank.ru"
   - "vlb100.ru"
   - "vlbb.ru"
+  - "vneshtbank.ru"
   - "vtb-direct.com"
   - "vtb-grants.fut.ru"
   - "vtb.com"

@@ -1,9 +1,9 @@
 # NAME: category-dev
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 72
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 74
 # DOMAIN-SUFFIX: 644
 # DOMAIN-REGEX: 2
-# TOTAL: 718
+# TOTAL: 720
 domain_set:
   - "amp.akamaized.net"
   - "android.googlesource.com"
@@ -69,6 +69,8 @@ domain_set:
   - "psg-int-eastus.cloudapp.net"
   - "rink.hockeyapp.net"
   - "rt.services.visualstudio.com"
+  - "stats.wordpress.com"
+  - "stats.wp.com"
   - "sundry-star-net-geo.trafficmanager.net"
   - "update.crashlytics.com"
   - "vscode-sync-insiders.trafficmanager.net"

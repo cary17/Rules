@@ -1,6 +1,8 @@
 # NAME: tiktok@ads
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN-SUFFIX: 1
-# TOTAL: 1
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
 domain_suffix_set:
-  - "analytics.tiktok.com"
+  - "ads-api.tiktok.com"
+  - "ads-sg.tiktok.com"
+  - "ads.tiktok.com"

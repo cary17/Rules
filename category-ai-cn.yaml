@@ -1,8 +1,8 @@
 # NAME: category-ai-cn
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 143
-# TOTAL: 145
+# DOMAIN-SUFFIX: 145
+# TOTAL: 147
 domain_set:
   - "ai.zhaomi.cn"
   - "cueme-api.quark.cn"
@@ -20,6 +20,7 @@ domain_suffix_set:
   - "building.fun"
   - "butterfly-static.cn"
   - "butterflyai.cn"
+  - "chat.baidu.com"
   - "chatglm.cn"
   - "chatterfly.cn"
   - "chatterfly.tencent.com"
@@ -141,6 +142,7 @@ domain_suffix_set:
   - "xiezuocat.com"
   - "xinghuo.xfyun.cn"
   - "xingyeai.com"
+  - "yiyan.baidu.com"
   - "yoma.cn"
   - "yuanbao.tencent.com"
   - "yuanqi.tencent.com"

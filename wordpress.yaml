@@ -1,15 +1,17 @@
 # NAME: wordpress
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN-SUFFIX: 10
-# TOTAL: 10
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 6
+# DOMAIN-KEYWORD: 1
+# TOTAL: 8
+domain_set:
+  - "stats.wp.com"
 domain_suffix_set:
   - "videopress.com"
   - "w.org"
   - "wordcamp.org"
-  - "wordpress.com"
-  - "wordpress.net"
-  - "wordpress.org"
-  - "wordpress.tv"
   - "wp-themes.com"
   - "wp.com"
   - "wpvip.com"
+domain_keyword_set:
+  - "wordpress"

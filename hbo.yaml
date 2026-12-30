@@ -1,8 +1,11 @@
 # NAME: hbo
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 47
 # DOMAIN-KEYWORD: 2
-# TOTAL: 49
+# TOTAL: 50
+domain_set:
+  - "d1mgq2hv32qvw2.cloudfront.net"
 domain_suffix_set:
   - ".hbo"
   - "beforeigners.com"
