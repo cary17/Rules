@@ -62,6 +62,8 @@ DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rink.hockeyapp.net
 DOMAIN,rt.services.visualstudio.com
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,sundry-star-net-geo.trafficmanager.net
 DOMAIN,update.crashlytics.com
 DOMAIN,vscode-sync-insiders.trafficmanager.net

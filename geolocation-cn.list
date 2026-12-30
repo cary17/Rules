@@ -1307,6 +1307,7 @@ DOMAIN-SUFFIX,aihst8.com
 DOMAIN-SUFFIX,aihuishou.com
 DOMAIN-SUFFIX,aiketour.com
 DOMAIN-SUFFIX,aiops.com
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aipai.com
 DOMAIN-SUFFIX,aiqicha.baidu.com
@@ -1761,6 +1762,7 @@ DOMAIN-SUFFIX,baidufree.com
 DOMAIN-SUFFIX,baidupan.com
 DOMAIN-SUFFIX,baidupcs.com
 DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -1828,6 +1830,7 @@ DOMAIN-SUFFIX,bce-cdn.cn
 DOMAIN-SUFFIX,bce-cdn.com
 DOMAIN-SUFFIX,bce-cdn.net
 DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,bcehost.com
 DOMAIN-SUFFIX,bcelive.com
 DOMAIN-SUFFIX,bcfmglobal.com
 DOMAIN-SUFFIX,bcvbw.com
@@ -2530,6 +2533,7 @@ DOMAIN-SUFFIX,chaoxing.com
 DOMAIN-SUFFIX,chaoxingv.com
 DOMAIN-SUFFIX,chashebao.com
 DOMAIN-SUFFIX,chaspark.com
+DOMAIN-SUFFIX,chat.baidu.com
 DOMAIN-SUFFIX,chat.top
 DOMAIN-SUFFIX,chatdrama.cn
 DOMAIN-SUFFIX,chatdrama.net
@@ -3142,6 +3146,7 @@ DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cydiabc.top
 DOMAIN-SUFFIX,cyol.com
 DOMAIN-SUFFIX,cyol.net
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,cyts.com
 DOMAIN-SUFFIX,cytxl.com.cn
 DOMAIN-SUFFIX,cyzone.cn
@@ -9287,6 +9292,7 @@ DOMAIN-SUFFIX,yiwan.com
 DOMAIN-SUFFIX,yiwanzhushou.com
 DOMAIN-SUFFIX,yixc.com
 DOMAIN-SUFFIX,yixi.tv
+DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,yiyaojd.com
 DOMAIN-SUFFIX,yiyouliao.com
 DOMAIN-SUFFIX,yizhibo.com
@@ -9743,11 +9749,11 @@ DOMAIN-SUFFIX,zzdtec.com
 DOMAIN-SUFFIX,zztfly.com
 DOMAIN-SUFFIX,zzzcaculator.top
 DOMAIN-SUFFIX,zzzmap.com
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
 DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
 DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
-DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
-DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
-DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
-DOMAIN-REGEX,^nis.+\.10010\.com$
 DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^nis.+\.10010\.com$
+DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
