@@ -1,8 +1,8 @@
 # NAME: category-telemetry@ads
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
 # DOMAIN: 52
-# DOMAIN-SUFFIX: 146
-# TOTAL: 198
+# DOMAIN-SUFFIX: 150
+# TOTAL: 202
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN,analytics.wildberries.ru
@@ -171,6 +171,10 @@ DOMAIN-SUFFIX,retcode.taobao.com
 DOMAIN-SUFFIX,rmonitor.qq.com
 DOMAIN-SUFFIX,s-adashx.ut.youku.com
 DOMAIN-SUFFIX,sbeacon.sina.com.cn
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segmenthub.com
+DOMAIN-SUFFIX,segmentify.com
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,sentry.d.xiaomi.net
 DOMAIN-SUFFIX,sentry.music.163.com
