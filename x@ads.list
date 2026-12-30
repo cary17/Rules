@@ -1,7 +1,8 @@
 # NAME: x@ads
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 1
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 1
-# TOTAL: 2
+# TOTAL: 3
+DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,ads-twitter.com

@@ -1,8 +1,8 @@
 # NAME: category-ai-cn
-# UPDATED: 2026-12-30 06:51:01 +08:00
+# UPDATED: 2026-12-31 06:56:12 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 143
-# TOTAL: 145
+# DOMAIN-SUFFIX: 145
+# TOTAL: 147
 DOMAIN,ai.zhaomi.cn
 DOMAIN,cueme-api.quark.cn
 DOMAIN-SUFFIX,ai-indeed.com
@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,bigmodel.cn
 DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,butterfly-static.cn
 DOMAIN-SUFFIX,butterflyai.cn
+DOMAIN-SUFFIX,chat.baidu.com
 DOMAIN-SUFFIX,chatglm.cn
 DOMAIN-SUFFIX,chatterfly.cn
 DOMAIN-SUFFIX,chatterfly.tencent.com
@@ -139,6 +140,7 @@ DOMAIN-SUFFIX,xiaomimimo.com
 DOMAIN-SUFFIX,xiezuocat.com
 DOMAIN-SUFFIX,xinghuo.xfyun.cn
 DOMAIN-SUFFIX,xingyeai.com
+DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,yoma.cn
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com

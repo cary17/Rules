@@ -1,10 +1,11 @@
 # NAME: baidu
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN-SUFFIX: 68
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN-SUFFIX: 71
 # DOMAIN-KEYWORD: 2
-# TOTAL: 70
+# TOTAL: 73
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,adx.xiaodutv.com
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,antpcdn.com
 DOMAIN-SUFFIX,apollo.auto
@@ -14,6 +15,7 @@ DOMAIN-SUFFIX,bce-cdn.cn
 DOMAIN-SUFFIX,bce-cdn.com
 DOMAIN-SUFFIX,bce-cdn.net
 DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,bcehost.com
 DOMAIN-SUFFIX,bcelive.com
 DOMAIN-SUFFIX,bdcloudapi.com
 DOMAIN-SUFFIX,bdimg.com
@@ -27,6 +29,7 @@ DOMAIN-SUFFIX,bdydns.com
 DOMAIN-SUFFIX,bdydns.net
 DOMAIN-SUFFIX,chuanke.com
 DOMAIN-SUFFIX,combofin.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,dlnel.com
 DOMAIN-SUFFIX,dlnel.org
 DOMAIN-SUFFIX,duapp.com

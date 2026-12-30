@@ -1,8 +1,8 @@
 # NAME: category-dev
-# UPDATED: 2026-12-30 06:51:01 +08:00
-# DOMAIN: 72
+# UPDATED: 2026-12-31 06:56:12 +08:00
+# DOMAIN: 74
 # DOMAIN-SUFFIX: 644
-# TOTAL: 716
+# TOTAL: 718
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
@@ -67,6 +67,8 @@ DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rink.hockeyapp.net
 DOMAIN,rt.services.visualstudio.com
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,sundry-star-net-geo.trafficmanager.net
 DOMAIN,update.crashlytics.com
 DOMAIN,vscode-sync-insiders.trafficmanager.net
