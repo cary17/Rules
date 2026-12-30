@@ -50,13 +50,17 @@
         "stats.rustore.ru",
         "stats.telega.info",
         "stats.vk-portal.net",
+        "stats.wordpress.com",
+        "stats.wp.com",
         "update.crashlytics.com",
         "web-analytics.wildberries.ru"
       ],
       "domain_suffix": [
         "adobestats.io",
         "akstat.io",
+        "analytics-sg.tiktok.com",
         "analytics.cloud.unity3d.com",
+        "analytics.tiktok.com",
         "analytics.vpc.duolingo.com",
         "applicationinsights.azure.com",
         "applicationinsights.io",
