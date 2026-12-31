@@ -1,8 +1,8 @@
 # NAME: category-finance
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 1272
-# TOTAL: 1276
+# DOMAIN-SUFFIX: 1273
+# TOTAL: 1277
 domain_set:
   - "standchartbank.sc.omtrdc.net"
   - "standchartbank.tt.omtrdc.net"
@@ -1064,6 +1064,7 @@ domain_suffix_set:
   - "travelexmoneycard.com"
   - "tsbnk.ru"
   - "tsukubabank.co.jp"
+  - "tt.ru"
   - "tuncommercialbank.com"
   - "uab.com.mm"
   - "ubrr.ru"

@@ -1,8 +1,8 @@
 # NAME: category-companies@ads
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 85
-# DOMAIN-SUFFIX: 139
-# TOTAL: 224
+# DOMAIN-SUFFIX: 140
+# TOTAL: 225
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -106,6 +106,7 @@ domain_suffix_set:
   - "ads.yandex.ru"
   - "ads.youtube.com"
   - "adsadvisor.io"
+  - "adsbygoogle.com"
   - "adsense.com"
   - "adsensecustomsearchads.com"
   - "adsenseformobileapps.com"

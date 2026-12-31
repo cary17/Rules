@@ -1,7 +1,7 @@
 # NAME: category-scholar-cn
-# UPDATED: 2026-12-31 06:56:12 +08:00
-# DOMAIN-SUFFIX: 96
-# TOTAL: 96
+# UPDATED: 2027-01-01 06:47:12 +08:00
+# DOMAIN-SUFFIX: 97
+# TOTAL: 97
 domain_suffix_set:
   - "16q.cn"
   - "51ccd.com"
@@ -14,6 +14,7 @@ domain_suffix_set:
   - "blyun.com"
   - "cae.cn"
   - "cas.cn"
+  - "cass.cn"
   - "ccf.org.cn"
   - "chaoxing.cc"
   - "chaoxing.com"

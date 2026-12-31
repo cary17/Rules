@@ -1,9 +1,9 @@
 # NAME: category-ads-all
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 163
-# DOMAIN-SUFFIX: 741
+# DOMAIN-SUFFIX: 742
 # DOMAIN-REGEX: 1
-# TOTAL: 905
+# TOTAL: 906
 domain_set:
   - "1l-hit.mail.ru"
   - "1l-hit.vkplay.ru"
@@ -291,6 +291,7 @@ domain_suffix_set:
   - "ads.yandex.ru"
   - "ads.youtube.com"
   - "adsadvisor.io"
+  - "adsbygoogle.com"
   - "adscdn.baidu.com"
   - "adsclick.qq.com"
   - "adse.wsa.ximalaya.com"

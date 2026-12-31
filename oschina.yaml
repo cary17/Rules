@@ -1,10 +1,11 @@
 # NAME: oschina
-# UPDATED: 2026-12-31 06:56:12 +08:00
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2027-01-01 06:47:12 +08:00
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
 domain_suffix_set:
   - "gitee.com"
   - "gitee.io"
   - "giteeusercontent.com"
   - "moark.com"
+  - "oschina.cn"
   - "oschina.net"

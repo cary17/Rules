@@ -1,9 +1,9 @@
 # NAME: category-ai-!cn
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 201
+# DOMAIN-SUFFIX: 202
 # DOMAIN-REGEX: 1
-# TOTAL: 257
+# TOTAL: 258
 domain_set:
   - "aicode.clients.google.com"
   - "aicode.clients6.google.com"
@@ -258,6 +258,7 @@ domain_suffix_set:
   - "vibes.ai"
   - "windsurf.build"
   - "windsurf.com"
+  - "workbuddy.ai"
   - "x.ai"
   - "youmind.ai"
   - "youmind.com"

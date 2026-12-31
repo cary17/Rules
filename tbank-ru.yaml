@@ -1,8 +1,8 @@
 # NAME: tbank-ru
-# UPDATED: 2026-12-31 06:56:12 +08:00
-# DOMAIN-SUFFIX: 96
+# UPDATED: 2027-01-01 06:47:12 +08:00
+# DOMAIN-SUFFIX: 97
 # DOMAIN-KEYWORD: 2
-# TOTAL: 98
+# TOTAL: 99
 domain_suffix_set:
   - "2w.ru"
   - "4c.ru"
@@ -91,6 +91,7 @@ domain_suffix_set:
   - "tmiaf.ru"
   - "tpension.ru"
   - "travel-tec.ru"
+  - "tt.ru"
   - "unidraw.io"
   - "xn----7sbhmncai5a0arm7c1e.xn--p1ai"
   - "xn----8sbkfzespdwig.xn--p1ai"

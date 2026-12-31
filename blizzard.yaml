@@ -1,9 +1,9 @@
 # NAME: blizzard
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 16
+# DOMAIN-SUFFIX: 17
 # DOMAIN-KEYWORD: 1
-# TOTAL: 20
+# TOTAL: 21
 domain_set:
   - "blizzard.nefficient.co.kr"
   - "blznav.akamaized.net"
@@ -13,6 +13,7 @@ domain_suffix_set:
   - "blizzard.com"
   - "blizzardgearstore.com"
   - "blz-contentstack.com"
+  - "blzstatic.com"
   - "diablo.com"
   - "diablo3.com"
   - "diablo4.com"

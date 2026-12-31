@@ -1,9 +1,9 @@
 # NAME: activision-blizzard
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 34
+# DOMAIN-SUFFIX: 35
 # DOMAIN-KEYWORD: 3
-# TOTAL: 39
+# TOTAL: 40
 domain_set:
   - "blznav.akamaized.net"
   - "bnetshopus.akamaized.net"
@@ -12,6 +12,7 @@ domain_suffix_set:
   - "battle.net"
   - "benefitsforeveryworld.com"
   - "blz-contentstack.com"
+  - "blzstatic.com"
   - "candycrush.com"
   - "crashbandicoot.com"
   - "demonware.net"

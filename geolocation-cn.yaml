@@ -1,9 +1,9 @@
 # NAME: geolocation-cn
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 611
-# DOMAIN-SUFFIX: 9140
+# DOMAIN-SUFFIX: 9144
 # DOMAIN-REGEX: 8
-# TOTAL: 9759
+# TOTAL: 9763
 domain_set:
   - "2mdn-cn.net"
   - "2mdn.net"
@@ -2288,6 +2288,7 @@ domain_suffix_set:
   - "carnoc.com"
   - "cas.cn"
   - "casarte.com"
+  - "cass.cn"
   - "cb.baidu.com"
   - "cbern.com.cn"
   - "cbinews.com"
@@ -3687,6 +3688,7 @@ domain_suffix_set:
   - "eefocus.com"
   - "eeo.com.cn"
   - "eeyy.com"
+  - "effirst.com"
   - "eflycloud.com"
   - "efunds.com.cn"
   - "egsea.com"
@@ -6513,6 +6515,7 @@ domain_suffix_set:
   - "nga.cn"
   - "ngabbs.com"
   - "ngacn.cc"
+  - "ngarihealth.com"
   - "nia-teams.com"
   - "nic.xin"
   - "nicaifu.com"
@@ -6701,6 +6704,7 @@ domain_suffix_set:
   - "originalstatic.com"
   - "originalvod.com"
   - "osbdf.com"
+  - "oschina.cn"
   - "oschina.net"
   - "oshwhub.com"
   - "oss-cn-beijing.aliyuncs.com"
@@ -9758,11 +9762,11 @@ domain_suffix_set:
   - "zzzcaculator.top"
   - "zzzmap.com"
 domain_regex_set:
-  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
-  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-  - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
-  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
   - "^.+-mihayo\\.akamaized\\.net$"
-  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
   - "^nis.+\\.10010\\.com$"
+  - ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
   - ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+  - "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+  - "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"

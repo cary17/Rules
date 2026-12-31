@@ -1,8 +1,8 @@
 # NAME: category-dev-cn
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 140
-# TOTAL: 149
+# DOMAIN-SUFFIX: 141
+# TOTAL: 150
 domain_set:
   - "p1-juejin.byteimg.com"
   - "p2-juejin.byteimg.com"
@@ -103,6 +103,7 @@ domain_suffix_set:
   - "openkylin.top"
   - "openmidas.com"
   - "openvela.com"
+  - "oschina.cn"
   - "oschina.net"
   - "owsgo.com"
   - "pgyer.com"

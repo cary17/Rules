@@ -1,8 +1,8 @@
 # NAME: alibaba
-# UPDATED: 2026-12-31 06:56:12 +08:00
-# DOMAIN-SUFFIX: 272
+# UPDATED: 2027-01-01 06:47:12 +08:00
+# DOMAIN-SUFFIX: 273
 # DOMAIN-KEYWORD: 11
-# TOTAL: 283
+# TOTAL: 284
 domain_suffix_set:
   - "11222.cn"
   - "1688.com"
@@ -113,6 +113,7 @@ domain_suffix_set:
   - "dualstack-logs.amap.com"
   - "duanqu.com"
   - "e.stat.ykimg.com"
+  - "effirst.com"
   - "ele.me"
   - "ele.to"
   - "eleme.cn"
