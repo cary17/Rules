@@ -1,9 +1,9 @@
 # NAME: cn
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 611
-# DOMAIN-SUFFIX: 9141
+# DOMAIN-SUFFIX: 9145
 # DOMAIN-WILDCARD: 2
-# TOTAL: 9754
+# TOTAL: 9758
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
 DOMAIN,a1.mzstatic.com
@@ -2286,6 +2286,7 @@ DOMAIN-SUFFIX,cardbaobao.com
 DOMAIN-SUFFIX,carnoc.com
 DOMAIN-SUFFIX,cas.cn
 DOMAIN-SUFFIX,casarte.com
+DOMAIN-SUFFIX,cass.cn
 DOMAIN-SUFFIX,cb.baidu.com
 DOMAIN-SUFFIX,cbern.com.cn
 DOMAIN-SUFFIX,cbinews.com
@@ -3686,6 +3687,7 @@ DOMAIN-SUFFIX,eefcdn.com
 DOMAIN-SUFFIX,eefocus.com
 DOMAIN-SUFFIX,eeo.com.cn
 DOMAIN-SUFFIX,eeyy.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,eflycloud.com
 DOMAIN-SUFFIX,efunds.com.cn
 DOMAIN-SUFFIX,egsea.com
@@ -6512,6 +6514,7 @@ DOMAIN-SUFFIX,nfpeople.com
 DOMAIN-SUFFIX,nga.cn
 DOMAIN-SUFFIX,ngabbs.com
 DOMAIN-SUFFIX,ngacn.cc
+DOMAIN-SUFFIX,ngarihealth.com
 DOMAIN-SUFFIX,nia-teams.com
 DOMAIN-SUFFIX,nic.xin
 DOMAIN-SUFFIX,nicaifu.com
@@ -6700,6 +6703,7 @@ DOMAIN-SUFFIX,originalimg.com
 DOMAIN-SUFFIX,originalstatic.com
 DOMAIN-SUFFIX,originalvod.com
 DOMAIN-SUFFIX,osbdf.com
+DOMAIN-SUFFIX,oschina.cn
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,oshwhub.com
 DOMAIN-SUFFIX,oss-cn-beijing.aliyuncs.com

@@ -1,8 +1,8 @@
 # NAME: category-finance
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 1272
-# TOTAL: 1276
+# DOMAIN-SUFFIX: 1273
+# TOTAL: 1277
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,venmo.s3.amazonaws.com
@@ -1062,6 +1062,7 @@ DOMAIN-SUFFIX,travelexch.com
 DOMAIN-SUFFIX,travelexmoneycard.com
 DOMAIN-SUFFIX,tsbnk.ru
 DOMAIN-SUFFIX,tsukubabank.co.jp
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tuncommercialbank.com
 DOMAIN-SUFFIX,uab.com.mm
 DOMAIN-SUFFIX,ubrr.ru

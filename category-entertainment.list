@@ -1,8 +1,8 @@
 # NAME: category-entertainment
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 286
-# DOMAIN-SUFFIX: 1916
-# TOTAL: 2202
+# DOMAIN-SUFFIX: 1917
+# TOTAL: 2203
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,abematv.akamaized.net
@@ -468,6 +468,7 @@ DOMAIN-SUFFIX,blubrry.com
 DOMAIN-SUFFIX,bluearchive-cn.com
 DOMAIN-SUFFIX,bluearchive.jp
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bnxz.net
 DOMAIN-SUFFIX,bohemia.net
 DOMAIN-SUFFIX,boombeach.com

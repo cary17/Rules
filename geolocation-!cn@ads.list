@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn@ads
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 135
-# DOMAIN-SUFFIX: 169
-# TOTAL: 304
+# DOMAIN-SUFFIX: 170
+# TOTAL: 305
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -161,6 +161,7 @@ DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,ads.yandex.ru
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com

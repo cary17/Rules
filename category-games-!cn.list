@@ -1,8 +1,8 @@
 # NAME: category-games-!cn
-# UPDATED: 2026-12-31 06:56:12 +08:00
+# UPDATED: 2027-01-01 06:47:12 +08:00
 # DOMAIN: 92
-# DOMAIN-SUFFIX: 778
-# TOTAL: 870
+# DOMAIN-SUFFIX: 779
+# TOTAL: 871
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,assets.ppy.sh
@@ -156,6 +156,7 @@ DOMAIN-SUFFIX,blizzardgearstore.com
 DOMAIN-SUFFIX,blox.com
 DOMAIN-SUFFIX,bluearchive.jp
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bohemia.net
 DOMAIN-SUFFIX,boombeach.com
 DOMAIN-SUFFIX,bowsersinsidestory.com
