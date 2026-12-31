@@ -1,9 +1,10 @@
 # NAME: oschina
-# UPDATED: 2026-12-31 06:56:12 +08:00
-# DOMAIN-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2027-01-01 06:47:12 +08:00
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
 DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,moark.com
+DOMAIN-SUFFIX,oschina.cn
 DOMAIN-SUFFIX,oschina.net
