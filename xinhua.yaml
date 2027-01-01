@@ -1,0 +1,14 @@
+# NAME: xinhua
+# UPDATED: 2027-01-02 06:53:31 +08:00
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+domain_suffix_set:
+  - "cnfin.com"
+  - "mcndata.cn"
+  - "news.cn"
+  - "newscdn.cn"
+  - "newsimg.cn"
+  - "shuwen.com"
+  - "xinhuanet.com"
+  - "xinhuaxmt.com"
+  - "xinhuazhiyun.com"

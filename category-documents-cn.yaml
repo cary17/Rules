@@ -1,7 +1,7 @@
 # NAME: category-documents-cn
-# UPDATED: 2027-01-01 06:47:12 +08:00
-# DOMAIN-SUFFIX: 23
-# TOTAL: 23
+# UPDATED: 2027-01-02 06:53:31 +08:00
+# DOMAIN-SUFFIX: 26
+# TOTAL: 26
 domain_suffix_set:
   - "1ppt.com"
   - "360doc.com"
@@ -19,10 +19,13 @@ domain_suffix_set:
   - "haohaodoc.com"
   - "jinchutou.com"
   - "lazyer.net"
+  - "lfppt.com"
   - "renrendoc.com"
   - "safewk.com"
   - "taodocs.com"
+  - "tukuppt.com"
   - "wenkeju.com"
   - "wenkub.com"
+  - "wykw.com"
   - "ypppt.com"
   - "zhijidoc.com"

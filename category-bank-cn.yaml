@@ -1,7 +1,7 @@
 # NAME: category-bank-cn
-# UPDATED: 2027-01-01 06:47:12 +08:00
-# DOMAIN-SUFFIX: 140
-# TOTAL: 140
+# UPDATED: 2027-01-02 06:53:31 +08:00
+# DOMAIN-SUFFIX: 148
+# TOTAL: 148
 domain_suffix_set:
   - ".citic"
   - ".icbc"
@@ -14,6 +14,8 @@ domain_suffix_set:
   - "95588.com"
   - "95588.com.cn"
   - "abchina.com"
+  - "abchina.com.cn"
+  - "aibank.com"
   - "bank-of-china.com"
   - "bankcomm.cn"
   - "bankcomm.com"
@@ -70,6 +72,7 @@ domain_suffix_set:
   - "cignacmbamc.com"
   - "citibank.com.cn"
   - "citic-prudential.com.cn"
+  - "citicaibank.cn"
   - "citicbank.com"
   - "citiccapital.com"
   - "citiciam.com"
@@ -91,6 +94,7 @@ domain_suffix_set:
   - "cmf.ltd"
   - "cmfchina.com"
   - "cmfunds.cn"
+  - "crbank.com.cn"
   - "csc108.com"
   - "csxbank.com"
   - "cup.com.cn"
@@ -98,6 +102,7 @@ domain_suffix_set:
   - "dccnet.com.cn"
   - "ecitic.com"
   - "fbank.com"
+  - "hsbank.com.cn"
   - "hsbc.com.cn"
   - "hsbcinsurance.com.cn"
   - "hsbcqh.com.cn"
@@ -113,10 +118,12 @@ domain_suffix_set:
   - "icbcstandardresources.com"
   - "icbcstandardsecurities.com"
   - "joying.com"
+  - "jsbchina.cn"
   - "kcbebank.com"
   - "kshbank.cn"
   - "ms-bank.cn"
   - "mybank.cn"
+  - "nbcb.com.cn"
   - "newupbank.com"
   - "njcb.com.cn"
   - "onebank.com.cn"
@@ -124,6 +131,7 @@ domain_suffix_set:
   - "shrbank.com"
   - "spdb.com.cn"
   - "suningbank.com"
+  - "suzhoubank.com"
   - "tctpwebankcdn.net"
   - "test-cignacmb.com"
   - "unionpay.com"

@@ -1,7 +1,7 @@
 # NAME: meituan
-# UPDATED: 2027-01-01 06:47:12 +08:00
-# DOMAIN-SUFFIX: 19
-# TOTAL: 19
+# UPDATED: 2027-01-02 06:53:31 +08:00
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
 domain_suffix_set:
   - "100.me"
   - "51ping.com"
@@ -19,6 +19,8 @@ domain_suffix_set:
   - "maoyan.com"
   - "meituan.com"
   - "meituan.net"
+  - "mt.cn"
   - "mtyun.com"
   - "neixin.cn"
+  - "qiandai.com"
   - "sankuai.com"

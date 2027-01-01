@@ -1,8 +1,8 @@
 # NAME: category-bank-ru
-# UPDATED: 2027-01-01 06:47:12 +08:00
+# UPDATED: 2027-01-02 06:53:31 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 361
-# TOTAL: 362
+# DOMAIN-SUFFIX: 363
+# TOTAL: 364
 domain_set:
   - "visor.sberbank.ru"
 domain_suffix_set:
@@ -19,6 +19,7 @@ domain_suffix_set:
   - "akibank.ru"
   - "albank.ru"
   - "alefbank.com"
+  - "alfa.fp.f6.security"
   - "alfa.me"
   - "alfabank.ru"
   - "alfabank.sale"
@@ -345,6 +346,7 @@ domain_suffix_set:
   - "vtb-direct.com"
   - "vtb-grants.fut.ru"
   - "vtb.com"
+  - "vtb.fp.f6.security"
   - "vtb.ru"
   - "vtbbo.ru"
   - "vtbglobalperspectives.com"

@@ -1,7 +1,7 @@
 # NAME: didi
-# UPDATED: 2027-01-01 06:47:12 +08:00
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# UPDATED: 2027-01-02 06:53:31 +08:00
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 domain_suffix_set:
   - "didi-food.com"
   - "didi.cn"
@@ -10,6 +10,7 @@ domain_suffix_set:
   - "didichuxing.com"
   - "didiglobal.com"
   - "didimobility.co.jp"
+  - "didipayment.com.cn"
   - "didistatic.com"
   - "diditaxi.com.cn"
   - "hongyibo.com.cn"

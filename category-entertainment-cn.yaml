@@ -1,9 +1,9 @@
 # NAME: category-entertainment-cn
-# UPDATED: 2027-01-01 06:47:12 +08:00
+# UPDATED: 2027-01-02 06:53:31 +08:00
 # DOMAIN: 23
-# DOMAIN-SUFFIX: 956
+# DOMAIN-SUFFIX: 959
 # DOMAIN-REGEX: 1
-# TOTAL: 980
+# TOTAL: 983
 domain_set:
   - "ads3-normal-hl.zijieapi.com"
   - "ads3-normal.zijieapi.com"
@@ -496,6 +496,7 @@ domain_suffix_set:
   - "huya.com"
   - "hycdn.cn"
   - "hycdn.com"
+  - "hyhudong.com"
   - "hypercachenode.com"
   - "hypergryph.cn"
   - "hypergryph.com"
@@ -651,6 +652,7 @@ domain_suffix_set:
   - "manben.com"
   - "manbenapi.com"
   - "manhuaren.com"
+  - "manjuu.com"
   - "manmankan.com"
   - "maoer.com"
   - "maoercdn.com"
@@ -973,6 +975,7 @@ domain_suffix_set:
   - "yystatic.com"
   - "yystv.cn"
   - "yzyxgame.com"
+  - "zaimanhua.com"
   - "zcjbgame.com"
   - "zhanqi.tv"
   - "zhibo8.cc"

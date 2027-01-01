@@ -1,9 +1,9 @@
 # NAME: tencent
-# UPDATED: 2027-01-01 06:47:12 +08:00
+# UPDATED: 2027-01-02 06:53:31 +08:00
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 446
+# DOMAIN-SUFFIX: 449
 # DOMAIN-KEYWORD: 12
-# TOTAL: 459
+# TOTAL: 462
 domain_set:
   - "wetv.qq.com"
 domain_suffix_set:
@@ -241,6 +241,7 @@ domain_suffix_set:
   - "qidian.com"
   - "qlivecdn.com"
   - "qlogo.cn"
+  - "qmail.com"
   - "qpic.cn"
   - "qq.cn.com"
   - "qq.com"
@@ -266,6 +267,7 @@ domain_suffix_set:
   - "robloxdev.cn"
   - "rongshuxia.com"
   - "rtx.com.cn"
+  - "rtxapp.com"
   - "rumt-sg.com"
   - "rumt-us.com"
   - "rumt-zh.com"
@@ -425,6 +427,7 @@ domain_suffix_set:
   - "wxgateway.com"
   - "wxlivecdn.com"
   - "wxmpurl.cn"
+  - "wxworklive.com"
   - "xiangrikuijianzhan.com"
   - "xiangrikuisite.com"
   - "ximalaya.com"

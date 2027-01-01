@@ -1,7 +1,7 @@
 # NAME: category-social-media-cn
-# UPDATED: 2027-01-01 06:47:12 +08:00
-# DOMAIN-SUFFIX: 117
-# TOTAL: 117
+# UPDATED: 2027-01-02 06:53:31 +08:00
+# DOMAIN-SUFFIX: 118
+# TOTAL: 118
 domain_suffix_set:
   - ".sina"
   - ".weibo"
@@ -35,6 +35,7 @@ domain_suffix_set:
   - "gracg.com"
   - "hammi.cn"
   - "hoopchina.com.cn"
+  - "hstong.com"
   - "hupu.com"
   - "hupucdn.com"
   - "immomo.com"
