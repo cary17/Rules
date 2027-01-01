@@ -1,8 +1,8 @@
 # NAME: xiaomi
-# UPDATED: 2027-01-01 06:47:12 +08:00
-# DOMAIN-SUFFIX: 34
+# UPDATED: 2027-01-02 06:53:31 +08:00
+# DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 1
-# TOTAL: 35
+# TOTAL: 37
 DOMAIN-SUFFIX,ad.mi.com
 DOMAIN-SUFFIX,adv.sec.intl.miui.com
 DOMAIN-SUFFIX,adv.sec.miui.com
@@ -25,10 +25,12 @@ DOMAIN-SUFFIX,mijia.tech
 DOMAIN-SUFFIX,mioffice.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,misc.in.duokanbox.com
 DOMAIN-SUFFIX,mitvos.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,tjqonline.cn
 DOMAIN-SUFFIX,tracking.miui.com

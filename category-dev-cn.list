@@ -1,8 +1,8 @@
 # NAME: category-dev-cn
-# UPDATED: 2027-01-01 06:47:12 +08:00
+# UPDATED: 2027-01-02 06:53:31 +08:00
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 141
-# TOTAL: 150
+# DOMAIN-SUFFIX: 145
+# TOTAL: 154
 DOMAIN,p1-juejin.byteimg.com
 DOMAIN,p2-juejin.byteimg.com
 DOMAIN,p3-juejin.byteimg.com
@@ -97,8 +97,12 @@ DOMAIN-SUFFIX,mindspore.cn
 DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mysxl.cn
 DOMAIN-SUFFIX,nnthink.com
+DOMAIN-SUFFIX,oafimg.cn
 DOMAIN-SUFFIX,oend.net
+DOMAIN-SUFFIX,openatom.cn
+DOMAIN-SUFFIX,openeuler.org
 DOMAIN-SUFFIX,openkylin.top
+DOMAIN-SUFFIX,openloongarch.cn
 DOMAIN-SUFFIX,openmidas.com
 DOMAIN-SUFFIX,openvela.com
 DOMAIN-SUFFIX,oschina.cn

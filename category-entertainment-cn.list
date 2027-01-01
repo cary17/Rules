@@ -1,9 +1,9 @@
 # NAME: category-entertainment-cn
-# UPDATED: 2027-01-01 06:47:12 +08:00
+# UPDATED: 2027-01-02 06:53:31 +08:00
 # DOMAIN: 23
-# DOMAIN-SUFFIX: 956
+# DOMAIN-SUFFIX: 959
 # DOMAIN-WILDCARD: 1
-# TOTAL: 980
+# TOTAL: 983
 DOMAIN,ads3-normal-hl.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
 DOMAIN,ads5-normal-hl.zijieapi.com
@@ -494,6 +494,7 @@ DOMAIN-SUFFIX,huoshanzhibo.net
 DOMAIN-SUFFIX,huya.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypercachenode.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
@@ -649,6 +650,7 @@ DOMAIN-SUFFIX,mamecn.com
 DOMAIN-SUFFIX,manben.com
 DOMAIN-SUFFIX,manbenapi.com
 DOMAIN-SUFFIX,manhuaren.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,manmankan.com
 DOMAIN-SUFFIX,maoer.com
 DOMAIN-SUFFIX,maoercdn.com
@@ -971,6 +973,7 @@ DOMAIN-SUFFIX,yysls.cn
 DOMAIN-SUFFIX,yystatic.com
 DOMAIN-SUFFIX,yystv.cn
 DOMAIN-SUFFIX,yzyxgame.com
+DOMAIN-SUFFIX,zaimanhua.com
 DOMAIN-SUFFIX,zcjbgame.com
 DOMAIN-SUFFIX,zhanqi.tv
 DOMAIN-SUFFIX,zhibo8.cc
