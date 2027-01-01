@@ -8,6 +8,7 @@ payload:
     - "DOMAIN-SUFFIX,adimg.mobile.sina.cn"
     - "DOMAIN-SUFFIX,ads.sina.com"
     - "DOMAIN-SUFFIX,beacon.sina.com.cn"
+    - "DOMAIN-SUFFIX,hstong.com"
     - "DOMAIN-SUFFIX,krcom.cn"
     - "DOMAIN-SUFFIX,log.mix.sina.com.cn"
     - "DOMAIN-SUFFIX,log.sina.cn"
