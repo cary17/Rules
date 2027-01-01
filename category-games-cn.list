@@ -1,9 +1,9 @@
 # NAME: category-games-cn
-# UPDATED: 2027-01-01 06:47:12 +08:00
+# UPDATED: 2027-01-02 06:53:31 +08:00
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 310
+# DOMAIN-SUFFIX: 312
 # DOMAIN-WILDCARD: 1
-# TOTAL: 313
+# TOTAL: 315
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
 DOMAIN-SUFFIX,123u.com
@@ -132,6 +132,7 @@ DOMAIN-SUFFIX,hkgcloudcs.com
 DOMAIN-SUFFIX,huanle.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,hypergryph.com.cn
@@ -170,6 +171,7 @@ DOMAIN-SUFFIX,mahjongcup.net
 DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,me4399.com
 DOMAIN-SUFFIX,metalrevolution.com
 DOMAIN-SUFFIX,mhystatic.com

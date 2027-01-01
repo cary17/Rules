@@ -1,8 +1,8 @@
 # NAME: category-finance
-# UPDATED: 2027-01-01 06:47:12 +08:00
+# UPDATED: 2027-01-02 06:53:31 +08:00
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 1273
-# TOTAL: 1277
+# DOMAIN-SUFFIX: 1275
+# TOTAL: 1279
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,venmo.s3.amazonaws.com
@@ -40,6 +40,7 @@ DOMAIN-SUFFIX,akibank.ru
 DOMAIN-SUFFIX,akita-bank.co.jp
 DOMAIN-SUFFIX,albank.ru
 DOMAIN-SUFFIX,alefbank.com
+DOMAIN-SUFFIX,alfa.fp.f6.security
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
 DOMAIN-SUFFIX,alfabank.sale
@@ -1233,6 +1234,7 @@ DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com
+DOMAIN-SUFFIX,vtb.fp.f6.security
 DOMAIN-SUFFIX,vtb.ru
 DOMAIN-SUFFIX,vtbbo.ru
 DOMAIN-SUFFIX,vtbglobalperspectives.com
